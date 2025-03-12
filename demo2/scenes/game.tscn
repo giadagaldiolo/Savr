@@ -5,23 +5,41 @@
 [ext_resource type="PackedScene" uid="uid://cd6osv6v7vq0e" path="res://scenes/control.tscn" id="3_g5qqn"]
 
 [node name="Game" type="Node2D"]
-position = Vector2(44, 24)
+position = Vector2(45, 18)
 
 [node name="Control" parent="." instance=ExtResource("3_g5qqn")]
 z_index = -50
-offset_left = 122.0
-offset_top = -96.0
-offset_right = 1142.0
-offset_bottom = 474.0
+offset_left = 1136.0
+offset_top = -407.0
+offset_right = 2156.0
+offset_bottom = 163.0
 
-[node name="object" parent="." instance=ExtResource("1_bdasn")]
-position = Vector2(144, -33)
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(533, 305)
 
 [node name="Platform" parent="." instance=ExtResource("2_ygiiq")]
-position = Vector2(936, -26)
+position = Vector2(751, 49)
 
 [node name="Platform2" parent="." instance=ExtResource("2_ygiiq")]
-position = Vector2(190, 226)
+position = Vector2(1047, 44)
 
 [node name="Platform3" parent="." instance=ExtResource("2_ygiiq")]
-position = Vector2(849, 357)
+position = Vector2(756, 294)
+
+[node name="Platform4" parent="." instance=ExtResource("2_ygiiq")]
+position = Vector2(1047, 299)
+
+[node name="Platform5" parent="." instance=ExtResource("2_ygiiq")]
+position = Vector2(759, 560)
+
+[node name="Platform6" parent="." instance=ExtResource("2_ygiiq")]
+position = Vector2(1043, 562)
+
+[node name="object2" parent="." instance=ExtResource("1_bdasn")]
+position = Vector2(283, 47)
+
+[node name="object3" parent="." instance=ExtResource("1_bdasn")]
+position = Vector2(286, 324)
+
+[node name="object" parent="." instance=ExtResource("1_bdasn")]
+position = Vector2(21, 323)

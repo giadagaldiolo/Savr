@@ -15,10 +15,6 @@ run/main_scene="res://scenes/object.tscn"
 config/features=PackedStringArray("4.3", "Mobile")
 config/icon="res://icon.svg"
 
-[autoload]
-
-global="*res://scripts/global.gd"
-
 [rendering]
 
 renderer/rendering_method="mobile"
