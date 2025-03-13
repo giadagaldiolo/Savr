@@ -42,3 +42,6 @@ position = Vector2(-400, 450)
 
 [node name="object" parent="." instance=ExtResource("1_bdasn")]
 position = Vector2(-45, -150)
+
+[node name="object4" parent="." instance=ExtResource("1_bdasn")]
+position = Vector2(-37, 446)
