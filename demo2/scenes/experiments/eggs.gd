@@ -25,8 +25,10 @@ func _process(delta: float) -> void:
 
 func _on_mouse_entered() -> void:
 	mouseOver = true
+	print("mouse hover")
 
 
 func _on_mouse_exited() -> void:
 	mouseOver = false
+	print("mouse stopped hovering")
 	

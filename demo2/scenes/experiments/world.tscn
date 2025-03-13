@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://cjfovml3n6xfw"]
+[gd_scene load_steps=3 format=3 uid="uid://cjfovml3n6xfw"]
 
 [ext_resource type="PackedScene" uid="uid://bpytfcfys8lm7" path="res://scenes/experiments/eggs.tscn" id="1_p1kjq"]
+[ext_resource type="PackedScene" uid="uid://crjqgnjlxty1p" path="res://scenes/experiments/item.tscn" id="2_37jea"]
 
 [node name="world" type="Node2D"]
 
@@ -8,4 +9,10 @@
 position = Vector2(363, 265)
 
 [node name="eggs2" parent="." instance=ExtResource("1_p1kjq")]
-position = Vector2(507, 295)
+position = Vector2(695, 128)
+
+[node name="item" parent="." instance=ExtResource("2_37jea")]
+offset_left = 187.0
+offset_top = 232.0
+offset_right = 299.0
+offset_bottom = 335.0
