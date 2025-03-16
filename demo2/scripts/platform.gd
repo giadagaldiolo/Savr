@@ -1,5 +1,6 @@
 extends StaticBody2D
 
+var ingredient = null 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -7,6 +8,12 @@ func _ready():
 	visible = true
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	pass
+func add_ingredient(obj):
+	if obj.ingredient_name != "":
+		ingredient = obj.ingredient_name
+		print("Ingredient added:", ingredient)
+
+func remove_ingredient(obj):
+	if ingredient == obj.ingredient_name:
+		ingredient = null
+		print("Ingredient removed")

@@ -7,9 +7,11 @@ var offset: Vector2
 var initialPos: Vector2
 var is_dragging = false 
 
+@export var ingredient_name: String = ""  # Name of ingredient
+
 func _ready():
 	set_process_input(true)
-	initialPos = global_position  # Ogni oggetto memorizza la sua posizione iniziale
+	initialPos = global_position  
 
 func _input(event):
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
@@ -20,6 +22,8 @@ func _input(event):
 			if is_inside_dropable and body_ref:
 				print("Picking up from platform:", body_ref.name)
 				is_inside_dropable = false
+				body_ref.remove_ingredient(self) 
+				body_ref.modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 				body_ref = null
 		elif not event.pressed and is_dragging:
 			print("Mouse released!")
@@ -28,6 +32,7 @@ func _input(event):
 			if is_inside_dropable and body_ref:
 				print("Dropped on platform:", body_ref.name)
 				tween.tween_property(self, "global_position", body_ref.global_position, 0.2).set_ease(Tween.EASE_OUT)
+				body_ref.add_ingredient(self) 
 			else:
 				print("Returning to original position")
 				tween.tween_property(self, "global_position", initialPos, 0.2).set_ease(Tween.EASE_OUT)
