@@ -54,11 +54,12 @@ position = Vector2(-45, -150)
 ingredient_name = "flour"
 
 [node name="CookButton" type="Button" parent="."]
-offset_left = 867.0
-offset_top = 883.0
-offset_right = 1274.0
-offset_bottom = 1054.0
-theme_override_font_sizes/font_size = 2
-text = "Cook"
+offset_left = 889.0
+offset_top = 854.0
+offset_right = 1296.0
+offset_bottom = 930.0
+theme_override_font_sizes/font_size = 30
+text = "Cook
+"
 
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_button_pressed"]
