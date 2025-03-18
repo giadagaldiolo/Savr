@@ -8,10 +8,27 @@ var initialPos: Vector2
 var is_dragging = false 
 
 @export var ingredient_name: String = ""  # Name of ingredient
+@export var image_path: String = ""  # Path for image of ingredient
+@export var scale_factor: float = 0.03
+
+var sprite: Sprite2D  # Nodo Sprite per l'immagine dell'ingredient
+
 
 func _ready():
 	set_process_input(true)
 	initialPos = global_position  
+	
+	sprite = Sprite2D.new()
+	add_child(sprite)
+	
+
+	var texture = load("res://assets/" + image_path)  
+	if texture:
+		sprite.texture = texture  
+		sprite.scale = Vector2(scale_factor, scale_factor)  # Ridimensiona l'immagine
+	else:
+		print("Immagine non trovata per l'ingrediente:", ingredient_name)
+
 
 func _input(event):
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:

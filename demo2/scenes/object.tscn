@@ -1,7 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://d0nlqydh7yjqh"]
+[gd_scene load_steps=3 format=3 uid="uid://d0nlqydh7yjqh"]
 
 [ext_resource type="Script" path="res://scripts/object.gd" id="1_57twy"]
-[ext_resource type="Texture2D" uid="uid://dtjbaiw50lgmd" path="res://icon.svg" id="2_0lj3h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_284jm"]
 size = Vector2(124, 122.5)
@@ -12,7 +11,6 @@ script = ExtResource("1_57twy")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(6, 1)
-texture = ExtResource("2_0lj3h")
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(2, 2)

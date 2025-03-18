@@ -44,14 +44,19 @@ position = Vector2(800, 750)
 [node name="object2" parent="." instance=ExtResource("1_bdasn")]
 position = Vector2(-400, -150)
 ingredient_name = "eggs"
+image_path = "eggs.png"
+scale_factor = 0.035
 
 [node name="object3" parent="." instance=ExtResource("1_bdasn")]
 position = Vector2(-400, 450)
 ingredient_name = "milk"
+image_path = "milk.png"
+scale_factor = 0.04
 
 [node name="object" parent="." instance=ExtResource("1_bdasn")]
 position = Vector2(-45, -150)
 ingredient_name = "flour"
+image_path = "flour.png"
 
 [node name="CookButton" type="Button" parent="."]
 offset_left = 889.0
