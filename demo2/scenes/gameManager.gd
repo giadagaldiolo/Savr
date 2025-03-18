@@ -4,10 +4,13 @@ extends Node
 @export var cook_button: NodePath  # Pulsante "Cook"
 
 # Possibili ricette valide per questo livello
-var correct_recipes = [
-	["eggs", "flour"],  # Pasta
-	["eggs", "milk"]    # Omelette
-]
+var correct_recipes = {
+	"pasta": ["eggs", "flour"],
+	"omelette": ["eggs", "milk"]   
+}
+
+
+var current_recipe_name: String = ""  # Nome della ricetta corretta
 
 func _ready():
 	get_node(cook_button).connect("pressed", Callable(self, "_on_cook_pressed"))
@@ -15,23 +18,29 @@ func _ready():
 func _on_cook_pressed():
 	var placed_ingredients = []
 
-	# Legge gli ingredienti presenti sulle piattaforme
+	# read ingredients on platforms
 	for platform_path in platforms:
 		var platform = get_node(platform_path)
-		if platform.has_method("get_ingredient"):  # Controlla se la piattaforma ha un ingrediente
+		if platform.has_method("get_ingredient"):  
 			var ingredient = platform.get_ingredient()
 			if ingredient:
 				placed_ingredients.append(ingredient)
+	print(placed_ingredients)
 
 	# Ordina gli ingredienti raccolti
-	placed_ingredients.sort()
+	var placed_ingredients_set = {}  # Usa un dizionario come un Set
+	for ingredient in placed_ingredients:
+		placed_ingredients_set[ingredient] = true 
 
 	# Controlla se la combinazione è in `correct_recipes`
-	for recipe in correct_recipes:
-		var sorted_recipe = recipe.duplicate()
-		sorted_recipe.sort()
-		if placed_ingredients == sorted_recipe:
-			print("Correct recipe!")
+	for recipe_name in correct_recipes.keys():
+		var recipe_ingredients_set = {}  # Crea un set per la ricetta usando un dizionario
+		for ingredient in correct_recipes[recipe_name]:
+			recipe_ingredients_set[ingredient] = true  # Aggiungi gli ingredienti come chiavi
+			
+		if placed_ingredients_set == recipe_ingredients_set:
+			print("Correct recipe:", recipe_name)
+			current_recipe_name = recipe_name  # Memorizza il nome della ricetta corretta
 			return
 	
 	print("Wrong ingredients!")

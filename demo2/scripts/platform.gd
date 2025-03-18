@@ -7,7 +7,9 @@ func _ready():
 	modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 	visible = true
 
-
+func get_ingredient():
+	return ingredient
+	
 func add_ingredient(obj):
 	if obj.ingredient_name != "":
 		ingredient = obj.ingredient_name

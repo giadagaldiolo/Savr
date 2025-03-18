@@ -12,6 +12,7 @@ position = Vector2(533, 305)
 zoom = Vector2(0.5, 0.5)
 
 [node name="GameManager" type="Node2D" parent="."]
+position = Vector2(-548, -279)
 script = ExtResource("1_alowj")
 platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
 cook_button = NodePath("../CookButton")
@@ -53,8 +54,10 @@ position = Vector2(-45, -150)
 ingredient_name = "flour"
 
 [node name="CookButton" type="Button" parent="."]
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 867.0
+offset_top = 883.0
+offset_right = 1274.0
+offset_bottom = 1054.0
 theme_override_font_sizes/font_size = 2
 text = "Cook"
 
