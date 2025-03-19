@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://c2rpp2v5ac7sf"]
 
-[ext_resource type="Script" path="res://scenes/gameManager.gd" id="1_alowj"]
+[ext_resource type="Script" path="res://scripts/gameManager.gd" id="1_alowj"]
 [ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/object.tscn" id="1_bdasn"]
 [ext_resource type="PackedScene" uid="uid://1ra5mbcksrdw" path="res://scenes/platform.tscn" id="2_ygiiq"]
 
