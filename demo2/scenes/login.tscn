@@ -1,7 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=3 format=3 uid="uid://drv4fyqjxito6"]
 
-[ext_resource type="Script" path="res://scenes/login.gd" id="1_41okf"]
-[ext_resource type="Script" path="res://scenes/http_request.gd" id="2_w0s66"]
+[ext_resource type="Script" path="res://scripts/login.gd" id="1_41okf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(0.384924, 0.668523, 0.544554, 1)
@@ -17,7 +16,6 @@ grow_vertical = 2
 script = ExtResource("1_41okf")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
-script = ExtResource("2_w0s66")
 
 [node name="LoginPanel" type="Panel" parent="."]
 layout_mode = 1
@@ -63,3 +61,6 @@ text = "Login
 [node name="SignUpButton" type="Button" parent="LoginPanel/VBoxContainer"]
 layout_mode = 2
 text = "Sign Up"
+
+[connection signal="pressed" from="LoginPanel/VBoxContainer/LoginButton" to="." method="_on_login_button_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/SignUpButton" to="." method="_on_sign_up_button_pressed"]
