@@ -1,6 +1,7 @@
-[gd_scene load_steps=7 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=8 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" path="res://scripts/gameManager.gd" id="1_w5qn1"]
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
 [ext_resource type="PackedScene" uid="uid://1ra5mbcksrdw" path="res://scenes/platform.tscn" id="2_e3tn3"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="3_e06ye"]
 [ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/object.tscn" id="3_f1cy3"]
@@ -20,68 +21,73 @@ script = ExtResource("1_w5qn1")
 platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
 cook_button = NodePath("../CookButton")
 
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(521, 316.5)
+scale = Vector2(1.944, 1.422)
+texture = ExtResource("2_130oc")
+
 [node name="fridge" type="Sprite2D" parent="."]
-position = Vector2(30.4688, 334)
+position = Vector2(320.469, 748.438)
 scale = Vector2(0.20549, 0.206111)
 texture = ExtResource("4_t3kxh")
 
 [node name="pan" type="Sprite2D" parent="."]
-position = Vector2(1621, 357)
-scale = Vector2(1.7373, 1.61426)
+position = Vector2(1775.5, 649)
+scale = Vector2(1.37793, 1.33789)
 texture = ExtResource("3_e06ye")
 
 [node name="shelf" type="Sprite2D" parent="."]
-position = Vector2(-827, 281)
+position = Vector2(-808, 703.25)
 scale = Vector2(0.275391, 0.357544)
 texture = ExtResource("6_tm046")
 
 [node name="Platform" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1610, 256)
+position = Vector2(1703.5, 570)
 
 [node name="Platform2" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1117, 47)
+position = Vector2(1413.5, 406)
 
 [node name="Platform3" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1275, 356)
+position = Vector2(1515.5, 627)
 
 [node name="Platform4" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1440, 46)
+position = Vector2(1586.5, 403)
 
 [node name="Platform5" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(974, 266)
+position = Vector2(1323.5, 577)
 
 [node name="Platform6" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1566, 527)
+position = Vector2(1694.5, 753)
 
 [node name="Platform7" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1315, 691)
+position = Vector2(1514.5, 842)
 
 [node name="Platform8" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1011, 520)
+position = Vector2(1320.5, 767)
 
 [node name="object2" parent="." instance=ExtResource("3_f1cy3")]
-position = Vector2(-215, 182)
+position = Vector2(75, 596.438)
 ingredient_name = "eggs"
 image_path = "eggs.png"
 scale_factor = 0.035
 
 [node name="object3" parent="." instance=ExtResource("3_f1cy3")]
-position = Vector2(179, 627)
+position = Vector2(469, 1041.44)
 ingredient_name = "milk"
 image_path = "milk.png"
 scale_factor = 0.04
 
 [node name="object" parent="." instance=ExtResource("3_f1cy3")]
-position = Vector2(-673, 116)
+position = Vector2(-654, 538.25)
 ingredient_name = "flour"
 image_path = "flour.png"
 
 [node name="CookButton" type="Button" parent="."]
-offset_left = 1084.0
-offset_top = 878.0
-offset_right = 1491.0
-offset_bottom = 954.0
-theme_override_font_sizes/font_size = 30
+offset_left = 1272.0
+offset_top = 1108.0
+offset_right = 1770.0
+offset_bottom = 1233.0
+theme_override_font_sizes/font_size = 65
 text = "Cook
 "
 

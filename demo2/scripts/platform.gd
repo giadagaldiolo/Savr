@@ -5,7 +5,7 @@ var ingredient = null
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	modulate = Color(Color.MEDIUM_PURPLE, 0.7)
-	visible = true
+	visible = false
 
 func get_ingredient():
 	return ingredient
