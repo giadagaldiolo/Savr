@@ -20,6 +20,7 @@ position = Vector2(-548, -279)
 script = ExtResource("1_w5qn1")
 platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
 cook_button = NodePath("../CookButton")
+recipe_list_label = NodePath("../RecipesListLabel")
 
 [node name="background" type="Sprite2D" parent="."]
 position = Vector2(521, 316.5)
@@ -90,5 +91,13 @@ offset_bottom = 1233.0
 theme_override_font_sizes/font_size = 65
 text = "Cook
 "
+
+[node name="RecipesListLabel" type="Label" parent="."]
+offset_left = -18.0
+offset_top = -617.0
+offset_right = 638.0
+offset_bottom = -39.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 60
 
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_button_pressed"]

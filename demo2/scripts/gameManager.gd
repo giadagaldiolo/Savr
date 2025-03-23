@@ -1,9 +1,10 @@
 extends Node
 
 @export var platforms: Array[NodePath]  # Lista delle piattaforme della pentola
-@export var cook_button: NodePath  # Pulsante "Cook"
+@export var cook_button: NodePath  # button "Cook"
+@export var recipe_list_label: NodePath  # Nodo Label per la lista delle ricette
 
-# Possibili ricette valide per questo livello
+# possible recipes for this level
 var correct_recipes = {
 	"pasta": ["eggs", "flour"],
 	"omelette": ["eggs", "milk"]   
@@ -14,6 +15,17 @@ var current_recipe_name: String = ""  # Nome della ricetta corretta
 
 func _ready():
 	get_node(cook_button).connect("pressed", Callable(self, "_on_cook_pressed"))
+	update_recipe_list();
+	
+
+func update_recipe_list():
+	var label = get_node(recipe_list_label)
+	
+	var recipe_text = "Available Recipes:\n"
+	for recipe_name in correct_recipes.keys():
+		recipe_text += "- " + recipe_name + "\n"
+	
+	label.text = recipe_text
 
 func _on_cook_pressed():
 	var placed_ingredients = []
