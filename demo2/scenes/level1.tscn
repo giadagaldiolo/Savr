@@ -21,6 +21,7 @@ script = ExtResource("1_w5qn1")
 platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
 cook_button = NodePath("../CookButton")
 recipe_list_label = NodePath("../RecipesListLabel")
+reset_button = NodePath("../ResetPositionButton")
 
 [node name="background" type="Sprite2D" parent="."]
 position = Vector2(521, 316.5)
@@ -66,28 +67,28 @@ position = Vector2(1514.5, 842)
 [node name="Platform8" parent="." instance=ExtResource("2_e3tn3")]
 position = Vector2(1320.5, 767)
 
-[node name="object2" parent="." instance=ExtResource("3_f1cy3")]
+[node name="object2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(75, 596.438)
 ingredient_name = "eggs"
 image_path = "eggs.png"
 scale_factor = 0.035
 
-[node name="object3" parent="." instance=ExtResource("3_f1cy3")]
+[node name="object3" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(469, 1041.44)
 ingredient_name = "milk"
 image_path = "milk.png"
 scale_factor = 0.04
 
-[node name="object" parent="." instance=ExtResource("3_f1cy3")]
+[node name="object" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(-654, 538.25)
 ingredient_name = "flour"
 image_path = "flour.png"
 
 [node name="CookButton" type="Button" parent="."]
-offset_left = 1272.0
-offset_top = 1108.0
-offset_right = 1770.0
-offset_bottom = 1233.0
+offset_left = 1013.0
+offset_top = 1116.0
+offset_right = 1511.0
+offset_bottom = 1241.0
 theme_override_font_sizes/font_size = 65
 text = "Cook
 "
@@ -100,4 +101,13 @@ offset_bottom = -39.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 60
 
-[connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_button_pressed"]
+[node name="ResetPositionButton" type="Button" parent="."]
+offset_left = 1562.0
+offset_top = 1115.0
+offset_right = 2193.0
+offset_bottom = 1240.0
+theme_override_font_sizes/font_size = 65
+text = "Reset positions"
+
+[connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]
+[connection signal="pressed" from="ResetPositionButton" to="GameManager" method="_on_reset_pressed"]

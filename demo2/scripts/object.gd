@@ -15,6 +15,7 @@ var sprite: Sprite2D  # Nodo Sprite per l'immagine dell'ingredient
 
 
 func _ready():
+	add_to_group("ingredient")
 	set_process_input(true)
 	initialPos = global_position  
 	
