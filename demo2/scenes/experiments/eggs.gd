@@ -1,6 +1,9 @@
 extends Area2D
 
 
+@onready var list_object_hovering: Node = $"../ListObjectHovering"
+
+
 var mouseOver : bool
 
 var mousePosition : Vector2 = Vector2.ZERO
@@ -26,9 +29,13 @@ func _process(delta: float) -> void:
 func _on_mouse_entered() -> void:
 	mouseOver = true
 	print("mouse hover")
-
+	var manager: HoverManager = get_node("../ListObjectHovering")
+	manager.add_object(self)
+	
 
 func _on_mouse_exited() -> void:
 	mouseOver = false
 	print("mouse stopped hovering")
+	var manager: HoverManager = get_node("../ListObjectHovering")
+	manager.remove_object(self)
 	
