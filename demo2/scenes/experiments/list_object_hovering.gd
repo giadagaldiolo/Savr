@@ -32,5 +32,11 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
+	if not Input.is_action_pressed("Click"):
+		hovered_objects.clear()
+	
 	print(hovered_objects, "     top object: ", get_top_object())
 	pass
+	
+	

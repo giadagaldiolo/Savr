@@ -37,8 +37,9 @@ func _on_mouse_entered() -> void:
 	
 
 func _on_mouse_exited() -> void:
-	mouseOver = false
 	print("mouse stopped hovering")
+	if not Input.is_action_pressed("Click"):
+		mouseOver = false
+		manager.remove_object(self)
 	
-	manager.remove_object(self)
 	
