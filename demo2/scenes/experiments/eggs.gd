@@ -2,6 +2,7 @@ extends Area2D
 
 
 @onready var list_object_hovering: Node = $"../ListObjectHovering"
+var manager: HoverManager
 
 
 var mouseOver : bool
@@ -11,7 +12,7 @@ var direction : Vector2
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	
+	manager = get_node("../ListObjectHovering")
 	pass # Replace with function body.
 
 
@@ -20,7 +21,9 @@ func _process(delta: float) -> void:
 	direction = get_global_mouse_position() - mousePosition
 	
 	if Input.is_action_pressed("Click") and mouseOver and direction != Vector2.ZERO:
-		global_position += direction
+		if manager.get_top_object() == self:
+			global_position += direction
+		
 		
 	mousePosition = get_global_mouse_position()
 	
@@ -29,13 +32,13 @@ func _process(delta: float) -> void:
 func _on_mouse_entered() -> void:
 	mouseOver = true
 	print("mouse hover")
-	var manager: HoverManager = get_node("../ListObjectHovering")
+	
 	manager.add_object(self)
 	
 
 func _on_mouse_exited() -> void:
 	mouseOver = false
 	print("mouse stopped hovering")
-	var manager: HoverManager = get_node("../ListObjectHovering")
+	
 	manager.remove_object(self)
 	

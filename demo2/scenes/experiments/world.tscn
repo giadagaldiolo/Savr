@@ -10,6 +10,7 @@
 position = Vector2(363, 265)
 
 [node name="eggs2" parent="." instance=ExtResource("1_p1kjq")]
+z_index = 4
 position = Vector2(695, 128)
 
 [node name="item" parent="." instance=ExtResource("2_37jea")]
