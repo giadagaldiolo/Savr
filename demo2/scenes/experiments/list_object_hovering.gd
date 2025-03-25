@@ -36,7 +36,7 @@ func _process(delta: float) -> void:
 	if not Input.is_action_pressed("Click"):
 		hovered_objects.clear()
 	
-	print(hovered_objects, "     top object: ", get_top_object())
+	#print(hovered_objects, "     top object: ", get_top_object())
 	pass
 	
 	
