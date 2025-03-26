@@ -18,7 +18,7 @@ zoom = Vector2(0.5, 0.5)
 [node name="GameManager" type="Node2D" parent="."]
 position = Vector2(-548, -279)
 script = ExtResource("1_w5qn1")
-platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
+platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8"), NodePath("../Platform9"), NodePath("../Platform10"), NodePath("../Platform11"), NodePath("../Platform12"), NodePath("../Platform13")])
 cook_button = NodePath("../CookButton")
 recipe_list_label = NodePath("../RecipesListLabel")
 reset_button = NodePath("../ResetPositionButton")
@@ -44,28 +44,43 @@ scale = Vector2(0.275391, 0.357544)
 texture = ExtResource("6_tm046")
 
 [node name="Platform" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1703.5, 570)
+position = Vector2(1613, 567)
 
 [node name="Platform2" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1413.5, 406)
+position = Vector2(1339, 414)
 
 [node name="Platform3" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1515.5, 627)
+position = Vector2(1433, 574)
 
 [node name="Platform4" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1586.5, 403)
+position = Vector2(1504, 414)
 
 [node name="Platform5" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1323.5, 577)
+position = Vector2(1259, 569)
 
 [node name="Platform6" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1694.5, 753)
+position = Vector2(1631, 726)
 
 [node name="Platform7" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1514.5, 842)
+position = Vector2(1468, 743)
 
 [node name="Platform8" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1320.5, 767)
+position = Vector2(1304, 751)
+
+[node name="Platform9" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1469, 894)
+
+[node name="Platform10" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1649, 881)
+
+[node name="Platform11" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1777, 542)
+
+[node name="Platform12" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1665, 403)
+
+[node name="Platform13" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1782, 720)
 
 [node name="object2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(75, 596.438)
