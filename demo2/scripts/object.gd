@@ -48,9 +48,15 @@ func _input(event):
 			is_dragging = false
 			var tween = get_tree().create_tween()
 			if is_inside_dropable and body_ref:
-				print("Dropped on platform:", body_ref.name)
-				tween.tween_property(self, "global_position", body_ref.global_position, 0.2).set_ease(Tween.EASE_OUT)
-				body_ref.add_ingredient(self) 
+				# Check if the body_ref already contains an ingredient
+				if body_ref.has_ingredient():
+					# If so, return the ingredient to its original position
+					print("Platform already has an ingredient, returning to initial position")
+					tween.tween_property(self, "global_position", initialPos, 0.2).set_ease(Tween.EASE_OUT)
+				else:
+					print("Dropped on platform:", body_ref.name)
+					tween.tween_property(self, "global_position", body_ref.global_position, 0.2).set_ease(Tween.EASE_OUT)
+					body_ref.add_ingredient(self) 
 			else:
 				print("Returning to original position")
 				tween.tween_property(self, "global_position", initialPos, 0.2).set_ease(Tween.EASE_OUT)
