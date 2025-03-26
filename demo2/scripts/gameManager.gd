@@ -8,8 +8,8 @@ extends Node
 
 # possible recipes for this level
 var correct_recipes = {
-	"pasta": ["eggs", "flour"],
-	"omelette": ["eggs", "milk"]   
+	"pasta": {"ingredients": ["eggs", "flour"], "discovered": false},
+	"omelette": {"ingredients" : ["eggs", "milk"], "discovered" : false}  
 }
 
 
@@ -31,7 +31,11 @@ func update_recipe_list():
 	
 	var recipe_text = "Available Recipes:\n"
 	for recipe_name in correct_recipes.keys():
-		recipe_text += "- " + recipe_name + "\n"
+		# Check if the recipe is discovered
+		if correct_recipes[recipe_name]["discovered"]:
+			recipe_text += "\u2713 " + recipe_name + "\n"  # Checkmark for discovered recipes
+		else:
+			recipe_text += "\u25A0 " + recipe_name + "\n"  # Square for undiscovered recipes
 	
 	label.text = recipe_text
 
@@ -55,11 +59,13 @@ func _on_cook_pressed():
 	# Controlla se la combinazione è in `correct_recipes`
 	for recipe_name in correct_recipes.keys():
 		var recipe_ingredients_set = {}  # Crea un set per la ricetta usando un dizionario
-		for ingredient in correct_recipes[recipe_name]:
+		for ingredient in correct_recipes[recipe_name]["ingredients"]:
 			recipe_ingredients_set[ingredient] = true  # Aggiungi gli ingredienti come chiavi
 			
 		if placed_ingredients_set == recipe_ingredients_set:
 			print("Correct recipe:", recipe_name)
+			correct_recipes[recipe_name]["discovered"] = true
+			update_recipe_list()
 			current_recipe_name = recipe_name  # Memorizza il nome della ricetta corretta
 			return
 	
