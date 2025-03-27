@@ -41,7 +41,6 @@ func _input(event):
 				print("Picking up from platform:", body_ref.name)
 				is_inside_dropable = false
 				body_ref.remove_ingredient(self) 
-				body_ref.modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 				body_ref = null
 		elif not event.pressed and is_dragging:
 			print("Mouse released!")
@@ -76,13 +75,11 @@ func _on_area_2d_mouse_exited():
 func _on_area_2d_body_entered(body):
 	if body.is_in_group("dropable"):
 		is_inside_dropable = true
-		body.modulate = Color(Color.REBECCA_PURPLE, 1)
 		body_ref = body
 		print("Entered platform:", body.name)
 
 func _on_area_2d_body_exited(body):
 	if body == body_ref:
 		#is_inside_dropable = false
-		body.modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 		body_ref = null
 		print("Exited platform:", body.name)

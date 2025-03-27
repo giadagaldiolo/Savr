@@ -27,7 +27,7 @@ func register_user(email, password, level):
 		"X-Appwrite-Project: " + PROJECT_ID
 	]
 	var body = JSON.stringify({
-		"userId": "0ciao", # find a qay to randomize it
+		"userId": "0ciao", # find a way to randomize it
 		"email": email,
 		"password": password
 	})

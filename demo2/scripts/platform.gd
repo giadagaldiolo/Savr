@@ -18,7 +18,9 @@ func add_ingredient(obj):
 func remove_ingredient(obj):
 	if ingredient == obj.ingredient_name:
 		ingredient = null
+		obj.body_ref = null
 		print("Ingredient removed")
+
 		
 func has_ingredient():
 	return ingredient != null
