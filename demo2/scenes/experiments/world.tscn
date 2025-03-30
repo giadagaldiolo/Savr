@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bpytfcfys8lm7" path="res://scenes/experiments/eggs.tscn" id="1_p1kjq"]
 [ext_resource type="PackedScene" uid="uid://crjqgnjlxty1p" path="res://scenes/experiments/item.tscn" id="2_37jea"]
-[ext_resource type="Script" path="res://scenes/experiments/list_object_hovering.gd" id="3_gkbl1"]
+[ext_resource type="Script" uid="uid://dxh6eaao5ba0m" path="res://scenes/experiments/list_object_hovering.gd" id="3_gkbl1"]
 
 [node name="world" type="Node2D"]
 

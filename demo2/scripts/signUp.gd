@@ -14,7 +14,22 @@ func _ready():
 		http_request.connect("request_completed", Callable(self, "_on_request_completed"))
 	else:
 		print("Errore: HttpRequest non trovato nella scena!")
-		
+	
+# Funzione per generare un ID univoco
+# Funzione per generare un ID univoco
+func generate_unique_user_id() -> String:
+	# Ottieni la stringa dell'ora attuale dal sistema usando Time
+	var time_string = Time.get_datetime_string_from_system()
+
+	# Ottieni il timestamp Unix da quella stringa usando Time
+	var sys_time = Time.get_unix_time_from_datetime_string(time_string)
+
+	# Genera un valore casuale
+	var random_value = randi()
+
+	# Combina il timestamp con il valore casuale per creare un ID univoco
+	return str(sys_time) + "_" + str(random_value)
+	
 # Funzione per registrare un utente
 func register_user(email, password, level):
 	var url = APPWRITE_URL + "/account"
@@ -22,8 +37,9 @@ func register_user(email, password, level):
 		"Content-Type: application/json",
 		"X-Appwrite-Project: " + PROJECT_ID
 	]
+	var user_id = generate_unique_user_id()  # Genera un ID unico per l'utente
 	var body = JSON.stringify({
-		"userId": "0ciao", # find a way to randomize it
+		"userId": user_id, 
 		"email": email,
 		"password": password
 	})
@@ -90,6 +106,7 @@ func _on_sign_up_button_pressed():
 	var level = 1  # Livello iniziale dell'utente
 	print("Email:", email, "Password:", password)
 	register_user(email, password, level)
+	get_tree().change_scene_to_file("res://scenes/login.tscn")
 	
 func _on_LoginPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/login.tscn")

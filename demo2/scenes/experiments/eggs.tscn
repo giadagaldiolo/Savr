@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://bpytfcfys8lm7"]
 
-[ext_resource type="Script" path="res://scenes/experiments/eggs.gd" id="1_3wm4b"]
+[ext_resource type="Script" uid="uid://by63b2qkn3e7m" path="res://scenes/experiments/eggs.gd" id="1_3wm4b"]
 [ext_resource type="Texture2D" uid="uid://13hmbrd2b4x5" path="res://assets/eggs.png" id="1_kv8k0"]
 [ext_resource type="Texture2D" uid="uid://2sk8d04uxk81" path="res://1pixel.png" id="3_sa8q1"]
 

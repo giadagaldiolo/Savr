@@ -69,6 +69,7 @@ func _on_login_button_pressed():
 	var email = $LoginPanel/VBoxContainer/EmailInput.text
 	var password = $LoginPanel/VBoxContainer/PasswordInput.text
 	login_user(email, password)
+	get_tree().change_scene_to_file("res://scenes/level1.tscn")
 	
 func _on_SignUpPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/signUp.tscn")
