@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=9 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" path="res://scripts/login.gd" id="1_41okf"]
 
@@ -17,6 +17,9 @@ outline_size = 8
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gn6qs"]
 bg_color = Color(0.75, 0.131836, 0.436089, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2stvp"]
+bg_color = Color(0.74902, 0.133333, 0.435294, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
 bg_color = Color(1, 1, 1, 1)
@@ -122,10 +125,11 @@ theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Not a member? 
 "
 
-[node name="SignUpButton" type="Button" parent="LoginPanel/HBoxContainer"]
+[node name="LoginPageButton" type="Button" parent="LoginPanel/HBoxContainer"]
 layout_mode = 2
+theme_override_styles/hover = SubResource("StyleBoxFlat_2stvp")
 theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
 text = "Sign Up"
 
 [connection signal="pressed" from="LoginPanel/VBoxContainer/LoginButton" to="." method="_on_login_button_pressed"]
-[connection signal="pressed" from="LoginPanel/HBoxContainer/SignUpButton" to="." method="_on_sign_up_button_pressed"]
+[connection signal="pressed" from="LoginPanel/HBoxContainer/LoginPageButton" to="." method="_on_SignUpPage_button_pressed"]

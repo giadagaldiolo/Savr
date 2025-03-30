@@ -1,6 +1,6 @@
 [gd_scene load_steps=8 format=3 uid="uid://bop533kplbrwd"]
 
-[ext_resource type="Script" path="res://scripts/login.gd" id="1_tynxh"]
+[ext_resource type="Script" path="res://scripts/signUp.gd" id="1_vaamq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(1, 1, 1, 1)
@@ -21,14 +21,14 @@ bg_color = Color(0.75, 0.131836, 0.436089, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
 bg_color = Color(1, 1, 1, 1)
 
-[node name="Login" type="Control"]
+[node name="signUp" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_tynxh")
+script = ExtResource("1_vaamq")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
 
@@ -92,7 +92,7 @@ size_flags_stretch_ratio = 15.29
 placeholder_text = "🔓︎   Password "
 secret = true
 
-[node name="LoginButton" type="Button" parent="LoginPanel/VBoxContainer"]
+[node name="SingUpButton" type="Button" parent="LoginPanel/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_vertical = 2
@@ -121,9 +121,10 @@ theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Already a member? 
 "
 
-[node name="SignUpButton" type="Button" parent="LoginPanel/HBoxContainer"]
+[node name="LoginPageButton" type="Button" parent="LoginPanel/HBoxContainer"]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
 text = "Login"
 
-[connection signal="pressed" from="LoginPanel/VBoxContainer/LoginButton" to="." method="_on_login_button_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/SingUpButton" to="." method="_on_sign_up_button_pressed"]
+[connection signal="pressed" from="LoginPanel/HBoxContainer/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
