@@ -1,10 +1,34 @@
-[gd_scene load_steps=9 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=10 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_nw41r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(1, 1, 1, 1)
 border_blend = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2stvp"]
+bg_color = Color(0.749, 0.133, 0.435, 0.629)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
+bg_color = Color(0.592157, 0.592157, 0.592157, 1)
+border_color = Color(0.596078, 0.596078, 0.596078, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
 
 [sub_resource type="Theme" id="Theme_2fea0"]
 
@@ -18,12 +42,6 @@ outline_size = 8
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gn6qs"]
 bg_color = Color(0.75, 0.131836, 0.436089, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2stvp"]
-bg_color = Color(0.74902, 0.133333, 0.435294, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
-bg_color = Color(1, 1, 1, 1)
-
 [node name="Login" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -32,6 +50,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_41okf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(803, 451)
+scale = Vector2(0.894, 0.803)
+texture = ExtResource("2_nw41r")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
 
@@ -49,6 +72,16 @@ offset_bottom = 280.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_107y2")
+
+[node name="SignInPageButton" type="Button" parent="LoginPanel"]
+layout_mode = 2
+offset_left = 299.0
+offset_top = 546.0
+offset_right = 358.0
+offset_bottom = 570.0
+theme_override_styles/hover = SubResource("StyleBoxFlat_2stvp")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
+text = "Sign Up"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="LoginPanel"]
 layout_mode = 1
@@ -116,20 +149,16 @@ anchor_right = -0.086
 anchor_bottom = 0.019
 offset_left = 212.0
 offset_top = 533.6
-offset_right = 403.0
-offset_bottom = 578.6
+offset_right = 336.0
+offset_bottom = 582.6
 
 [node name="Label" type="Label" parent="LoginPanel/HBoxContainer"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Not a member? 
 "
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="LoginPageButton" type="Button" parent="LoginPanel/HBoxContainer"]
-layout_mode = 2
-theme_override_styles/hover = SubResource("StyleBoxFlat_2stvp")
-theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
-text = "Sign Up"
-
+[connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/LoginButton" to="." method="_on_login_button_pressed"]
-[connection signal="pressed" from="LoginPanel/HBoxContainer/LoginPageButton" to="." method="_on_SignUpPage_button_pressed"]

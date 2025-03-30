@@ -1,10 +1,29 @@
-[gd_scene load_steps=8 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=10 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(1, 1, 1, 1)
 border_blend = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_47uug"]
+bg_color = Color(0.749, 0.133, 0.435, 0.718)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 3.0
+expand_margin_right = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
+bg_color = Color(0.596078, 0.596078, 0.596078, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 3.0
+expand_margin_right = 3.0
 
 [sub_resource type="Theme" id="Theme_2fea0"]
 
@@ -18,9 +37,6 @@ outline_size = 8
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gn6qs"]
 bg_color = Color(0.75, 0.131836, 0.436089, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
-bg_color = Color(1, 1, 1, 1)
-
 [node name="signUp" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -29,6 +45,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_vaamq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1137, 549)
+texture = ExtResource("2_47uug")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
 
@@ -46,6 +66,18 @@ offset_bottom = 280.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_107y2")
+
+[node name="LoginPageButton" type="Button" parent="LoginPanel"]
+layout_mode = 2
+offset_left = 327.0
+offset_top = 546.0
+offset_right = 372.0
+offset_bottom = 569.0
+theme_override_styles/hover = SubResource("StyleBoxFlat_47uug")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
+text = "Login"
+alignment = 0
+clip_text = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="LoginPanel"]
 layout_mode = 1
@@ -120,11 +152,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Already a member? 
 "
+horizontal_alignment = 1
 
-[node name="LoginPageButton" type="Button" parent="LoginPanel/HBoxContainer"]
-layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
-text = "Login"
-
+[connection signal="pressed" from="LoginPanel/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/SingUpButton" to="." method="_on_sign_up_button_pressed"]
-[connection signal="pressed" from="LoginPanel/HBoxContainer/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
