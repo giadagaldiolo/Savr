@@ -1,10 +1,25 @@
-[gd_scene load_steps=3 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=8 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" path="res://scripts/login.gd" id="1_41okf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
-bg_color = Color(0.384924, 0.668523, 0.544554, 1)
+bg_color = Color(1, 1, 1, 1)
 border_blend = true
+
+[sub_resource type="Theme" id="Theme_2fea0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_k3vs5"]
+font_size = 25
+font_color = Color(0, 0, 0, 1)
+outline_size = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rsr1t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gn6qs"]
+bg_color = Color(0.75, 0.131836, 0.436089, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2kt5k"]
+bg_color = Color(1, 1, 1, 1)
 
 [node name="Login" type="Control"]
 layout_mode = 3
@@ -19,48 +34,98 @@ script = ExtResource("1_41okf")
 
 [node name="LoginPanel" type="Panel" parent="."]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 234.0
+offset_top = -320.0
+offset_right = 734.0
+offset_bottom = 280.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_107y2")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="LoginPanel"]
 layout_mode = 1
-anchors_preset = 14
-anchor_top = 0.5
+anchors_preset = -1
+anchor_left = 0.11
 anchor_right = 1.0
-anchor_bottom = 0.5
-offset_top = -95.0
-offset_bottom = 95.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 56.0
+offset_right = -55.0
+offset_bottom = -39.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 0
 alignment = 1
 
 [node name="Label" type="Label" parent="LoginPanel/VBoxContainer"]
 layout_mode = 2
-text = "Email"
+size_flags_vertical = 3
+size_flags_stretch_ratio = 12.25
+theme = SubResource("Theme_2fea0")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "LOGIN
+"
+label_settings = SubResource("LabelSettings_k3vs5")
+horizontal_alignment = 1
+vertical_alignment = 3
+uppercase = true
 
 [node name="EmailInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-
-[node name="Label2" type="Label" parent="LoginPanel/VBoxContainer"]
-layout_mode = 2
-text = "Password"
+size_flags_vertical = 6
+size_flags_stretch_ratio = 13.62
+localize_numeral_system = false
+theme_override_constants/minimum_character_width = 10
+placeholder_text = "✉   Email"
 
 [node name="PasswordInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
+size_flags_vertical = 2
+size_flags_stretch_ratio = 15.29
+placeholder_text = "🔓︎   Password "
 secret = true
 
 [node name="LoginButton" type="Button" parent="LoginPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
-text = "Login
+size_flags_vertical = 2
+size_flags_stretch_ratio = 31.35
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_styles/hover = SubResource("StyleBoxFlat_rsr1t")
+theme_override_styles/normal = SubResource("StyleBoxFlat_gn6qs")
+text = "LOGIN
 "
 
-[node name="SignUpButton" type="Button" parent="LoginPanel/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="LoginPanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.086
+anchor_top = 0.019
+anchor_right = -0.086
+anchor_bottom = 0.019
+offset_left = 212.0
+offset_top = 533.6
+offset_right = 403.0
+offset_bottom = 578.6
+
+[node name="Label" type="Label" parent="LoginPanel/HBoxContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
+text = "Not a member? 
+"
+
+[node name="SignUpButton" type="Button" parent="LoginPanel/HBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_2kt5k")
 text = "Sign Up"
 
 [connection signal="pressed" from="LoginPanel/VBoxContainer/LoginButton" to="." method="_on_login_button_pressed"]
-[connection signal="pressed" from="LoginPanel/VBoxContainer/SignUpButton" to="." method="_on_sign_up_button_pressed"]
+[connection signal="pressed" from="LoginPanel/HBoxContainer/SignUpButton" to="." method="_on_sign_up_button_pressed"]

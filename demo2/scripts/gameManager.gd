@@ -35,7 +35,7 @@ func update_recipe_list():
 		if correct_recipes[recipe_name]["discovered"]:
 			recipe_text += "\u2713 " + recipe_name + "\n"  # Checkmark for discovered recipes
 		else:
-			recipe_text += "\u25A0 " + recipe_name + "\n"  # Square for undiscovered recipes
+			recipe_text += "☐ " + recipe_name + "\n"  # Square for undiscovered recipes
 	
 	label.text = recipe_text
 
