@@ -92,5 +92,4 @@ func _on_sign_up_button_pressed():
 	register_user(email, password, level)
 	
 func _on_LoginPage_button_pressed():
-	var new_scene = preload("res://scenes/login.tscn")
-	get_tree().change_scene_to(new_scene)
+	get_tree().change_scene_to_file("res://scenes/login.tscn")
