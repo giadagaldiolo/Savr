@@ -1,7 +1,8 @@
-[gd_scene load_steps=10 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=11 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="3_folf2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(1, 1, 1, 1)
@@ -46,11 +47,16 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_vaamq")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(1137, 549)
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(841, 538)
 texture = ExtResource("2_47uug")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(84.875, 76.25)
+scale = Vector2(0.10332, 0.0935055)
+texture = ExtResource("3_folf2")
 
 [node name="LoginPanel" type="Panel" parent="."]
 layout_mode = 1
@@ -153,6 +159,16 @@ theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Already a member? 
 "
 horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 91.0
+offset_right = 731.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 38
+text = "Savr — Save Food. Make Meals."
 
 [connection signal="pressed" from="LoginPanel/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/SingUpButton" to="." method="_on_sign_up_button_pressed"]

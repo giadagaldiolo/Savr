@@ -1,7 +1,8 @@
-[gd_scene load_steps=10 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=11 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_nw41r"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="3_0emk2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_107y2"]
 bg_color = Color(1, 1, 1, 1)
@@ -51,12 +52,27 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_41okf")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Background" type="Sprite2D" parent="."]
 position = Vector2(803, 451)
 scale = Vector2(0.894, 0.803)
 texture = ExtResource("2_nw41r")
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
+
+[node name="webSiteName" type="Label" parent="."]
+layout_mode = 0
+offset_left = 168.0
+offset_top = 101.0
+offset_right = 741.0
+offset_bottom = 154.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 38
+text = "Savr — Save Food. Make Meals."
+
+[node name="logo" type="Sprite2D" parent="."]
+position = Vector2(92, 84)
+scale = Vector2(0.106934, 0.100059)
+texture = ExtResource("3_0emk2")
 
 [node name="LoginPanel" type="Panel" parent="."]
 layout_mode = 1
@@ -152,7 +168,7 @@ offset_top = 533.6
 offset_right = 336.0
 offset_bottom = 582.6
 
-[node name="Label" type="Label" parent="LoginPanel/HBoxContainer"]
+[node name="NotAMember" type="Label" parent="LoginPanel/HBoxContainer"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 text = "Not a member? 
