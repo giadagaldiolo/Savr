@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=9 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/object.tscn" id="3_f1cy3"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
 
 [node name="Game" type="Node2D"]
 position = Vector2(45, 18)
@@ -47,16 +48,16 @@ texture = ExtResource("6_tm046")
 position = Vector2(1613, 567)
 
 [node name="Platform2" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1339, 414)
+position = Vector2(1343, 430)
 
 [node name="Platform3" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1433, 574)
+position = Vector2(1451, 584)
 
 [node name="Platform4" parent="." instance=ExtResource("2_e3tn3")]
 position = Vector2(1504, 414)
 
 [node name="Platform5" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1259, 569)
+position = Vector2(1282, 590)
 
 [node name="Platform6" parent="." instance=ExtResource("2_e3tn3")]
 position = Vector2(1631, 726)
@@ -123,6 +124,11 @@ offset_right = 2193.0
 offset_bottom = 1240.0
 theme_override_font_sizes/font_size = 65
 text = "Reset positions"
+
+[node name="logo" type="Sprite2D" parent="."]
+position = Vector2(-1230.63, -481)
+scale = Vector2(0.147852, 0.150235)
+texture = ExtResource("8_bbk5w")
 
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]
 [connection signal="pressed" from="ResetPositionButton" to="GameManager" method="_on_reset_pressed"]
