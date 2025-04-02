@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="demo2"
-run/main_scene="res://scenes/level1.tscn"
+run/main_scene="uid://drv4fyqjxito6"
 config/features=PackedStringArray("4.4", "Mobile")
 config/icon="res://icon.svg"
+
+[display]
+
+window/size/mode=2
+window/stretch/aspect="ignore"
 
 [input]
 

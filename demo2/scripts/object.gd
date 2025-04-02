@@ -66,11 +66,11 @@ func _process(_delta):
 
 func _on_area_2d_mouse_entered():
 	draggable = true
-	scale = Vector2(1.05, 1.05)
+	scale = Vector2(0.65, 0.65)
 
 func _on_area_2d_mouse_exited():
 	draggable = false
-	scale = Vector2(1, 1)
+	scale = Vector2(0.6, 0.6)
 
 func _on_area_2d_body_entered(body):
 	if body.is_in_group("dropable"):
