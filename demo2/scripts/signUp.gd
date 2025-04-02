@@ -7,6 +7,7 @@ var COLLECTION_ID = "67d2e5070024e43a4bb8"
 var http_request
 var pending_action = ""  # Per sapere quale richiesta è in attesa
 var pending_data = {}  # Per salvare dati temporanei
+var settings_panel : PopupPanel
 
 func _ready():
 	http_request = get_node_or_null("HttpRequest")
@@ -14,6 +15,8 @@ func _ready():
 		http_request.connect("request_completed", Callable(self, "_on_request_completed"))
 	else:
 		print("Errore: HttpRequest non trovato nella scena!")
+		
+	settings_panel = get_node("SettingsPanel")
 	
 # Funzione per generare un ID univoco
 # Funzione per generare un ID univoco
@@ -110,3 +113,7 @@ func _on_sign_up_button_pressed():
 	
 func _on_LoginPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/login.tscn")
+	
+
+func _on_settings_button_pressed():
+	settings_panel.popup()
