@@ -1,13 +1,34 @@
-[gd_scene load_steps=9 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=14 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
 [ext_resource type="PackedScene" uid="uid://1ra5mbcksrdw" path="res://scenes/platform.tscn" id="2_e3tn3"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="3_e06ye"]
-[ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/object.tscn" id="3_f1cy3"]
+[ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/ingredient.tscn" id="3_f1cy3"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
+[ext_resource type="FontFile" uid="uid://b862rsxkcs40f" path="res://font/Paradise Farmhouse.otf" id="8_conm7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_conm7"]
+bg_color = Color(0.63, 0.252, 0.5229, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3jkd"]
+bg_color = Color(0.632813, 0.118652, 0.487134, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3awl"]
+bg_color = Color(0.63, 0.315, 0.54075, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ku1j"]
+bg_color = Color(0.631373, 0.117647, 0.486275, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
 
 [node name="Game" type="Node2D"]
 
@@ -90,21 +111,21 @@ scale = Vector2(0.6, 0.6)
 position = Vector2(1557, 715)
 scale = Vector2(0.6, 0.6)
 
-[node name="object2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+[node name="ingredient2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(809, 629)
 scale = Vector2(0.6, 0.6)
 ingredient_name = "eggs"
 image_path = "eggs.png"
 scale_factor = 0.035
 
-[node name="object3" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+[node name="ingredient3" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(1005, 856)
 scale = Vector2(0.6, 0.6)
 ingredient_name = "milk"
 image_path = "milk.png"
 scale_factor = 0.04
 
-[node name="object" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+[node name="ingredient" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
 position = Vector2(610, 606)
 scale = Vector2(0.6, 0.6)
 ingredient_name = "flour"
@@ -115,7 +136,10 @@ offset_left = 1237.0
 offset_top = 913.0
 offset_right = 1423.0
 offset_bottom = 976.0
-theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/hover = SubResource("StyleBoxFlat_conm7")
+theme_override_styles/normal = SubResource("StyleBoxFlat_d3jkd")
 text = "Cook
 "
 
@@ -125,6 +149,7 @@ offset_top = 472.0
 offset_right = 351.0
 offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_conm7")
 theme_override_font_sizes/font_size = 35
 
 [node name="ResetPositionButton" type="Button" parent="."]
@@ -132,12 +157,15 @@ offset_left = 1448.0
 offset_top = 913.0
 offset_right = 1750.0
 offset_bottom = 976.0
-theme_override_font_sizes/font_size = 40
+theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/hover = SubResource("StyleBoxFlat_u3awl")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ku1j")
 text = "Reset positions"
 
 [node name="logo" type="Sprite2D" parent="."]
-position = Vector2(92, 83.409)
-scale = Vector2(0.11, 0.103)
+position = Vector2(84, 69)
+scale = Vector2(0.09, 0.084)
 texture = ExtResource("8_bbk5w")
 
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]

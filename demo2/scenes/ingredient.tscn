@@ -1,11 +1,11 @@
 [gd_scene load_steps=3 format=3 uid="uid://d0nlqydh7yjqh"]
 
-[ext_resource type="Script" uid="uid://crphpo5bn85t0" path="res://scripts/object.gd" id="1_57twy"]
+[ext_resource type="Script" uid="uid://crphpo5bn85t0" path="res://scripts/ingredient.gd" id="1_57twy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_284jm"]
 size = Vector2(124, 122.5)
 
-[node name="object" type="Node2D"]
+[node name="ingredient" type="Node2D"]
 position = Vector2(-2, -1)
 script = ExtResource("1_57twy")
 
