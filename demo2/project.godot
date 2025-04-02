@@ -11,12 +11,13 @@ config_version=5
 [application]
 
 config/name="demo2"
-run/main_scene="uid://drv4fyqjxito6"
+run/main_scene="uid://bq3on8b3nisrk"
 config/features=PackedStringArray("4.4", "Mobile")
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/mode=4
 window/stretch/aspect="ignore"
 
 [input]

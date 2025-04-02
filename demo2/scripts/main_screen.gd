@@ -21,7 +21,7 @@ func setup_level_box():
 			var label = box.get_node("Label")
 			box.level_num = box.get_index() + 1 + grid.get_child_count() * grid.get_index()
 			label.text = str(box.get_index() + 1 + grid.get_child_count() * grid.get_index())
-			box.locked = false
+			box.locked = true
 	grid_container.get_child(0).get_child(0).locked = false
 	
 func connect_level_selected_to_level_box():
