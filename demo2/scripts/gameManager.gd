@@ -32,7 +32,8 @@ func _ready():
 func update_recipe_list():
 	var label = get_node(recipe_list_label)
 	
-	var recipe_text = "Available Recipes:\n"
+	var recipe_text = tr("AVAILABLE_RECIPES")#"Available Recipes:\n"
+	recipe_text += "\n"
 	for recipe_name in correct_recipes.keys():
 		# Check if the recipe is discovered
 		if correct_recipes[recipe_name]["discovered"]:
@@ -88,3 +89,12 @@ func _on_settings_button_pressed():
 	settings_panel.popup()
 
 		
+
+
+func _on_en_it_toggled(toggled_on: bool) -> void:
+	if toggled_on:
+		TranslationServer.set_locale("it")
+	else:
+		TranslationServer.set_locale("en")
+		
+	update_recipe_list()
