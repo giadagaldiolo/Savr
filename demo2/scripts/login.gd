@@ -8,6 +8,7 @@ var COLLECTION_ID = "67d2e5070024e43a4bb8"
 var http_request
 var pending_action = ""  # to know what request is pending
 var pending_data = {}  # to save temporary data
+var settings_panel : PopupPanel
 
 func _ready():
 	await get_tree().process_frame  # Aspetta un frame per sicurezza
@@ -17,9 +18,9 @@ func _ready():
 		http_request.connect("request_completed", Callable(self, "_on_request_completed"))
 	else:
 		print("Errore: HttpRequest non trovato nella scena!")
+		
+	settings_panel = get_node("SettingsPanel")
 
-
-	
 # Funzione di login
 func login_user(email, password):
 	var url = APPWRITE_URL + "/account/sessions/email"
@@ -73,3 +74,7 @@ func _on_login_button_pressed():
 	
 func _on_SignUpPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/signUp.tscn")
+	
+
+func _on_settings_button_pressed():
+	settings_panel.popup()
