@@ -1,113 +1,280 @@
-[gd_scene load_steps=8 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=25 format=3 uid="uid://c2rpp2v5ac7sf"]
 
-[ext_resource type="Script" path="res://scripts/gameManager.gd" id="1_w5qn1"]
+[ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
 [ext_resource type="PackedScene" uid="uid://1ra5mbcksrdw" path="res://scenes/platform.tscn" id="2_e3tn3"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="3_e06ye"]
-[ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/object.tscn" id="3_f1cy3"]
+[ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/ingredient.tscn" id="3_f1cy3"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
+[ext_resource type="Script" uid="uid://p42jrdlhw5jq" path="res://en_it.gd" id="5_mvsps"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
+[ext_resource type="FontFile" uid="uid://b862rsxkcs40f" path="res://font/Paradise Farmhouse.otf" id="8_conm7"]
+[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="10_i8kv5"]
+[ext_resource type="Texture2D" uid="uid://ci2hlaign6lvf" path="res://assets/sound.png" id="11_dxn3v"]
+[ext_resource type="Texture2D" uid="uid://cumjfmfm0ordi" path="res://assets/music.png" id="12_14jow"]
+[ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://progress_bar.gd" id="13_14jow"]
+[ext_resource type="Texture2D" uid="uid://bqy354tv0lo8g" path="res://assets/back-arrow3.png" id="13_mvsps"]
+[ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="14_i8kv5"]
+[ext_resource type="Texture2D" uid="uid://bxc4gmyu1ri2j" path="res://assets/settings.png" id="15_3w4mx"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="16_dxn3v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u068y"]
+bg_color = Color(0.63, 0.63, 0.63, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_conm7"]
+bg_color = Color(0.63, 0.252, 0.5229, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3jkd"]
+bg_color = Color(0.632813, 0.118652, 0.487134, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3awl"]
+bg_color = Color(0.63, 0.315, 0.54075, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ku1j"]
+bg_color = Color(0.631373, 0.117647, 0.486275, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxn3v"]
+bg_color = Color(1, 1, 1, 1)
+shadow_size = 5
 
 [node name="Game" type="Node2D"]
-position = Vector2(45, 18)
-
-[node name="Camera2D" type="Camera2D" parent="."]
-position = Vector2(533, 305)
-zoom = Vector2(0.5, 0.5)
 
 [node name="GameManager" type="Node2D" parent="."]
-position = Vector2(-548, -279)
 script = ExtResource("1_w5qn1")
-platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8")])
+platforms = Array[NodePath]([NodePath("../Platform"), NodePath("../Platform2"), NodePath("../Platform3"), NodePath("../Platform4"), NodePath("../Platform5"), NodePath("../Platform6"), NodePath("../Platform7"), NodePath("../Platform8"), NodePath("../Platform9"), NodePath("../Platform10"), NodePath("../Platform11"), NodePath("../Platform12"), NodePath("../Platform13")])
 cook_button = NodePath("../CookButton")
 recipe_list_label = NodePath("../RecipesListLabel")
 reset_button = NodePath("../ResetPositionButton")
 
+[node name="SettingsPanel" type="PopupPanel" parent="GameManager"]
+auto_translate_mode = 1
+position = Vector2i(1805, 130)
+size = Vector2i(100, 150)
+theme_override_styles/panel = SubResource("StyleBoxFlat_u068y")
+script = ExtResource("10_i8kv5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameManager/SettingsPanel"]
+offset_right = 100.0
+offset_bottom = 150.0
+size_flags_vertical = 8
+
+[node name="SoundEffect" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("11_dxn3v")
+flat = true
+expand_icon = true
+
+[node name="BackgroundMusic" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("12_14jow")
+flat = true
+expand_icon = true
+
+[node name="En_It" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "EN/IT"
+flat = true
+script = ExtResource("5_mvsps")
+
+[node name="BackButton" type="TextureButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("13_mvsps")
+stretch_mode = 3
+script = ExtResource("14_i8kv5")
+
 [node name="background" type="Sprite2D" parent="."]
-position = Vector2(521, 316.5)
-scale = Vector2(1.944, 1.422)
+position = Vector2(1081.05, 202)
+scale = Vector2(1.117, 1.023)
 texture = ExtResource("2_130oc")
 
 [node name="fridge" type="Sprite2D" parent="."]
-position = Vector2(320.469, 748.438)
-scale = Vector2(0.20549, 0.206111)
+position = Vector2(929, 712.25)
+scale = Vector2(0.103, 0.103066)
 texture = ExtResource("4_t3kxh")
 
 [node name="pan" type="Sprite2D" parent="."]
-position = Vector2(1775.5, 649)
-scale = Vector2(1.37793, 1.33789)
+position = Vector2(1562, 678)
+scale = Vector2(0.70752, 0.717773)
 texture = ExtResource("3_e06ye")
 
 [node name="shelf" type="Sprite2D" parent="."]
-position = Vector2(-808, 703.25)
-scale = Vector2(0.275391, 0.357544)
+position = Vector2(531.125, 691.906)
+scale = Vector2(0.13092, 0.177689)
 texture = ExtResource("6_tm046")
 
 [node name="Platform" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1703.5, 570)
+position = Vector2(1508, 544)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform2" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1413.5, 406)
+position = Vector2(1340, 554)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform3" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1515.5, 627)
+position = Vector2(1388, 629)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform4" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1586.5, 403)
+position = Vector2(1428, 535)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform5" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1323.5, 577)
+position = Vector2(1301, 632)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform6" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1694.5, 753)
+position = Vector2(1480, 715)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform7" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1514.5, 842)
+position = Vector2(1402, 716)
+scale = Vector2(0.6, 0.6)
 
 [node name="Platform8" parent="." instance=ExtResource("2_e3tn3")]
-position = Vector2(1320.5, 767)
+position = Vector2(1322, 722)
+scale = Vector2(0.6, 0.6)
 
-[node name="object2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
-position = Vector2(75, 596.438)
+[node name="Platform9" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1390, 793)
+scale = Vector2(0.6, 0.6)
+
+[node name="Platform10" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1478, 797)
+scale = Vector2(0.6, 0.6)
+
+[node name="Platform11" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1475, 629)
+scale = Vector2(0.6, 0.6)
+
+[node name="Platform12" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1561, 629)
+scale = Vector2(0.6, 0.6)
+
+[node name="Platform13" parent="." instance=ExtResource("2_e3tn3")]
+position = Vector2(1557, 715)
+scale = Vector2(0.6, 0.6)
+
+[node name="ingredient2" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+position = Vector2(809, 629)
+scale = Vector2(0.6, 0.6)
 ingredient_name = "eggs"
 image_path = "eggs.png"
 scale_factor = 0.035
 
-[node name="object3" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
-position = Vector2(469, 1041.44)
+[node name="ProgressBar" type="ProgressBar" parent="ingredient2"]
+offset_left = -75.0
+offset_top = 68.0
+offset_right = 83.0
+offset_bottom = 95.0
+show_percentage = false
+script = ExtResource("13_14jow")
+
+[node name="ingredient3" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+position = Vector2(1005, 856)
+scale = Vector2(0.6, 0.6)
 ingredient_name = "milk"
 image_path = "milk.png"
 scale_factor = 0.04
 
-[node name="object" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
-position = Vector2(-654, 538.25)
+[node name="ingredient" parent="." groups=["ingredient"] instance=ExtResource("3_f1cy3")]
+position = Vector2(610, 606)
+scale = Vector2(0.6, 0.6)
 ingredient_name = "flour"
 image_path = "flour.png"
 
 [node name="CookButton" type="Button" parent="."]
-offset_left = 1013.0
-offset_top = 1116.0
-offset_right = 1511.0
-offset_bottom = 1241.0
-theme_override_font_sizes/font_size = 65
-text = "Cook
-"
+offset_left = 1237.0
+offset_top = 913.0
+offset_right = 1423.0
+offset_bottom = 976.0
+theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/hover = SubResource("StyleBoxFlat_conm7")
+theme_override_styles/normal = SubResource("StyleBoxFlat_d3jkd")
+text = "COOK"
 
 [node name="RecipesListLabel" type="Label" parent="."]
-offset_left = -18.0
-offset_top = -617.0
-offset_right = 638.0
-offset_bottom = -39.0
+offset_left = 16.0
+offset_top = 472.0
+offset_right = 351.0
+offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 60
+theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_font_sizes/font_size = 35
 
 [node name="ResetPositionButton" type="Button" parent="."]
-offset_left = 1562.0
-offset_top = 1115.0
-offset_right = 2193.0
-offset_bottom = 1240.0
-theme_override_font_sizes/font_size = 65
-text = "Reset positions"
+offset_left = 1448.0
+offset_top = 913.0
+offset_right = 1750.0
+offset_bottom = 976.0
+theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/hover = SubResource("StyleBoxFlat_u3awl")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ku1j")
+text = "RESET_POSITION"
 
+[node name="SettingsButton" type="Button" parent="."]
+offset_left = 1805.0
+offset_top = 38.0
+offset_right = 2325.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+icon = ExtResource("15_3w4mx")
+flat = true
+
+[node name="LevelNumber" type="Label" parent="."]
+offset_left = 607.0
+offset_top = -17.0
+offset_right = 1251.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.631373, 0.117647, 0.486275, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("16_dxn3v")
+theme_override_font_sizes/font_size = 180
+text = "LEVEL_1"
+horizontal_alignment = 1
+
+[node name="PanelLogo" type="Panel" parent="."]
+offset_left = 26.0
+offset_top = 26.0
+offset_right = 200.0
+offset_bottom = 198.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dxn3v")
+
+[node name="LabelLogo" type="Label" parent="."]
+offset_left = 53.0
+offset_top = 144.0
+offset_right = 168.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("16_dxn3v")
+theme_override_font_sizes/font_size = 48
+text = "Savr"
+horizontal_alignment = 1
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(110, 95)
+scale = Vector2(0.09, 0.084)
+texture = ExtResource("8_bbk5w")
+
+[connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/SoundEffect" to="GameManager/SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackgroundMusic" to="GameManager/SettingsPanel" method="_on_music_button_pressed"]
+[connection signal="toggled" from="GameManager/SettingsPanel/VBoxContainer/En_It" to="GameManager" method="_on_en_it_toggled"]
+[connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackButton" to="GameManager/SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]
 [connection signal="pressed" from="ResetPositionButton" to="GameManager" method="_on_reset_pressed"]
+[connection signal="pressed" from="SettingsButton" to="GameManager" method="_on_settings_button_pressed"]

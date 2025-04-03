@@ -41,16 +41,21 @@ func _input(event):
 				print("Picking up from platform:", body_ref.name)
 				is_inside_dropable = false
 				body_ref.remove_ingredient(self) 
-				body_ref.modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 				body_ref = null
 		elif not event.pressed and is_dragging:
 			print("Mouse released!")
 			is_dragging = false
 			var tween = get_tree().create_tween()
 			if is_inside_dropable and body_ref:
-				print("Dropped on platform:", body_ref.name)
-				tween.tween_property(self, "global_position", body_ref.global_position, 0.2).set_ease(Tween.EASE_OUT)
-				body_ref.add_ingredient(self) 
+				# Check if the body_ref already contains an ingredient
+				if body_ref.has_ingredient():
+					# If so, return the ingredient to its original position
+					print("Platform already has an ingredient, returning to initial position")
+					tween.tween_property(self, "global_position", initialPos, 0.2).set_ease(Tween.EASE_OUT)
+				else:
+					print("Dropped on platform:", body_ref.name)
+					tween.tween_property(self, "global_position", body_ref.global_position, 0.2).set_ease(Tween.EASE_OUT)
+					body_ref.add_ingredient(self) 
 			else:
 				print("Returning to original position")
 				tween.tween_property(self, "global_position", initialPos, 0.2).set_ease(Tween.EASE_OUT)
@@ -61,22 +66,20 @@ func _process(_delta):
 
 func _on_area_2d_mouse_entered():
 	draggable = true
-	scale = Vector2(1.05, 1.05)
+	scale = Vector2(0.65, 0.65)
 
 func _on_area_2d_mouse_exited():
 	draggable = false
-	scale = Vector2(1, 1)
+	scale = Vector2(0.6, 0.6)
 
 func _on_area_2d_body_entered(body):
 	if body.is_in_group("dropable"):
 		is_inside_dropable = true
-		body.modulate = Color(Color.REBECCA_PURPLE, 1)
 		body_ref = body
 		print("Entered platform:", body.name)
 
 func _on_area_2d_body_exited(body):
 	if body == body_ref:
 		#is_inside_dropable = false
-		body.modulate = Color(Color.MEDIUM_PURPLE, 0.7)
 		body_ref = null
 		print("Exited platform:", body.name)

@@ -1,0 +1,229 @@
+[gd_scene load_steps=21 format=3 uid="uid://b1ba341rueyxt"]
+
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_no7ry"]
+[ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_7oy5c"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
+[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_d0kku"]
+[ext_resource type="Texture2D" uid="uid://ci2hlaign6lvf" path="res://assets/sound.png" id="6_ms6rp"]
+[ext_resource type="Texture2D" uid="uid://cumjfmfm0ordi" path="res://assets/music.png" id="7_nkv16"]
+[ext_resource type="Texture2D" uid="uid://bqy354tv0lo8g" path="res://assets/back-arrow3.png" id="8_3g2uh"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_f8bd6"]
+[ext_resource type="Texture2D" uid="uid://bxc4gmyu1ri2j" path="res://assets/settings.png" id="10_wke1g"]
+[ext_resource type="Texture2D" uid="uid://dt7u6qnl5jpvy" path="res://assets/bookRecipe.png" id="11_3g2uh"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="13_wke1g"]
+[ext_resource type="PackedScene" uid="uid://d35os5dxnhr67" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svp2y"]
+bg_color = Color(1, 1, 1, 1)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_axqfy"]
+bg_color = Color(0.63, 0.63, 0.63, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wke1g"]
+atlas = ExtResource("12_3g2uh")
+region = Rect2(1057, 162, 926, 741)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axqfy"]
+atlas = ExtResource("12_3g2uh")
+region = Rect2(1328, 64, 344, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q27m3"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(401, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyats"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(401, 2498, 181, 189)
+
+[node name="MainScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_omtq4")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(1081.05, 202)
+scale = Vector2(1.117, 1.023)
+texture = ExtResource("1_no7ry")
+
+[node name="PanelLogo" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 26.0
+offset_right = 200.0
+offset_bottom = 198.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_svp2y")
+
+[node name="logo" type="Sprite2D" parent="."]
+position = Vector2(110, 95)
+scale = Vector2(0.09, 0.084)
+texture = ExtResource("2_7oy5c")
+
+[node name="LabelLogo" type="Label" parent="."]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 144.0
+offset_right = 168.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_ju4p7")
+theme_override_font_sizes/font_size = 48
+text = "Savr"
+horizontal_alignment = 1
+
+[node name="logo2" type="Sprite2D" parent="."]
+position = Vector2(110, 95)
+scale = Vector2(0.09, 0.084)
+texture = ExtResource("2_7oy5c")
+
+[node name="SettingsPanel" type="PopupPanel" parent="."]
+auto_translate_mode = 1
+position = Vector2i(1805, 130)
+size = Vector2i(100, 150)
+theme_override_styles/panel = SubResource("StyleBoxFlat_axqfy")
+script = ExtResource("5_d0kku")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
+offset_right = 100.0
+offset_bottom = 150.0
+size_flags_vertical = 8
+
+[node name="SoundEffect" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("6_ms6rp")
+flat = true
+expand_icon = true
+
+[node name="BackgroundMusic" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+layout_mode = 2
+icon = ExtResource("7_nkv16")
+flat = true
+expand_icon = true
+
+[node name="En_It" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "EN/IT"
+flat = true
+
+[node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+layout_mode = 2
+texture_normal = ExtResource("8_3g2uh")
+stretch_mode = 3
+script = ExtResource("9_f8bd6")
+
+[node name="SettingsButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1805.0
+offset_top = 38.0
+offset_right = 2325.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+icon = ExtResource("10_wke1g")
+flat = true
+
+[node name="BookRecipeButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1667.0
+offset_top = 35.0
+offset_right = 2101.0
+offset_bottom = 587.0
+scale = Vector2(0.2, 0.2)
+icon = ExtResource("11_3g2uh")
+flat = true
+
+[node name="LevelMenu" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 485.0
+offset_top = 182.0
+offset_right = 1411.0
+offset_bottom = 923.0
+grow_horizontal = 0
+texture = SubResource("AtlasTexture_wke1g")
+expand_mode = 1
+
+[node name="Title" type="TextureRect" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 249.0
+offset_top = 24.0
+offset_right = 681.0
+offset_bottom = 100.0
+texture = SubResource("AtlasTexture_axqfy")
+expand_mode = 1
+
+[node name="BackButton" type="TextureButton" parent="LevelMenu"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -98.0
+offset_top = -70.5
+offset_right = 18.0
+offset_bottom = 45.5
+grow_vertical = 2
+scale = Vector2(1.2, 1.2)
+texture_normal = SubResource("AtlasTexture_q27m3")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="ClipControl" type="Control" parent="LevelMenu"]
+clip_contents = true
+custom_minimum_size = Vector2(762, 403)
+layout_mode = 1
+anchor_left = 0.072
+anchor_top = 0.273
+anchor_right = 0.895
+anchor_bottom = 0.816
+offset_left = 0.327995
+offset_top = -0.292999
+offset_right = 0.22998
+offset_bottom = 0.343994
+
+[node name="Gridcontainer" type="HBoxContainer" parent="LevelMenu/ClipControl"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(762, 403)
+layout_mode = 0
+offset_right = 2294.0
+offset_bottom = 403.0
+
+[node name="GridContainer" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+layout_mode = 2
+
+[node name="GridContainer2" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+layout_mode = 2
+
+[node name="GridContainer3" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+layout_mode = 2
+
+[node name="NextButton" type="TextureButton" parent="LevelMenu"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -63.0
+offset_top = -70.5
+offset_right = 75.0
+offset_bottom = 67.5
+grow_horizontal = 0
+grow_vertical = 2
+texture_normal = SubResource("AtlasTexture_cyats")
+ignore_texture_size = true
+stretch_mode = 5
+
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="LevelMenu/NextButton" to="." method="_on_next_button_pressed"]

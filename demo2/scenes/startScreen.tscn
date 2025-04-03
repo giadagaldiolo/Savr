@@ -1,0 +1,187 @@
+[gd_scene load_steps=19 format=3 uid="uid://bq3on8b3nisrk"]
+
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
+[ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
+[ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vn56n"]
+bg_color = Color(1, 1, 1, 1)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0bpvl"]
+bg_color = Color(0.154, 0.3388, 0.77, 1)
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3pu02"]
+bg_color = Color(0.0980392, 0.215686, 0.498039, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m73xm"]
+bg_color = Color(0.0976563, 0.217102, 0.5, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q2f2s"]
+bg_color = Color(0.3744, 0.144, 0.72, 1)
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_unxv5"]
+bg_color = Color(0.258824, 0.0980392, 0.498039, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qnop8"]
+bg_color = Color(0.260539, 0.0980392, 0.498039, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31t4c"]
+bg_color = Color(0.72, 0.144, 0.6816, 1)
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rahgt"]
+bg_color = Color(0.498039, 0.0980392, 0.47451, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dclkl"]
+bg_color = Color(0.498039, 0.0980392, 0.473039, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcuep"]
+bg_color = Color(0.95, 0.3705, 0.727858, 1)
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p8pob"]
+bg_color = Color(0.8, 0.160784, 0.552941, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p286j"]
+bg_color = Color(0.8, 0.16, 0.554667, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_top = 10.0
+expand_margin_bottom = 10.0
+
+[node name="StartScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(1081.05, 202)
+scale = Vector2(1.117, 1.023)
+texture = ExtResource("1_fkpoo")
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(601, 437)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_vn56n")
+
+[node name="Label" type="Label" parent="Logo"]
+offset_left = -2665.0
+offset_top = 860.0
+offset_right = 2639.0
+offset_bottom = 2024.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 500
+text = "Savr
+Save Food. Make Meals."
+horizontal_alignment = 1
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 1202.0
+offset_top = 283.0
+offset_right = 1702.0
+offset_bottom = 883.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vn56n")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 83.0
+offset_right = 433.0
+offset_bottom = 522.0
+theme_override_constants/separation = 70
+
+[node name="LoginButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_0bpvl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_3pu02")
+theme_override_styles/normal = SubResource("StyleBoxFlat_m73xm")
+text = "Login"
+script = ExtResource("4_m73xm")
+
+[node name="SignUpButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_q2f2s")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_unxv5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qnop8")
+text = "Sign Up
+"
+script = ExtResource("5_qnop8")
+
+[node name="HowToPlay" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_31t4c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rahgt")
+theme_override_styles/normal = SubResource("StyleBoxFlat_dclkl")
+text = "How to Play"
+
+[node name="OurGoal" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_dcuep")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_p8pob")
+theme_override_styles/normal = SubResource("StyleBoxFlat_p286j")
+text = "Our Goal"
+
+[connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]
