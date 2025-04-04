@@ -1,27 +1,19 @@
 [gd_scene load_steps=5 format=3 uid="uid://cjfovml3n6xfw"]
 
-[ext_resource type="PackedScene" uid="uid://bpytfcfys8lm7" path="res://scenes/experiments/eggs.tscn" id="1_p1kjq"]
-[ext_resource type="PackedScene" uid="uid://crjqgnjlxty1p" path="res://scenes/experiments/item.tscn" id="2_37jea"]
-[ext_resource type="Script" path="res://scenes/experiments/list_object_hovering.gd" id="3_gkbl1"]
-[ext_resource type="Script" path="res://scenes/experiments/list_obj_hovering_2.gd" id="4_ksr47"]
+[ext_resource type="Script" uid="uid://tjvb8qbqfxoo" path="res://scenes/experiments/list_obj_hovering_2.gd" id="4_ksr47"]
+[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://scenes/experiments/milk.tres" id="4_m7k0t"]
+[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://scenes/experiments/food.tscn" id="5_h6ufr"]
+[ext_resource type="Resource" uid="uid://d4itjhunfq4jy" path="res://scenes/experiments/tomato.tres" id="5_pgkd0"]
 
 [node name="world" type="Node2D"]
 
-[node name="eggs" parent="." instance=ExtResource("1_p1kjq")]
-position = Vector2(363, 265)
-
-[node name="eggs2" parent="." instance=ExtResource("1_p1kjq")]
-z_index = 4
-position = Vector2(546, 190)
-
-[node name="item" parent="." instance=ExtResource("2_37jea")]
-offset_left = 187.0
-offset_top = 232.0
-offset_right = 299.0
-offset_bottom = 335.0
-
-[node name="ListObjectHovering" type="Node" parent="."]
-script = ExtResource("3_gkbl1")
-
 [node name="ListObjHovering2" type="Node2D" parent="."]
 script = ExtResource("4_ksr47")
+
+[node name="Food" parent="." instance=ExtResource("5_h6ufr")]
+position = Vector2(566, 424)
+food_data = ExtResource("4_m7k0t")
+
+[node name="Food2" parent="." instance=ExtResource("5_h6ufr")]
+position = Vector2(580, 238)
+food_data = ExtResource("5_pgkd0")

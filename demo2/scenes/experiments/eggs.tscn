@@ -21,8 +21,8 @@ scale = Vector2(260, 146)
 texture = ExtResource("3_sa8q1")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(115, 51.9778)
-scale = Vector2(0.0685, 0.0405111)
+position = Vector2(112.5, 51.9778)
+scale = Vector2(0.06725, 0.0405111)
 texture = ExtResource("1_kv8k0")
 
 [connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

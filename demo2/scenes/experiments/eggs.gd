@@ -33,7 +33,7 @@ func _on_mouse_entered() -> void:
 	mouseOver = true
 	print("mouse hover")
 	
-	manager.add_object(self)
+manager.add_object(self)
 	
 
 func _on_mouse_exited() -> void:

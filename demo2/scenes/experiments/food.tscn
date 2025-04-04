@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dl3kd4wn3q7rb"]
+
+[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scenes/experiments/food.gd" id="1_wkikf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wkikf"]
+size = Vector2(112, 102)
+
+[node name="Food" type="Area2D"]
+script = ExtResource("1_wkikf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(5, 6)
+shape = SubResource("RectangleShape2D_wkikf")
