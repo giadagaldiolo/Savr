@@ -1,8 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://cjfovml3n6xfw"]
+[gd_scene load_steps=6 format=3 uid="uid://cjfovml3n6xfw"]
 
 [ext_resource type="Script" uid="uid://tjvb8qbqfxoo" path="res://scenes/experiments/list_obj_hovering_2.gd" id="4_ksr47"]
 [ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://scenes/experiments/milk.tres" id="4_m7k0t"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://scenes/experiments/food.tscn" id="5_h6ufr"]
+[ext_resource type="Script" uid="uid://cli5dlafwo8ca" path="res://scenes/experiments/food_manager.gd" id="5_m7k0t"]
 [ext_resource type="Resource" uid="uid://d4itjhunfq4jy" path="res://scenes/experiments/tomato.tres" id="5_pgkd0"]
 
 [node name="world" type="Node2D"]
@@ -10,10 +11,19 @@
 [node name="ListObjHovering2" type="Node2D" parent="."]
 script = ExtResource("4_ksr47")
 
-[node name="Food" parent="." instance=ExtResource("5_h6ufr")]
+[node name="FoodManager" type="Node2D" parent="."]
+script = ExtResource("5_m7k0t")
+combining_distace = 100.0
+
+[node name="food" type="Node" parent="."]
+
+[node name="Food" parent="food" instance=ExtResource("5_h6ufr")]
 position = Vector2(566, 424)
 food_data = ExtResource("4_m7k0t")
 
-[node name="Food2" parent="." instance=ExtResource("5_h6ufr")]
+[node name="Food2" parent="food" instance=ExtResource("5_h6ufr")]
 position = Vector2(580, 238)
 food_data = ExtResource("5_pgkd0")
+
+[node name="Food3" parent="food" instance=ExtResource("5_h6ufr")]
+food_data = ExtResource("4_m7k0t")

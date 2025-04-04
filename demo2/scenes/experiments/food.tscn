@@ -5,7 +5,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wkikf"]
 size = Vector2(112, 102)
 
-[node name="Food" type="Area2D"]
+[node name="Food" type="Area2D" groups=["food"]]
 script = ExtResource("1_wkikf")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]

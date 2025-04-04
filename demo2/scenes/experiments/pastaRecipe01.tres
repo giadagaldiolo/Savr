@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=3 format=3 uid="uid://vdhve6mwf71k"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scenes/experiments/FoodResource.gd" id="1_21t8c"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scenes/experiments/RecipeResource.gd" id="2_ir042"]
+
+[resource]
+script = ExtResource("2_ir042")
+recipe_name = ""
+ingredients = Array[ExtResource("1_21t8c")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"
