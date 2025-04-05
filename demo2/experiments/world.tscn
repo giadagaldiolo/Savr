@@ -46,17 +46,17 @@ position = Vector2(787, 246)
 food_data = ExtResource("15_0ii6v")
 
 [node name="Food4" parent="food" instance=ExtResource("5_h6ufr")]
-position = Vector2(1018, 252)
+position = Vector2(1004, 245)
 food_data = ExtResource("8_tylm7")
 
 [node name="Food5" parent="food" instance=ExtResource("5_h6ufr")]
-position = Vector2(738, 447)
+position = Vector2(266, 456)
 food_data = ExtResource("17_l5snt")
 
 [node name="Food6" parent="food" instance=ExtResource("5_h6ufr")]
-position = Vector2(532, 438)
+position = Vector2(501, 456)
 food_data = ExtResource("18_mtg5a")
 
 [node name="Food7" parent="food" instance=ExtResource("5_h6ufr")]
-position = Vector2(217, 445)
+position = Vector2(788, 476)
 food_data = ExtResource("19_ibmvk")
