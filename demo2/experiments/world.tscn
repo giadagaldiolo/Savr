@@ -1,7 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://cjfovml3n6xfw"]
+[gd_scene load_steps=8 format=3 uid="uid://cjfovml3n6xfw"]
 
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="3_c46vg"]
 [ext_resource type="Script" uid="uid://tjvb8qbqfxoo" path="res://experiments/exp_scripts/list_obj_hovering_2.gd" id="4_ksr47"]
 [ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://experiments/foods/milk.tres" id="4_m7k0t"]
+[ext_resource type="Resource" uid="uid://vdhve6mwf71k" path="res://experiments/recipes/pastaRecipe01.tres" id="4_tylm7"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="5_h6ufr"]
 [ext_resource type="Script" uid="uid://cli5dlafwo8ca" path="res://experiments/exp_scripts/food_manager.gd" id="5_m7k0t"]
 [ext_resource type="Resource" uid="uid://d4itjhunfq4jy" path="res://experiments/foods/tomato.tres" id="5_pgkd0"]
@@ -14,6 +16,7 @@ script = ExtResource("4_ksr47")
 [node name="FoodManager" type="Node2D" parent="."]
 script = ExtResource("5_m7k0t")
 combining_distace = 100.0
+recipes = Array[ExtResource("3_c46vg")]([ExtResource("4_tylm7")])
 
 [node name="food" type="Node" parent="."]
 
@@ -28,3 +31,7 @@ food_data = ExtResource("5_pgkd0")
 [node name="Food3" parent="food" instance=ExtResource("5_h6ufr")]
 position = Vector2(809, 250)
 food_data = ExtResource("4_m7k0t")
+
+[node name="Food4" parent="food" instance=ExtResource("5_h6ufr")]
+position = Vector2(997, 254)
+food_data = ExtResource("5_pgkd0")

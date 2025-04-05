@@ -20,6 +20,12 @@ config/icon="res://assets/icon.svg"
 
 window/stretch/aspect="ignore"
 
+[file_customization]
+
+folder_colors={
+"res://experiments/": "teal"
+}
+
 [global_group]
 
 food=""
