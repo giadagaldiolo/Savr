@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://d4itjhunfq4jy"]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scenes/experiments/FoodResource.gd" id="1_77keo"]
-[ext_resource type="Texture2D" uid="uid://dtjbaiw50lgmd" path="res://icon.svg" id="2_ijwik"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_77keo"]
+[ext_resource type="Texture2D" uid="uid://dtjbaiw50lgmd" path="res://assets/icon.svg" id="2_ijwik"]
 
 [resource]
 script = ExtResource("1_77keo")

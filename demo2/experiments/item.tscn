@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://crjqgnjlxty1p"]
+[gd_scene format=3 uid="uid://dti1y0wmsbcoq"]
 
 [node name="item" type="ColorRect"]
 offset_right = 112.0

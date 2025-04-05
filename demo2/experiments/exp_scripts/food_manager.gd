@@ -50,6 +50,6 @@ func partition_objects(objects: Array, threshold: float) -> Array:
 	
 	return groups
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	var partitions = partition_objects(food_objects, combining_distace)
 	print("Partitioned groups: ", partitions)

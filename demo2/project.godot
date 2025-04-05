@@ -14,7 +14,7 @@ config/name="demo2"
 run/main_scene="uid://bq3on8b3nisrk"
 config/features=PackedStringArray("4.4", "Mobile")
 boot_splash/fullsize=false
-config/icon="res://icon.svg"
+config/icon="res://assets/icon.svg"
 
 [display]
 
@@ -34,7 +34,7 @@ Click={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://Cartel1.en.translation", "res://Cartel1.it.translation")
+locale/translations=PackedStringArray("res://localization/Cartel1.en.translation", "res://localization/Cartel1.it.translation")
 
 [rendering]
 

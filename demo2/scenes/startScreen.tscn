@@ -183,5 +183,9 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_p8pob")
 theme_override_styles/normal = SubResource("StyleBoxFlat_p286j")
 text = "Our Goal"
 
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(1021, 613)
+zoom = Vector2(0.6, 0.6)
+
 [connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]

@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvn83jcku3dkt"]
+
+[ext_resource type="Texture2D" uid="uid://13hmbrd2b4x5" path="res://assets/eggs.png" id="1_kv8k0"]
+[ext_resource type="Texture2D" uid="uid://2sk8d04uxk81" path="res://assets/1pixel.png" id="3_sa8q1"]
+
+[sub_resource type="GDScript" id="GDScript_cxdj4"]
+script/source = "extends Area2D
+
+
+@onready var list_object_hovering: Node = $\"../ListObjectHovering\"
+var manager: HoverManager
+
+
+var mouseOver : bool
+
+var mousePosition : Vector2 = Vector2.ZERO
+var direction : Vector2
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	manager = get_node(\"../ListObjectHovering\")
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	direction = get_global_mouse_position() - mousePosition
+	
+	if Input.is_action_pressed(\"Click\") and mouseOver and direction != Vector2.ZERO:
+		if manager.get_top_object() == self:
+			global_position += direction
+		
+		
+	mousePosition = get_global_mouse_position()
+	
+
+
+func _on_mouse_entered() -> void:
+	mouseOver = true
+	print(\"mouse hover\")
+	
+	manager.add_object(self)
+	
+
+func _on_mouse_exited() -> void:
+	print(\"mouse stopped hovering\")
+	if not Input.is_action_pressed(\"Click\"):
+		mouseOver = false
+		manager.remove_object(self)
+	
+	
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tbdc6"]
+size = Vector2(258, 143)
+
+[node name="eggs" type="Area2D"]
+script = SubResource("GDScript_cxdj4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+z_index = 1
+position = Vector2(111, 52.5)
+shape = SubResource("RectangleShape2D_tbdc6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(111, 52)
+scale = Vector2(260, 146)
+texture = ExtResource("3_sa8q1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(112.5, 51.9778)
+scale = Vector2(0.06725, 0.0405111)
+texture = ExtResource("1_kv8k0")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

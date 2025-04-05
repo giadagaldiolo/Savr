@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://y10ep6q7cihx"]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scenes/experiments/FoodResource.gd" id="1_ixf8q"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_ixf8q"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_ixf8q"]
 
 [resource]

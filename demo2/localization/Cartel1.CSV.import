@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://rmnd51p4vpi4"
+
+[deps]
+
+files=["res://localization/Cartel1.en.translation", "res://localization/Cartel1.it.translation"]
+
+source_file="res://localization/Cartel1.CSV"
+dest_files=["res://localization/Cartel1.en.translation", "res://localization/Cartel1.it.translation"]
+
+[params]
+
+compress=true
+delimiter=0
