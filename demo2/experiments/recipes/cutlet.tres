@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=8 format=3 uid="uid://djwtwl5ex4rw3"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_wxv5k"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="2_0d5en"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="2_4vo4l"]
+[ext_resource type="Resource" uid="uid://ckj7p2l271bq" path="res://experiments/foods/chicken.tres" id="3_qai4q"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="4_r6lri"]
+[ext_resource type="Resource" uid="uid://cw703nbuj02xk" path="res://experiments/foods/bread.tres" id="5_vhstg"]
+[ext_resource type="Resource" uid="uid://ccjwch0snc65y" path="res://experiments/foods/cutlet.tres" id="6_5fn5g"]
+
+[resource]
+script = ExtResource("2_0d5en")
+recipe_name = "Cutlet"
+ingredients = Array[ExtResource("1_wxv5k")]([ExtResource("2_4vo4l"), ExtResource("3_qai4q"), ExtResource("4_r6lri"), ExtResource("5_vhstg")])
+outputs = Array[ExtResource("1_wxv5k")]([ExtResource("6_5fn5g")])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

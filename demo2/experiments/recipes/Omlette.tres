@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://23un44pqv5fn"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_nfwso"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="2_jrfss"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="2_x65jx"]
+[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://experiments/foods/milk.tres" id="3_r2c4n"]
+[ext_resource type="Resource" uid="uid://btd2sta1uha3" path="res://experiments/foods/omlette.tres" id="4_pmje2"]
+
+[resource]
+script = ExtResource("2_x65jx")
+recipe_name = "Omlette"
+ingredients = Array[ExtResource("1_nfwso")]([ExtResource("2_jrfss"), ExtResource("3_r2c4n")])
+outputs = Array[ExtResource("1_nfwso")]([ExtResource("4_pmje2")])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

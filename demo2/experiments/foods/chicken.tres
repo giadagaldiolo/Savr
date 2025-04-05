@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://ckj7p2l271bq"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_xqr2m"]
+[ext_resource type="Texture2D" uid="uid://de1t8511n4uxe" path="res://assets/12615445-whole-roasted-chicken.jpg" id="2_1n8dx"]
+
+[resource]
+script = ExtResource("1_xqr2m")
+food_name = "Chicken"
+texture = ExtResource("2_1n8dx")
+metadata/_custom_type_script = "uid://dive2misk8ig2"

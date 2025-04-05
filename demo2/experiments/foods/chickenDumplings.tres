@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://crkureqctkhjt"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_o6ca0"]
+[ext_resource type="Texture2D" uid="uid://cisreukht2t8j" path="res://assets/Screenshot 2025-04-06 000133.png" id="2_jkeno"]
+
+[resource]
+script = ExtResource("1_o6ca0")
+food_name = "Chicken Dumplings"
+texture = ExtResource("2_jkeno")
+metadata/_custom_type_script = "uid://dive2misk8ig2"

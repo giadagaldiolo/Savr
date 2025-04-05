@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://btd2sta1uha3"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_db2vw"]
+[ext_resource type="Texture2D" uid="uid://bc5rqkiqvhama" path="res://assets/Screenshot 2025-04-05 235358.png" id="2_hv4q4"]
+
+[resource]
+script = ExtResource("1_db2vw")
+food_name = "Omlette"
+texture = ExtResource("2_hv4q4")
+metadata/_custom_type_script = "uid://dive2misk8ig2"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://wnhpo8ldpj54"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_wrxjg"]
+[ext_resource type="Texture2D" uid="uid://dvbtgc6unyv8p" path="res://assets/Screenshot 2025-04-05 235131.png" id="2_7lqub"]
+
+[resource]
+script = ExtResource("1_wrxjg")
+food_name = "Gnocchi"
+texture = ExtResource("2_7lqub")
+metadata/_custom_type_script = "uid://dive2misk8ig2"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://blpwk5h3h88j3"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_k7t7i"]
+[ext_resource type="Texture2D" uid="uid://crm2d8t452qoo" path="res://assets/Screenshot 2025-04-05 235624.png" id="2_w2cxv"]
+
+[resource]
+script = ExtResource("1_k7t7i")
+food_name = "Potato"
+texture = ExtResource("2_w2cxv")
+metadata/_custom_type_script = "uid://dive2misk8ig2"
