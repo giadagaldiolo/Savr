@@ -8,8 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
-[ext_resource type="FontFile" uid="uid://b862rsxkcs40f" path="res://font/Paradise Farmhouse.otf" id="8_conm7"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="10_i8kv5"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="12_gnai3"]
 [ext_resource type="Script" path="res://progress_bar.gd" id="13_14jow"]
 [ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="14_i8kv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="16_dxn3v"]
@@ -46,25 +46,21 @@ region = Rect2(548, 668, 181, 189)
 atlas = ExtResource("16_mvsps")
 region = Rect2(197, 2716, 181, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_conm7"]
-bg_color = Color(0.63, 0.252, 0.5229, 1)
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(629, 433, 425, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3jkd"]
-bg_color = Color(0.632813, 0.118652, 0.487134, 1)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
+[sub_resource type="AtlasTexture" id="AtlasTexture_ai3nx"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(1541, 433, 426, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3awl"]
-bg_color = Color(0.63, 0.315, 0.54075, 1)
+[sub_resource type="AtlasTexture" id="AtlasTexture_u068y"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(629, 433, 425, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ku1j"]
-bg_color = Color(0.631373, 0.117647, 0.486275, 1)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
+[sub_resource type="AtlasTexture" id="AtlasTexture_phfsf"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jvkml"]
 atlas = ExtResource("16_mvsps")
@@ -239,16 +235,15 @@ scale = Vector2(0.6, 0.6)
 ingredient_name = "flour"
 image_path = "flour.png"
 
-[node name="CookButton" type="Button" parent="."]
+[node name="CookButton" type="TextureButton" parent="."]
 offset_left = 1237.0
 offset_top = 913.0
 offset_right = 1423.0
 offset_bottom = 976.0
-theme_override_fonts/font = ExtResource("8_conm7")
-theme_override_font_sizes/font_size = 48
-theme_override_styles/hover = SubResource("StyleBoxFlat_conm7")
-theme_override_styles/normal = SubResource("StyleBoxFlat_d3jkd")
-text = "COOK"
+texture_normal = SubResource("AtlasTexture_i8kv5")
+texture_hover = SubResource("AtlasTexture_ai3nx")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="RecipesListLabel" type="Label" parent="."]
 offset_left = 16.0
@@ -256,19 +251,18 @@ offset_top = 472.0
 offset_right = 351.0
 offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_fonts/font = ExtResource("12_gnai3")
 theme_override_font_sizes/font_size = 35
 
-[node name="ResetPositionButton" type="Button" parent="."]
+[node name="ResetPositionButton" type="TextureButton" parent="."]
 offset_left = 1448.0
 offset_top = 913.0
-offset_right = 1750.0
+offset_right = 1792.0
 offset_bottom = 976.0
-theme_override_fonts/font = ExtResource("8_conm7")
-theme_override_font_sizes/font_size = 48
-theme_override_styles/hover = SubResource("StyleBoxFlat_u3awl")
-theme_override_styles/normal = SubResource("StyleBoxFlat_2ku1j")
-text = "RESET_POSITION"
+texture_normal = SubResource("AtlasTexture_u068y")
+texture_hover = SubResource("AtlasTexture_phfsf")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="SettingsButton" type="TextureButton" parent="."]
 offset_left = 1805.0
@@ -285,8 +279,9 @@ offset_left = 607.0
 offset_top = -17.0
 offset_right = 1251.0
 offset_bottom = 164.0
-theme_override_colors/font_color = Color(0.631373, 0.117647, 0.486275, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("16_dxn3v")
 theme_override_font_sizes/font_size = 180
 text = "LEVEL_1"
@@ -314,6 +309,32 @@ horizontal_alignment = 1
 position = Vector2(110, 95)
 scale = Vector2(0.09, 0.084)
 texture = ExtResource("8_bbk5w")
+
+[node name="CookLabel" type="Label" parent="."]
+offset_left = 1239.0
+offset_top = 914.0
+offset_right = 1421.0
+offset_bottom = 972.0
+theme_override_colors/font_outline_color = Color(0.4305, 0.63, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("12_gnai3")
+theme_override_font_sizes/font_size = 40
+text = "COOK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResetPositionLabel" type="Label" parent="."]
+offset_left = 1453.0
+offset_top = 915.0
+offset_right = 1788.0
+offset_bottom = 970.0
+theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("12_gnai3")
+theme_override_font_sizes/font_size = 40
+text = "RESET POSITION"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackgroundMusic" to="GameManager/SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/SoundEffect" to="GameManager/SettingsPanel" method="_on_sound_effects_button_pressed"]
