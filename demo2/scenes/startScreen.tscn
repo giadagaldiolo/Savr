@@ -1,15 +1,18 @@
-[gd_scene load_steps=20 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=23 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
+[ext_resource type="FontFile" uid="uid://u76grsw7vaoh" path="res://font/BradBunR.ttf" id="3_q2f2s"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="8_dcuep"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vn56n"]
-bg_color = Color(1, 1, 1, 1)
-shadow_size = 5
+[sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
+atlas = ExtResource("4_31t4c")
+region = Rect2(1201, 1186, 371, 561)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dclkl"]
 atlas = ExtResource("4_dclkl")
@@ -78,34 +81,45 @@ offset_left = -2665.0
 offset_top = 860.0
 offset_right = 2639.0
 offset_bottom = 2024.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 20
-theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 300
+theme_override_constants/shadow_outline_size = 200
+theme_override_fonts/font = ExtResource("3_q2f2s")
 theme_override_font_sizes/font_size = 500
 text = "Savr
 Save Food. Make Meals."
 horizontal_alignment = 1
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="TextureRect" parent="."]
 layout_mode = 0
-offset_left = 1157.0
-offset_top = 82.0
-offset_right = 1826.0
-offset_bottom = 900.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_vn56n")
+offset_left = 1113.0
+offset_top = 99.0
+offset_right = 1799.0
+offset_bottom = 930.0
+texture = SubResource("AtlasTexture_dprdv")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
-layout_mode = 0
-offset_left = -3.0
-offset_top = 32.0
-offset_right = 674.0
-offset_bottom = 817.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -212.5
+offset_top = -325.5
+offset_right = 212.5
+offset_bottom = 580.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9, 0.7)
+theme_override_constants/separation = 45
 
 [node name="LoginButton" type="TextureButton" parent="Panel/VBoxContainer"]
 custom_minimum_size = Vector2(20, 20)
 layout_mode = 2
 size_flags_horizontal = 4
+size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_dclkl")
 texture_pressed = SubResource("AtlasTexture_31t4c")
 texture_hover = SubResource("AtlasTexture_dcuep")
@@ -132,33 +146,34 @@ size_flags_horizontal = 4
 texture_normal = SubResource("AtlasTexture_q2f2s")
 texture_pressed = SubResource("AtlasTexture_jfa8q")
 texture_hover = SubResource("AtlasTexture_tus4y")
+stretch_mode = 5
 
 [node name="LoginLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 132.0
-offset_top = 41.0
-offset_right = 539.0
-offset_bottom = 188.0
+offset_left = 131.0
+offset_top = 71.0
+offset_right = 513.0
+offset_bottom = 218.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
-theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 90
+theme_override_fonts/font = ExtResource("8_dcuep")
+theme_override_font_sizes/font_size = 82
 text = "Login"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="OurGoalLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 132.0
-offset_top = 625.0
-offset_right = 539.0
-offset_bottom = 772.0
+offset_left = 130.0
+offset_top = 561.0
+offset_right = 511.0
+offset_bottom = 708.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 90
+theme_override_font_sizes/font_size = 82
 text = "Our Goal"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -166,29 +181,29 @@ vertical_alignment = 1
 [node name="HowToPlayLabel" type="Label" parent="Panel"]
 layout_mode = 0
 offset_left = 132.0
-offset_top = 438.0
-offset_right = 539.0
-offset_bottom = 585.0
+offset_top = 411.0
+offset_right = 511.0
+offset_bottom = 549.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 90
+theme_override_font_sizes/font_size = 82
 text = "How to play"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SignupLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 127.0
+offset_left = 132.0
 offset_top = 233.0
-offset_right = 534.0
+offset_right = 511.0
 offset_bottom = 380.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 90
+theme_override_font_sizes/font_size = 82
 text = "Signup"
 horizontal_alignment = 1
 vertical_alignment = 1
