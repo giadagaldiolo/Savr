@@ -117,3 +117,7 @@ func _on_LoginPage_button_pressed():
 
 func _on_settings_button_pressed():
 	settings_panel.popup()
+
+
+func _on_login_button_pressed() -> void:
+	pass # Replace with function body.

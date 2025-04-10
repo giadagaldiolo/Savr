@@ -1,14 +1,12 @@
-[gd_scene load_steps=23 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=21 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
-[ext_resource type="FontFile" uid="uid://u76grsw7vaoh" path="res://font/BradBunR.ttf" id="3_q2f2s"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
-[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="8_dcuep"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
 atlas = ExtResource("4_31t4c")
@@ -83,10 +81,10 @@ offset_right = 2639.0
 offset_bottom = 2024.0
 theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_constants/outline_size = 300
+theme_override_constants/outline_size = 350
 theme_override_constants/shadow_outline_size = 200
-theme_override_fonts/font = ExtResource("3_q2f2s")
-theme_override_font_sizes/font_size = 500
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 550
 text = "Savr
 Save Food. Make Meals."
 horizontal_alignment = 1
@@ -157,7 +155,7 @@ offset_bottom = 218.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
-theme_override_fonts/font = ExtResource("8_dcuep")
+theme_override_fonts/font = ExtResource("3_vn56n")
 theme_override_font_sizes/font_size = 82
 text = "Login"
 horizontal_alignment = 1
