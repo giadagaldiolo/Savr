@@ -18,6 +18,10 @@ config/icon="res://assets/icon.svg"
 
 [display]
 
+<<<<<<< HEAD
+=======
+window/size/mode=1
+>>>>>>> truepresentation
 window/stretch/aspect="ignore"
 
 [file_customization]

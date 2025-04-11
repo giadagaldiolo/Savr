@@ -1,16 +1,11 @@
-[gd_scene load_steps=21 format=3 uid="uid://b1ba341rueyxt"]
+[gd_scene load_steps=24 format=3 uid="uid://b1ba341rueyxt"]
 
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_no7ry"]
 [ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_7oy5c"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_d0kku"]
-[ext_resource type="Texture2D" uid="uid://ci2hlaign6lvf" path="res://assets/sound.png" id="6_ms6rp"]
-[ext_resource type="Texture2D" uid="uid://cumjfmfm0ordi" path="res://assets/music.png" id="7_nkv16"]
-[ext_resource type="Texture2D" uid="uid://bqy354tv0lo8g" path="res://assets/back-arrow3.png" id="8_3g2uh"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_f8bd6"]
-[ext_resource type="Texture2D" uid="uid://bxc4gmyu1ri2j" path="res://assets/settings.png" id="10_wke1g"]
-[ext_resource type="Texture2D" uid="uid://dt7u6qnl5jpvy" path="res://assets/bookRecipe.png" id="11_3g2uh"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="13_wke1g"]
 [ext_resource type="PackedScene" uid="uid://d35os5dxnhr67" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
@@ -25,6 +20,38 @@ corner_radius_top_left = 5
 corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_omtq4"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3g2uh"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d0kku"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(2148, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50uwr"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(2761, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8bd6"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(548, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y3p0d"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ms6rp"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(197, 1844, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wke1g"]
 atlas = ExtResource("12_3g2uh")
@@ -90,53 +117,74 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_axqfy")
 script = ExtResource("5_d0kku")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 150.0
-size_flags_vertical = 8
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
 
-[node name="SoundEffect" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+[node name="BackgroundMusic" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-icon = ExtResource("6_ms6rp")
-flat = true
-expand_icon = true
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_omtq4")
+texture_disabled = SubResource("AtlasTexture_3g2uh")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="BackgroundMusic" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+[node name="SoundEffect" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-icon = ExtResource("7_nkv16")
-flat = true
-expand_icon = true
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_d0kku")
+texture_disabled = SubResource("AtlasTexture_50uwr")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="En_It" type="CheckButton" parent="SettingsPanel/VBoxContainer"]
+[node name="En_It" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "EN/IT"
-flat = true
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_f8bd6")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-texture_normal = ExtResource("8_3g2uh")
-stretch_mode = 3
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_y3p0d")
+ignore_texture_size = true
+stretch_mode = 0
 script = ExtResource("9_f8bd6")
 
-[node name="SettingsButton" type="Button" parent="."]
+[node name="SettingsButton" type="TextureButton" parent="."]
 layout_mode = 0
 offset_left = 1805.0
 offset_top = 38.0
 offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
-icon = ExtResource("10_wke1g")
-flat = true
+texture_normal = SubResource("AtlasTexture_nkv16")
+stretch_mode = 5
 
-[node name="BookRecipeButton" type="Button" parent="."]
+[node name="BookRecipeButton" type="TextureButton" parent="."]
 layout_mode = 0
-offset_left = 1667.0
-offset_top = 35.0
-offset_right = 2101.0
-offset_bottom = 587.0
+offset_left = 1685.0
+offset_top = 38.0
+offset_right = 2135.0
+offset_bottom = 488.0
 scale = Vector2(0.2, 0.2)
-icon = ExtResource("11_3g2uh")
-flat = true
+texture_normal = SubResource("AtlasTexture_ms6rp")
+ignore_texture_size = true
+stretch_mode = 5
 
 [node name="LevelMenu" type="TextureRect" parent="."]
 layout_mode = 1
@@ -221,8 +269,8 @@ texture_normal = SubResource("AtlasTexture_cyats")
 ignore_texture_size = true
 stretch_mode = 5
 
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=28 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
@@ -6,45 +6,76 @@
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="3_e06ye"]
 [ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/ingredient.tscn" id="3_f1cy3"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
+<<<<<<< HEAD
 [ext_resource type="Script" uid="uid://p42jrdlhw5jq" path="res://localization/en_it.gd" id="5_mvsps"]
+=======
+>>>>>>> truepresentation
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
-[ext_resource type="FontFile" uid="uid://b862rsxkcs40f" path="res://font/Paradise Farmhouse.otf" id="8_conm7"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="10_i8kv5"]
+<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://ci2hlaign6lvf" path="res://assets/sound.png" id="11_dxn3v"]
 [ext_resource type="Texture2D" uid="uid://cumjfmfm0ordi" path="res://assets/music.png" id="12_14jow"]
 [ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/progress_bar.gd" id="13_14jow"]
 [ext_resource type="Texture2D" uid="uid://bqy354tv0lo8g" path="res://assets/back-arrow3.png" id="13_mvsps"]
+=======
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="12_gnai3"]
+[ext_resource type="Script" path="res://progress_bar.gd" id="13_14jow"]
+>>>>>>> truepresentation
 [ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="14_i8kv5"]
-[ext_resource type="Texture2D" uid="uid://bxc4gmyu1ri2j" path="res://assets/settings.png" id="15_3w4mx"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="16_dxn3v"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="16_mvsps"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u068y"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i8kv5"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
 corner_radius_top_left = 5
 corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_conm7"]
-bg_color = Color(0.63, 0.252, 0.5229, 1)
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxn3v"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(2148, 1844, 181, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3jkd"]
-bg_color = Color(0.632813, 0.118652, 0.487134, 1)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
+[sub_resource type="AtlasTexture" id="AtlasTexture_14jow"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(2761, 1844, 181, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u3awl"]
-bg_color = Color(0.63, 0.315, 0.54075, 1)
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvsps"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(2148, 2062, 181, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ku1j"]
-bg_color = Color(0.631373, 0.117647, 0.486275, 1)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w4mx"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(2761, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnai3"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(548, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ooyw"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(629, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ai3nx"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u068y"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(629, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phfsf"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvkml"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(3093, 319, 181, 189)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxn3v"]
 bg_color = Color(1, 1, 1, 1)
@@ -63,37 +94,56 @@ reset_button = NodePath("../ResetPositionButton")
 auto_translate_mode = 1
 position = Vector2i(1805, 130)
 size = Vector2i(100, 150)
-theme_override_styles/panel = SubResource("StyleBoxFlat_u068y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_i8kv5")
 script = ExtResource("10_i8kv5")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="GameManager/SettingsPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 150.0
-size_flags_vertical = 8
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
 
-[node name="SoundEffect" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+[node name="BackgroundMusic" type="TextureButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-icon = ExtResource("11_dxn3v")
-flat = true
-expand_icon = true
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_dxn3v")
+texture_disabled = SubResource("AtlasTexture_14jow")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="BackgroundMusic" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+[node name="SoundEffect" type="TextureButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-icon = ExtResource("12_14jow")
-flat = true
-expand_icon = true
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_mvsps")
+texture_disabled = SubResource("AtlasTexture_3w4mx")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="En_It" type="CheckButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+[node name="En_It" type="TextureButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-text = "EN/IT"
-flat = true
-script = ExtResource("5_mvsps")
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_gnai3")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="BackButton" type="TextureButton" parent="GameManager/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
-texture_normal = ExtResource("13_mvsps")
-stretch_mode = 3
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_1ooyw")
+ignore_texture_size = true
+stretch_mode = 0
 script = ExtResource("14_i8kv5")
 
 [node name="background" type="Sprite2D" parent="."]
@@ -196,16 +246,15 @@ scale = Vector2(0.6, 0.6)
 ingredient_name = "flour"
 image_path = "flour.png"
 
-[node name="CookButton" type="Button" parent="."]
+[node name="CookButton" type="TextureButton" parent="."]
 offset_left = 1237.0
 offset_top = 913.0
 offset_right = 1423.0
 offset_bottom = 976.0
-theme_override_fonts/font = ExtResource("8_conm7")
-theme_override_font_sizes/font_size = 48
-theme_override_styles/hover = SubResource("StyleBoxFlat_conm7")
-theme_override_styles/normal = SubResource("StyleBoxFlat_d3jkd")
-text = "COOK"
+texture_normal = SubResource("AtlasTexture_i8kv5")
+texture_hover = SubResource("AtlasTexture_ai3nx")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="RecipesListLabel" type="Label" parent="."]
 offset_left = 16.0
@@ -213,36 +262,37 @@ offset_top = 472.0
 offset_right = 351.0
 offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("8_conm7")
+theme_override_fonts/font = ExtResource("12_gnai3")
 theme_override_font_sizes/font_size = 35
 
-[node name="ResetPositionButton" type="Button" parent="."]
+[node name="ResetPositionButton" type="TextureButton" parent="."]
 offset_left = 1448.0
 offset_top = 913.0
-offset_right = 1750.0
+offset_right = 1792.0
 offset_bottom = 976.0
-theme_override_fonts/font = ExtResource("8_conm7")
-theme_override_font_sizes/font_size = 48
-theme_override_styles/hover = SubResource("StyleBoxFlat_u3awl")
-theme_override_styles/normal = SubResource("StyleBoxFlat_2ku1j")
-text = "RESET_POSITION"
+texture_normal = SubResource("AtlasTexture_u068y")
+texture_hover = SubResource("AtlasTexture_phfsf")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="SettingsButton" type="Button" parent="."]
+[node name="SettingsButton" type="TextureButton" parent="."]
 offset_left = 1805.0
 offset_top = 38.0
 offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
-icon = ExtResource("15_3w4mx")
-flat = true
+texture_normal = SubResource("AtlasTexture_jvkml")
+ignore_texture_size = true
+stretch_mode = 5
 
 [node name="LevelNumber" type="Label" parent="."]
 offset_left = 607.0
 offset_top = -17.0
 offset_right = 1251.0
 offset_bottom = 164.0
-theme_override_colors/font_color = Color(0.631373, 0.117647, 0.486275, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("16_dxn3v")
 theme_override_font_sizes/font_size = 180
 text = "LEVEL_1"
@@ -271,14 +321,43 @@ position = Vector2(110, 95)
 scale = Vector2(0.09, 0.084)
 texture = ExtResource("8_bbk5w")
 
+<<<<<<< HEAD
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(962, 544)
 scale = Vector2(5.75627, 0.998007)
 zoom = Vector2(0.6, 0.6)
 
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/SoundEffect" to="GameManager/SettingsPanel" method="_on_sound_effects_button_pressed"]
+=======
+[node name="CookLabel" type="Label" parent="."]
+offset_left = 1239.0
+offset_top = 914.0
+offset_right = 1421.0
+offset_bottom = 972.0
+theme_override_colors/font_outline_color = Color(0.4305, 0.63, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("12_gnai3")
+theme_override_font_sizes/font_size = 40
+text = "COOK"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResetPositionLabel" type="Label" parent="."]
+offset_left = 1453.0
+offset_top = 915.0
+offset_right = 1788.0
+offset_bottom = 970.0
+theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("12_gnai3")
+theme_override_font_sizes/font_size = 40
+text = "RESET POSITION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+>>>>>>> truepresentation
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackgroundMusic" to="GameManager/SettingsPanel" method="_on_music_button_pressed"]
-[connection signal="toggled" from="GameManager/SettingsPanel/VBoxContainer/En_It" to="GameManager" method="_on_en_it_toggled"]
+[connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/SoundEffect" to="GameManager/SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackButton" to="GameManager/SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]
 [connection signal="pressed" from="ResetPositionButton" to="GameManager" method="_on_reset_pressed"]

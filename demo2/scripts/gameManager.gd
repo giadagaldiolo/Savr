@@ -17,6 +17,7 @@ var correct_recipes = {
 var current_recipe_name: String = ""  # Nome della ricetta corretta
 
 func _ready():
+	TranslationServer.set_locale("en")
 	var ingredients = get_tree().get_nodes_in_group("ingredient")
 	print(ingredients)
 	for ingredient in ingredients:
