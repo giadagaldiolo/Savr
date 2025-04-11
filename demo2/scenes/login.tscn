@@ -189,7 +189,7 @@ size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
 theme_override_fonts/font = ExtResource("6_tbijj")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 25
 placeholder_text = "✉   Email"
 
 [node name="PasswordInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
@@ -198,7 +198,7 @@ layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 15.29
 theme_override_fonts/font = ExtResource("6_tbijj")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 25
 placeholder_text = "🔓︎   Password "
 secret = true
 
@@ -229,6 +229,18 @@ theme_override_font_sizes/font_size = 20
 text = "Sign up"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="ErrorLabel" type="Label" parent="LoginPanel"]
+offset_left = 105.0
+offset_top = 599.0
+offset_right = 469.0
+offset_bottom = 674.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 3
 
 [node name="SettingsButton" type="TextureButton" parent="."]
 layout_mode = 0

@@ -176,6 +176,7 @@ stretch_mode = 0
 script = ExtResource("9_7oj2t")
 
 [node name="SignupPanel" type="TextureRect" parent="."]
+layout_mode = 0
 offset_left = 960.0
 offset_top = 125.0
 offset_right = 1567.0
@@ -260,7 +261,7 @@ size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
 theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 25
 placeholder_text = "✉   Email"
 
 [node name="PasswordInput" type="LineEdit" parent="SignupPanel/VBoxContainer"]
@@ -269,7 +270,7 @@ layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 15.29
 theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 25
 placeholder_text = "🔓︎   Password "
 secret = true
 
@@ -300,6 +301,18 @@ theme_override_font_sizes/font_size = 20
 text = "Login"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="ErrorLabel" type="Label" parent="SignupPanel"]
+offset_left = 105.0
+offset_top = 599.0
+offset_right = 469.0
+offset_bottom = 674.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_font_sizes/font_size = 20
+autowrap_mode = 3
 
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]

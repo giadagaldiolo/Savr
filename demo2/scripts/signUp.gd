@@ -8,6 +8,7 @@ var http_request
 var pending_action = ""  # Per sapere quale richiesta è in attesa
 var pending_data = {}  # Per salvare dati temporanei
 var settings_panel : PopupPanel
+var error_label : Label 
 
 func _ready():
 	http_request = get_node_or_null("HttpRequest")
@@ -15,11 +16,18 @@ func _ready():
 		http_request.connect("request_completed", Callable(self, "_on_request_completed"))
 	else:
 		print("Errore: HttpRequest non trovato nella scena!")
-		
 	settings_panel = get_node("SettingsPanel")
 	
-# Funzione per generare un ID univoco
-# Funzione per generare un ID univoco
+	error_label = get_node("SignupPanel/ErrorLabel") 
+	if error_label:
+		error_label.text = ""
+		error_label.visible = false
+	
+func show_error_message(error_message: String):
+	if error_label:
+		error_label.text = error_message 
+		error_label.visible = true  
+
 func generate_unique_user_id() -> String:
 	# Ottieni la stringa dell'ora attuale dal sistema usando Time
 	var time_string = Time.get_datetime_string_from_system()
@@ -69,19 +77,23 @@ func _on_request_completed(result, response_code, headers, body):
 		
 		if response_code == 201 or response_code == 200: 
 			print("Response received:", response)
-
 			
 			var id = response.get("$id", "")
 			if id:
 				save_progress(id, pending_data["level"])
+				# Cambia scena dopo aver registrato l'utente
+				get_tree().change_scene_to_file("res://scenes/login.tscn")
 			else:
-				print("Error: unable to get user ID")
+				show_error_message("Error: unable to get user ID") 
 
 		else:  # Errore
+			var error_message = response.get("message", "Unknown error")
 			print("Error HTTP:", response_code, "Details:", response)
+			show_error_message(error_message)
 
 	else:
 		print("Error parsing JSON:", json.get_error_message())
+		show_error_message("Error parsing JSON:")
 
 # Funzione per salvare il progresso dell'utente (livello)
 func save_progress(id, level):
@@ -104,12 +116,11 @@ func save_progress(id, level):
 # Funzione chiamata quando il bottone di registrazione viene premuto
 func _on_sign_up_button_pressed():
 	print("Sign Up pressed")
-	var email = $LoginPanel/VBoxContainer/EmailInput.text
-	var password = $LoginPanel/VBoxContainer/PasswordInput.text
+	var email = $SignupPanel/VBoxContainer/EmailInput.text
+	var password = $SignupPanel/VBoxContainer/PasswordInput.text
 	var level = 1  # Livello iniziale dell'utente
 	print("Email:", email, "Password:", password)
 	register_user(email, password, level)
-	get_tree().change_scene_to_file("res://scenes/login.tscn")
 	
 func _on_LoginPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/login.tscn")
@@ -121,3 +132,5 @@ func _on_settings_button_pressed():
 
 func _on_login_button_pressed() -> void:
 	pass # Replace with function body.
+	
+	

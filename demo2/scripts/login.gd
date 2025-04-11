@@ -9,6 +9,7 @@ var http_request
 var pending_action = ""  # to know what request is pending
 var pending_data = {}  # to save temporary data
 var settings_panel : PopupPanel
+var error_label : Label 
 
 func _ready():
 	await get_tree().process_frame  # Aspetta un frame per sicurezza
@@ -20,6 +21,15 @@ func _ready():
 		print("Errore: HttpRequest non trovato nella scena!")
 		
 	settings_panel = get_node("SettingsPanel")
+	error_label = get_node("LoginPanel/ErrorLabel") 
+	if error_label:
+		error_label.text = ""
+		error_label.visible = false
+		
+func show_error_message(error_message: String):
+	if error_label:
+		error_label.text = error_message 
+		error_label.visible = true  
 
 # Funzione di login
 func login_user(email, password):
@@ -53,24 +63,24 @@ func _on_request_completed(result, response_code, headers, body):
 		
 		if response_code == 201 or response_code == 200: 
 			print("Response received:", response)
-
-			
+			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 
 		else:  # Errore
+			var error_message = response.get("message", "Unknown error")
 			print("Error HTTP:", response_code, "Details:", response)
+			show_error_message(error_message)
 
 	else:
 		print("Error parsing JSON:", json.get_error_message())
+		show_error_message("Error parsing JSON:")
 
 
 
 # Funzione chiamata quando il bottone di login viene premuto
 func _on_login_button_pressed():
-	print("Login pressed")
 	var email = $LoginPanel/VBoxContainer/EmailInput.text
 	var password = $LoginPanel/VBoxContainer/PasswordInput.text
 	login_user(email, password)
-	get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 	
 func _on_SignUpPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/signUp.tscn")
@@ -78,3 +88,4 @@ func _on_SignUpPage_button_pressed():
 
 func _on_settings_button_pressed():
 	settings_panel.popup()
+	
