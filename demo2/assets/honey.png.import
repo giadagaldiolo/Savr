@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://13hmbrd2b4x5"
-path="res://.godot/imported/eggs.png-c933069b461c232a515bdb6246726286.ctex"
+uid="uid://dhw56es5bvss8"
+path="res://.godot/imported/honey.png-604573759e51a4e336c427e0f0f1bda7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/eggs.png"
-dest_files=["res://.godot/imported/eggs.png-c933069b461c232a515bdb6246726286.ctex"]
+source_file="res://assets/honey.png"
+dest_files=["res://.godot/imported/honey.png-604573759e51a4e336c427e0f0f1bda7.ctex"]
 
 [params]
 

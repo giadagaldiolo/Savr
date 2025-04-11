@@ -71,7 +71,7 @@ anchors_preset = 0
 script = ExtResource("1_41okf")
 
 [node name="Background" type="Sprite2D" parent="."]
-position = Vector2(1081.5, 202)
+position = Vector2(1081.05, 202)
 scale = Vector2(1.1175, 1.023)
 texture = ExtResource("2_nw41r")
 
@@ -231,6 +231,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ErrorLabel" type="Label" parent="LoginPanel"]
+layout_mode = 0
 offset_left = 105.0
 offset_top = 599.0
 offset_right = 469.0

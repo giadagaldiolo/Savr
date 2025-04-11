@@ -303,6 +303,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="ErrorLabel" type="Label" parent="SignupPanel"]
+layout_mode = 0
 offset_left = 105.0
 offset_top = 599.0
 offset_right = 469.0

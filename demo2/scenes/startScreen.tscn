@@ -206,9 +206,5 @@ text = "Signup"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Camera2D" type="Camera2D" parent="."]
-position = Vector2(1021, 613)
-zoom = Vector2(0.6, 0.6)
-
 [connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]

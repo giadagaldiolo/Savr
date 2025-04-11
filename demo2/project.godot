@@ -17,6 +17,7 @@ boot_splash/fullsize=false
 config/icon="res://assets/icon.svg"
 
 [display]
+
 window/size/mode=1
 window/stretch/aspect="ignore"
 
