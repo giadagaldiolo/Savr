@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://fwonfgbst2la"]
 
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_ipwp1"]
-[ext_resource type="Texture2D" uid="uid://13hmbrd2b4x5" path="res://assets/eggs.png" id="2_va55s"]
+[ext_resource type="Texture2D" uid="uid://bmvkuwjf1wo4j" path="res://assets/egg.png" id="2_va55s"]
 
 [resource]
 script = ExtResource("1_ipwp1")

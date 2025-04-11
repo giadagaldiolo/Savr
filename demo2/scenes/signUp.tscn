@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=25 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
@@ -24,6 +24,14 @@ corner_radius_top_left = 5
 corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajhx2"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a0vcd"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(2761, 1844, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ui2pw"]
 atlas = ExtResource("10_ei1cj")
@@ -125,6 +133,8 @@ position = Vector2i(1805, 130)
 size = Vector2i(100, 150)
 theme_override_styles/panel = SubResource("StyleBoxFlat_dh8od")
 script = ExtResource("5_ei1cj")
+normal_texture = SubResource("AtlasTexture_ajhx2")
+disabled_texture = SubResource("AtlasTexture_a0vcd")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
 anchors_preset = 15

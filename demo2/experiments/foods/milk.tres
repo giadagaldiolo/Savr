@@ -1,10 +1,10 @@
 [gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://d11ne4cf5vmd6"]
 
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_cr5g6"]
-[ext_resource type="Texture2D" uid="uid://cjjfq6jcjgbqr" path="res://assets/milk.png" id="2_fxaji"]
+[ext_resource type="Texture2D" uid="uid://2d0iaap2knxf" path="res://assets/milk-carton.png" id="2_n8v7n"]
 
 [resource]
 script = ExtResource("1_cr5g6")
 food_name = "Milk"
-texture = ExtResource("2_fxaji")
+texture = ExtResource("2_n8v7n")
 metadata/_custom_type_script = "uid://dive2misk8ig2"

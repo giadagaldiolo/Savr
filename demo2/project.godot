@@ -16,6 +16,10 @@ config/features=PackedStringArray("4.4", "Mobile")
 boot_splash/fullsize=false
 config/icon="res://assets/icon.svg"
 
+[autoload]
+
+GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
+
 [display]
 
 window/size/mode=1

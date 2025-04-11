@@ -1,17 +1,29 @@
 extends PopupPanel
 
-var music_enabled : bool = true
+
 var sound_effects_enabled : bool = true
+@onready var music_button : TextureButton = $VBoxContainer/BackgroundMusic
+@export var normal_texture : Texture  # Texture per lo stato normale
+@export var disabled_texture : Texture  # Texture per lo stato disabilitato
+
 
 func _ready():
 	# Nascondi il popup inizialmente
 	hide()
+	update_music_button()
 	
 
 # Funzione per attivare/disattivare la musica
 func _on_music_button_pressed():
-	music_enabled = !music_enabled
-	print("Musica attivata:", music_enabled)
+	GlobalAudioStreamPlayer.toggle_music()
+	update_music_button() 
+		
+		
+func update_music_button():
+	if GlobalAudioStreamPlayer.music_enabled:
+		music_button.texture_normal = normal_texture
+	else:
+		music_button.texture_normal = disabled_texture 
 
 # Funzione per attivare/disattivare gli effetti sonori
 func _on_sound_effects_button_pressed():
