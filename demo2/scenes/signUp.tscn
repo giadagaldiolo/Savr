@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=26 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_7oj2t"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_ei1cj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_ei1cj"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="10_ut605"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_folf2"]
 bg_color = Color(1, 1, 1, 1)
@@ -270,7 +271,7 @@ size_flags_vertical = 6
 size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
-theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_fonts/font = ExtResource("10_ut605")
 theme_override_font_sizes/font_size = 25
 placeholder_text = "✉   Email"
 
@@ -279,7 +280,7 @@ custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 15.29
-theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_fonts/font = ExtResource("10_ut605")
 theme_override_font_sizes/font_size = 25
 placeholder_text = "🔓︎   Password "
 secret = true

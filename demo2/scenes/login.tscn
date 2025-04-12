@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=26 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_nw41r"]
@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_1u3ka"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="5_wlyqo"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="6_tbijj"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="8_wlyqo"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_wlyqo"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_wlyqo"]
 
@@ -196,7 +197,7 @@ size_flags_vertical = 6
 size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("8_wlyqo")
 theme_override_font_sizes/font_size = 25
 placeholder_text = "✉   Email"
 
@@ -205,7 +206,7 @@ custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 15.29
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("8_wlyqo")
 theme_override_font_sizes/font_size = 25
 placeholder_text = "🔓︎   Password "
 secret = true
