@@ -113,10 +113,10 @@ texture = ExtResource("3_0emk2")
 
 [node name="LoginPanel" type="TextureRect" parent="."]
 layout_mode = 0
-offset_left = 960.0
-offset_top = 125.0
-offset_right = 1567.0
-offset_bottom = 969.0
+offset_left = 1030.0
+offset_top = 60.0
+offset_right = 1637.0
+offset_bottom = 904.0
 texture = SubResource("AtlasTexture_p2j7e")
 
 [node name="LabelLogin" type="Label" parent="LoginPanel"]

@@ -1,5 +1,6 @@
-[gd_scene load_steps=21 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=22 format=3 uid="uid://bq3on8b3nisrk"]
 
+[ext_resource type="Script" uid="uid://cih22os12feei" path="res://scenes/start_screen.gd" id="1_0bpvl"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
@@ -63,6 +64,7 @@ region = Rect2(629, 433, 425, 189)
 [node name="StartScreen" type="Control"]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_0bpvl")
 
 [node name="Background" type="Sprite2D" parent="."]
 position = Vector2(1081.05, 202)
@@ -92,9 +94,9 @@ horizontal_alignment = 1
 [node name="Panel" type="TextureRect" parent="."]
 layout_mode = 0
 offset_left = 1113.0
-offset_top = 99.0
+offset_top = 52.0
 offset_right = 1799.0
-offset_bottom = 930.0
+offset_bottom = 883.0
 texture = SubResource("AtlasTexture_dprdv")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
