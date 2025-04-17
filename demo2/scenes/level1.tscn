@@ -348,6 +348,7 @@ vertical_alignment = 1
 
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackgroundMusic" to="GameManager/SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/SoundEffect" to="GameManager/SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="GameManager/SettingsPanel/VBoxContainer/En_It" to="GameManager" method="_on_en_it_toggled"]
 [connection signal="pressed" from="GameManager/SettingsPanel/VBoxContainer/BackButton" to="GameManager/SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="CookButton" to="GameManager" method="_on_cook_pressed"]
 [connection signal="pressed" from="ResetPositionButton" to="GameManager" method="_on_reset_pressed"]

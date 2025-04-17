@@ -12,6 +12,7 @@ var settings_panel : PopupPanel
 var error_label : Label 
 
 func _ready():
+	TranslationServer.set_locale("en")
 	await get_tree().process_frame  # Aspetta un frame per sicurezza
 	http_request = get_node_or_null("HttpRequest")
 	
@@ -68,7 +69,7 @@ func _on_request_completed(result, response_code, headers, body):
 		else:  # Errore
 			var error_message = response.get("message", "Unknown error")
 			print("Error HTTP:", response_code, "Details:", response)
-			show_error_message(error_message)
+			show_error_message(response_code)
 
 	else:
 		print("Error parsing JSON:", json.get_error_message())
@@ -89,3 +90,11 @@ func _on_SignUpPage_button_pressed():
 func _on_settings_button_pressed():
 	settings_panel.popup()
 	
+
+
+func _on_touch_screen_button_pressed() -> void:
+	$LoginPanel/VBoxContainer/EmailInput.grab_focus()
+
+
+func _on_touch_screen_button_2_pressed() -> void:
+	$LoginPanel/VBoxContainer/PasswordInput.grab_focus()

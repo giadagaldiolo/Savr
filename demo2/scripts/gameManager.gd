@@ -7,6 +7,7 @@ extends Node
 @export var all_ingredients: Array[Node] = [] 
 var settings_panel : PopupPanel
 
+
 # possible recipes for this level
 var correct_recipes = {
 	"pasta": {"ingredients": ["eggs", "flour"], "discovered": false},

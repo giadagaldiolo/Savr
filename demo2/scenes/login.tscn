@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=28 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_nw41r"]
@@ -9,6 +9,7 @@
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="6_tbijj"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="8_wlyqo"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_wlyqo"]
+[ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="10_tbijj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_wlyqo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0emk2"]
@@ -30,6 +31,10 @@ region = Rect2(1085, 433, 426, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_2itfv"]
 atlas = ExtResource("10_wlyqo")
 region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngwtj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gk31c"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tbijj"]
 atlas = ExtResource("10_wlyqo")
@@ -65,10 +70,6 @@ region = Rect2(2148, 2062, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_47vyr"]
 atlas = ExtResource("10_wlyqo")
 region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ngwtj"]
-atlas = ExtResource("10_wlyqo")
-region = Rect2(548, 668, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
 atlas = ExtResource("10_wlyqo")
@@ -138,17 +139,15 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="NotAMember" type="Label" parent="LoginPanel"]
-layout_mode = 2
-offset_left = 115.0
-offset_top = 694.0
-offset_right = 361.0
-offset_bottom = 769.0
+[node name="NotAMemeberLabel" type="Label" parent="LoginPanel"]
+offset_left = 100.0
+offset_top = 676.0
+offset_right = 355.0
+offset_bottom = 751.0
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 theme_override_fonts/font = ExtResource("6_tbijj")
 theme_override_font_sizes/font_size = 30
-text = "Not a member? 
-"
+text = "NOT_A_MEMBER?"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -190,6 +189,11 @@ offset_right = -148.0
 offset_bottom = -290.0
 alignment = 1
 
+[node name="TouchScreenButton" type="TouchScreenButton" parent="LoginPanel/VBoxContainer"]
+position = Vector2(-12, 60)
+scale = Vector2(357, 56)
+texture_normal = SubResource("AtlasTexture_ngwtj")
+
 [node name="EmailInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
@@ -211,6 +215,11 @@ theme_override_font_sizes/font_size = 25
 placeholder_text = "🔓︎   Password "
 secret = true
 
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="LoginPanel/VBoxContainer"]
+position = Vector2(6, 190)
+scale = Vector2(335, 43)
+texture_normal = SubResource("AtlasTexture_gk31c")
+
 [node name="LabelLoginButton" type="Label" parent="LoginPanel"]
 layout_mode = 0
 offset_left = 114.0
@@ -222,7 +231,7 @@ theme_override_colors/font_outline_color = Color(0.62, 0.3162, 0.33139, 1)
 theme_override_constants/outline_size = 25
 theme_override_fonts/font = ExtResource("6_tbijj")
 theme_override_font_sizes/font_size = 60
-text = "Login"
+text = "LOGIN"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -235,7 +244,7 @@ offset_bottom = 732.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("6_tbijj")
 theme_override_font_sizes/font_size = 20
-text = "Sign up"
+text = "SIGNUP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -302,13 +311,11 @@ texture_disabled = SubResource("AtlasTexture_47vyr")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="En_It" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+[node name="En_ItButton" parent="SettingsPanel/VBoxContainer" instance=ExtResource("10_tbijj")]
 custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_ngwtj")
-ignore_texture_size = true
 stretch_mode = 0
 
 [node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
@@ -323,7 +330,10 @@ script = ExtResource("9_wlyqo")
 
 [connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/LoginButton" to="." method="_on_login_button_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton" to="." method="_on_touch_screen_button_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton2" to="." method="_on_touch_screen_button_2_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]

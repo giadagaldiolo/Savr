@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://bo6s7vteuw2a5"]
+
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="1_hn2s4"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="2_5g44l"]
+[ext_resource type="Script" uid="uid://4tv3lgo7qaxj" path="res://scripts/en_it_button.gd" id="2_qkuvr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qkuvr"]
+atlas = ExtResource("1_hn2s4")
+region = Rect2(548, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecfp4"]
+atlas = ExtResource("1_hn2s4")
+region = Rect2(1179, 668, 181, 189)
+
+[node name="En_ItButton" type="TextureButton"]
+offset_right = 40.0
+offset_bottom = 40.0
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_qkuvr")
+texture_pressed = SubResource("AtlasTexture_ecfp4")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("2_qkuvr")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0.552, 0.69, 1)
+theme_override_constants/outline_size = 0
+theme_override_fonts/font = ExtResource("2_5g44l")
+theme_override_font_sizes/font_size = 20
+text = "En/It"
+horizontal_alignment = 1
+vertical_alignment = 1
+justification_flags = 227
