@@ -20,6 +20,10 @@ shadow_size = 5
 atlas = ExtResource("10_ei1cj")
 region = Rect2(3093, 319, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kvab"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(197, 2716, 181, 189)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dh8od"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
 corner_radius_top_left = 5
@@ -50,10 +54,6 @@ region = Rect2(2148, 2062, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_np757"]
 atlas = ExtResource("10_ei1cj")
 region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7oj2t"]
-atlas = ExtResource("10_ei1cj")
-region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4gng3"]
 atlas = ExtResource("8_smln7")
@@ -125,6 +125,20 @@ texture_normal = SubResource("AtlasTexture_ut605")
 ignore_texture_size = true
 stretch_mode = 5
 
+[node name="BackButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(70, 70)
+offset_left = 1706.0
+offset_top = 38.0
+offset_right = 2226.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_5kvab")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_7oj2t")
+
 [node name="SettingsPanel" type="PopupPanel" parent="."]
 auto_translate_mode = 1
 position = Vector2i(1805, 130)
@@ -139,7 +153,7 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 340.0
+offset_bottom = 250.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -170,16 +184,6 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 stretch_mode = 0
-
-[node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_7oj2t")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("9_7oj2t")
 
 [node name="SignupPanel" type="TextureRect" parent="."]
 layout_mode = 0
@@ -321,9 +325,9 @@ theme_override_font_sizes/font_size = 20
 autowrap_mode = 3
 
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SignupPanel/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
 [connection signal="pressed" from="SignupPanel/SignupButton" to="." method="_on_sign_up_button_pressed"]

@@ -40,6 +40,10 @@ region = Rect2(1541, 433, 426, 189)
 atlas = ExtResource("10_wlyqo")
 region = Rect2(3093, 319, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(197, 2716, 181, 189)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bw5rt"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
 corner_radius_top_left = 5
@@ -70,10 +74,6 @@ region = Rect2(2148, 2062, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_47vyr"]
 atlas = ExtResource("10_wlyqo")
 region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
-atlas = ExtResource("10_wlyqo")
-region = Rect2(197, 2716, 181, 189)
 
 [node name="Login" type="Control"]
 layout_mode = 3
@@ -140,6 +140,7 @@ vertical_alignment = 1
 uppercase = true
 
 [node name="NotAMemeberLabel" type="Label" parent="LoginPanel"]
+layout_mode = 0
 offset_left = 100.0
 offset_top = 676.0
 offset_right = 355.0
@@ -268,9 +269,24 @@ offset_top = 38.0
 offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
+toggle_mode = true
 texture_normal = SubResource("AtlasTexture_tbijj")
 ignore_texture_size = true
 stretch_mode = 5
+
+[node name="BackButton" type="TextureButton" parent="."]
+layout_mode = 2
+offset_left = 1706.0
+offset_top = 38.0
+offset_right = 2226.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_8mo1x")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_wlyqo")
 
 [node name="SettingsPanel" type="PopupPanel" parent="."]
 auto_translate_mode = 1
@@ -286,7 +302,7 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 340.0
+offset_bottom = 150.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -318,22 +334,12 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 stretch_mode = 0
 
-[node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_8mo1x")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("9_wlyqo")
-
 [connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/LoginButton" to="." method="_on_login_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton" to="." method="_on_touch_screen_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton2" to="." method="_on_touch_screen_button_2_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]

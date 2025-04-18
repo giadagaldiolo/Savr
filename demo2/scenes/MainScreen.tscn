@@ -14,6 +14,10 @@
 bg_color = Color(1, 1, 1, 1)
 shadow_size = 5
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_y3p0d"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(197, 2716, 181, 189)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_axqfy"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
 corner_radius_top_left = 5
@@ -48,10 +52,6 @@ region = Rect2(2761, 2062, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_f8bd6"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(548, 668, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y3p0d"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
 atlas = ExtResource("13_wke1g")
@@ -117,6 +117,19 @@ position = Vector2(110, 95)
 scale = Vector2(0.09, 0.084)
 texture = ExtResource("2_7oy5c")
 
+[node name="BackButton" type="TextureButton" parent="."]
+offset_left = 1706.0
+offset_top = 38.0
+offset_right = 2226.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_y3p0d")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("9_f8bd6")
+
 [node name="SettingsPanel" type="PopupPanel" parent="."]
 auto_translate_mode = 1
 position = Vector2i(1805, 130)
@@ -131,7 +144,7 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 340.0
+offset_bottom = 250.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -165,16 +178,6 @@ texture_normal = SubResource("AtlasTexture_f8bd6")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="BackButton" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_y3p0d")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("9_f8bd6")
-
 [node name="SettingsButton" type="TextureButton" parent="."]
 layout_mode = 0
 offset_left = 1805.0
@@ -187,11 +190,11 @@ stretch_mode = 5
 
 [node name="BookRecipeButton" type="TextureButton" parent="."]
 layout_mode = 0
-offset_left = 1685.0
+offset_left = 1607.0
 offset_top = 38.0
-offset_right = 2135.0
-offset_bottom = 488.0
-scale = Vector2(0.2, 0.2)
+offset_right = 2127.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_ms6rp")
 ignore_texture_size = true
 stretch_mode = 5
@@ -279,9 +282,9 @@ texture_normal = SubResource("AtlasTexture_cyats")
 ignore_texture_size = true
 stretch_mode = 5
 
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackButton" to="SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]
 [connection signal="pressed" from="LevelMenu/NextButton" to="." method="_on_next_button_pressed"]
