@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://57f2t1x5d07q"]
+[gd_scene load_steps=29 format=3 uid="uid://57f2t1x5d07q"]
 
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_c0a5a"]
 [ext_resource type="Script" uid="uid://bg2fch3rxh6yk" path="res://scripts/info.gd" id="1_hoc62"]
@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="5_noc0f"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="5_wqi3p"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="8_wqi3p"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="11_6bwct"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wqi3p"]
 
@@ -28,9 +29,9 @@ VScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_fp8dd")
 VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_3p74b")
 VScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_3p46s")
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ro675"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_fp8dd"]
 atlas = ExtResource("4_noc0f")
-region = Rect2(3061, 950, 823, 468)
+region = Rect2(2716, 2113, 769, 532)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wqi3p"]
 atlas = ExtResource("2_hoc62")
@@ -71,6 +72,10 @@ region = Rect2(2148, 2062, 181, 189)
 atlas = ExtResource("2_hoc62")
 region = Rect2(2761, 2062, 181, 189)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3p74b"]
+bg_color = Color(1, 1, 1, 1)
+shadow_size = 5
+
 [node name="Info" type="Control"]
 layout_mode = 3
 anchors_preset = 0
@@ -85,10 +90,10 @@ texture = ExtResource("1_c0a5a")
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 0
-offset_left = 380.0
+offset_left = 248.0
 offset_top = 180.0
-offset_right = 1632.0
-offset_bottom = 899.0
+offset_right = 1816.0
+offset_bottom = 965.0
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
@@ -117,22 +122,26 @@ vertical_alignment = 1
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-texture = SubResource("AtlasTexture_ro675")
+texture = SubResource("AtlasTexture_fp8dd")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/ScrollContainer/VBoxContainer/TextureRect"]
-layout_mode = 2
-offset_left = 13.0
-offset_top = 18.0
-offset_right = 1201.0
-offset_bottom = 516.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 27.0
+offset_top = 23.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_fonts/normal_font = ExtResource("5_wqi3p")
 theme_override_font_sizes/normal_font_size = 35
-text = "\"Savr. Save Food. Make Meals.\" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
+bbcode_enabled = true
+text = "TEXT1"
 
-This game supports the United Nations Sustainable Development Goal 12 (SDG 12):
-\"Ensure sustainable consumption and production patterns.\"
-SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions."
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
 
 [node name="Label2" type="Label" parent="MarginContainer/ScrollContainer/VBoxContainer"]
 layout_mode = 2
@@ -141,29 +150,30 @@ theme_override_colors/font_outline_color = Color(0.45, 0.0495, 0.0495, 1)
 theme_override_constants/outline_size = 5
 theme_override_fonts/font = ExtResource("3_hsacm")
 theme_override_font_sizes/font_size = 100
-text = "OUR_GOAL"
+text = "WHO_ARE_WE"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TextureRect2" type="TextureRect" parent="MarginContainer/ScrollContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 3
-texture = SubResource("AtlasTexture_ro675")
+texture = SubResource("AtlasTexture_fp8dd")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/ScrollContainer/VBoxContainer/TextureRect2"]
-layout_mode = 2
-offset_left = 13.0
-offset_top = 18.0
-offset_right = 1201.0
-offset_bottom = 516.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 27.0
+offset_top = 23.0
+offset_right = -55.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_fonts/normal_font = ExtResource("5_wqi3p")
 theme_override_font_sizes/normal_font_size = 35
-text = "\"Savr. Save Food. Make Meals.\" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
-
-This game supports the United Nations Sustainable Development Goal 12 (SDG 12):
-\"Ensure sustainable consumption and production patterns.\"
-SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions."
+bbcode_enabled = true
+text = "TEXT2"
 
 [node name="BackButton" type="TextureButton" parent="."]
 layout_mode = 0
@@ -237,6 +247,29 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 stretch_mode = 0
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = 26.0
+offset_top = 26.0
+offset_right = 200.0
+offset_bottom = 198.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_3p74b")
+
+[node name="webSiteName" type="Label" parent="."]
+offset_left = 53.0
+offset_top = 144.0
+offset_right = 168.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_hsacm")
+theme_override_font_sizes/font_size = 48
+text = "Savr"
+horizontal_alignment = 1
+
+[node name="logo" type="Sprite2D" parent="."]
+position = Vector2(110, 95)
+scale = Vector2(0.09, 0.084)
+texture = ExtResource("11_6bwct")
 
 [connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
