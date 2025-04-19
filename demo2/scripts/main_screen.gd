@@ -1,6 +1,5 @@
 extends Control
 
-var settings_panel : PopupPanel
 signal level_selected
 @onready var grid_container = %Gridcontainer
 
@@ -9,7 +8,6 @@ var current_grid = 1
 var grid_width = 762
 
 func _ready():
-	settings_panel = get_node("SettingsPanel")
 	num_grids = grid_container.get_child_count()
 	grid_width = grid_container.custom_minimum_size.x
 	setup_level_box()
@@ -50,8 +48,3 @@ func animateGridPosition(finalValue):
 	var tween = create_tween()
 	tween.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tween.tween_property(grid_container, "position:x", finalValue, 0.5)
-
-
-func _on_settings_button_pressed():
-	settings_panel.popup()
-	

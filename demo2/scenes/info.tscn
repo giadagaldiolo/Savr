@@ -1,0 +1,245 @@
+[gd_scene load_steps=27 format=3 uid="uid://57f2t1x5d07q"]
+
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_c0a5a"]
+[ext_resource type="Script" uid="uid://bg2fch3rxh6yk" path="res://scripts/info.gd" id="1_hoc62"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="2_hoc62"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="3_c0okb"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_hsacm"]
+[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="4_hsacm"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_noc0f"]
+[ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="5_noc0f"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="5_wqi3p"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="8_wqi3p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wqi3p"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6bwct"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fp8dd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3p74b"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3p46s"]
+
+[sub_resource type="Theme" id="Theme_7ytsi"]
+VScrollBar/styles/grabber = SubResource("StyleBoxEmpty_wqi3p")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_6bwct")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_fp8dd")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_3p74b")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_3p46s")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ro675"]
+atlas = ExtResource("4_noc0f")
+region = Rect2(3061, 950, 823, 468)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wqi3p"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6bwct"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fp8dd"]
+bg_color = Color(0.63, 0.63, 0.63, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p74b"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p46s"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ytsi"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsc3n"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sii4c"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2148, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61rir"]
+atlas = ExtResource("2_hoc62")
+region = Rect2(2761, 2062, 181, 189)
+
+[node name="Info" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_hoc62")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(1081.05, 202)
+scale = Vector2(1.117, 1.023)
+texture = ExtResource("1_c0a5a")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 380.0
+offset_top = 180.0
+offset_right = 1632.0
+offset_bottom = 899.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer"]
+layout_mode = 2
+theme = SubResource("Theme_7ytsi")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.66, 0.0726, 0.0726, 1)
+theme_override_colors/font_outline_color = Color(0.45, 0.0495, 0.0495, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_hsacm")
+theme_override_font_sizes/font_size = 100
+text = "OUR_GOAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+texture = SubResource("AtlasTexture_ro675")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/ScrollContainer/VBoxContainer/TextureRect"]
+layout_mode = 2
+offset_left = 13.0
+offset_top = 18.0
+offset_right = 1201.0
+offset_bottom = 516.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("5_wqi3p")
+theme_override_font_sizes/normal_font_size = 35
+text = "\"Savr. Save Food. Make Meals.\" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
+
+This game supports the United Nations Sustainable Development Goal 12 (SDG 12):
+\"Ensure sustainable consumption and production patterns.\"
+SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions."
+
+[node name="Label2" type="Label" parent="MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.66, 0.0726, 0.0726, 1)
+theme_override_colors/font_outline_color = Color(0.45, 0.0495, 0.0495, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_hsacm")
+theme_override_font_sizes/font_size = 100
+text = "OUR_GOAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+texture = SubResource("AtlasTexture_ro675")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/ScrollContainer/VBoxContainer/TextureRect2"]
+layout_mode = 2
+offset_left = 13.0
+offset_top = 18.0
+offset_right = 1201.0
+offset_bottom = 516.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("5_wqi3p")
+theme_override_font_sizes/normal_font_size = 35
+text = "\"Savr. Save Food. Make Meals.\" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
+
+This game supports the United Nations Sustainable Development Goal 12 (SDG 12):
+\"Ensure sustainable consumption and production patterns.\"
+SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions."
+
+[node name="BackButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 1706.0
+offset_top = 38.0
+offset_right = 2226.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_wqi3p")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("3_c0okb")
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 1805.0
+offset_top = 38.0
+offset_right = 2325.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+toggle_mode = true
+texture_normal = SubResource("AtlasTexture_6bwct")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_wqi3p")
+
+[node name="SettingsPanel" type="PopupPanel" parent="."]
+auto_translate_mode = 1
+position = Vector2i(1805, 130)
+size = Vector2i(100, 150)
+theme_override_styles/panel = SubResource("StyleBoxFlat_fp8dd")
+script = ExtResource("4_hsacm")
+normal_texture = SubResource("AtlasTexture_3p74b")
+disabled_texture = SubResource("AtlasTexture_3p46s")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 100.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BackgroundMusic" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_7ytsi")
+texture_disabled = SubResource("AtlasTexture_bsc3n")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SoundEffect" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_sii4c")
+texture_disabled = SubResource("AtlasTexture_61rir")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="En_ItButton" parent="SettingsPanel/VBoxContainer" instance=ExtResource("5_noc0f")]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+stretch_mode = 0
+
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
+[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]

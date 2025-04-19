@@ -29,8 +29,3 @@ func update_music_button():
 func _on_sound_effects_button_pressed():
 	sound_effects_enabled = !sound_effects_enabled
 	print("Effetti sonori attivati:", sound_effects_enabled)
-
-# Funzione per tornare indietro (cambiare scena o chiudere il popup)
-func _on_back_button_pressed():
-	get_tree().change_scene_to_file("res://scenes/startScreen.tscn")
-	hide()  # Chiude il popup

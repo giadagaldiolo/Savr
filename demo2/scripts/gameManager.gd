@@ -5,7 +5,6 @@ extends Node
 @export var recipe_list_label: NodePath  # Nodo Label per la lista delle ricette
 @export var reset_button: NodePath  # button "Reset"
 @export var all_ingredients: Array[Node] = [] 
-var settings_panel : PopupPanel
 
 
 # possible recipes for this level
@@ -28,7 +27,6 @@ func _ready():
 	get_node(reset_button).connect("pressed", Callable(self, "_on_reset_pressed"))
 	update_recipe_list();
 	
-	settings_panel = get_node("SettingsPanel")
 	
 
 func update_recipe_list():
@@ -86,11 +84,7 @@ func _on_reset_pressed():
 		var tween = get_tree().create_tween()
 		tween.tween_property(ingredient, "global_position", ingredient.initialPos, 0.2).set_ease(Tween.EASE_OUT)
 		
-		
-func _on_settings_button_pressed():
-	settings_panel.popup()
 
-		
 
 
 func _on_en_it_toggled(toggled_on: bool) -> void:

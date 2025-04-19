@@ -8,7 +8,6 @@ var COLLECTION_ID = "67d2e5070024e43a4bb8"
 var http_request
 var pending_action = ""  # to know what request is pending
 var pending_data = {}  # to save temporary data
-var settings_panel : PopupPanel
 var error_label : Label 
 
 func _ready():
@@ -21,7 +20,7 @@ func _ready():
 	else:
 		print("Errore: HttpRequest non trovato nella scena!")
 		
-	settings_panel = get_node("SettingsPanel")
+
 	error_label = get_node("LoginPanel/ErrorLabel") 
 	if error_label:
 		error_label.text = ""
@@ -85,10 +84,6 @@ func _on_login_button_pressed():
 	
 func _on_SignUpPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/signUp.tscn")
-	
-
-func _on_settings_button_pressed():
-	settings_panel.popup()
 	
 
 

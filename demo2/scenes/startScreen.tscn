@@ -1,6 +1,6 @@
-[gd_scene load_steps=29 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=31 format=3 uid="uid://bq3on8b3nisrk"]
 
-[ext_resource type="Script" uid="uid://cih22os12feei" path="res://scenes/start_screen.gd" id="1_0bpvl"]
+[ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
@@ -8,8 +8,10 @@
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
+[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/our_goal.gd" id="9_3pu02"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="9_q2f2s"]
 [ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="10_31t4c"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="12_unxv5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
 atlas = ExtResource("4_31t4c")
@@ -37,7 +39,7 @@ region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_unxv5"]
 atlas = ExtResource("4_dclkl")
-region = Rect2(629, 433, 425, 189)
+region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q2f2s"]
 atlas = ExtResource("4_dclkl")
@@ -161,13 +163,14 @@ texture_pressed = SubResource("AtlasTexture_3pu02")
 texture_hover = SubResource("AtlasTexture_unxv5")
 script = ExtResource("5_qnop8")
 
-[node name="OurGoal" type="TextureButton" parent="Panel/VBoxContainer"]
+[node name="InfoButton" type="TextureButton" parent="Panel/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 texture_normal = SubResource("AtlasTexture_q2f2s")
 texture_pressed = SubResource("AtlasTexture_jfa8q")
 texture_hover = SubResource("AtlasTexture_tus4y")
 stretch_mode = 5
+script = ExtResource("9_3pu02")
 
 [node name="LoginLabel" type="Label" parent="Panel"]
 layout_mode = 0
@@ -194,8 +197,8 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 60
-text = "OUR_GOAL"
+theme_override_font_sizes/font_size = 82
+text = "INFO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -270,10 +273,12 @@ scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_eee4g")
 ignore_texture_size = true
 stretch_mode = 5
+script = ExtResource("12_unxv5")
 
 [connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/InfoButton" to="Panel/VBoxContainer/InfoButton" method="_on_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
-[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
