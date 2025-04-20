@@ -1,4 +1,4 @@
-[gd_scene load_steps=30 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=31 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_nw41r"]
@@ -48,6 +48,10 @@ region = Rect2(3093, 319, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
 atlas = ExtResource("10_wlyqo")
 region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ks4vs"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bw5rt"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
@@ -291,6 +295,7 @@ scale = Vector2(0.17, 0.17)
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_8mo1x")
+texture_hover = SubResource("AtlasTexture_ks4vs")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("9_wlyqo")

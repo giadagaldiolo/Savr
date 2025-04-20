@@ -1,4 +1,4 @@
-[gd_scene load_steps=31 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=33 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
@@ -52,9 +52,17 @@ region = Rect2(2761, 2062, 181, 189)
 atlas = ExtResource("16_mvsps")
 region = Rect2(197, 2716, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_msy1c"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(810, 2716, 181, 189)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_jvkml"]
 atlas = ExtResource("16_mvsps")
 region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7dkav"]
+atlas = ExtResource("16_mvsps")
+region = Rect2(3706, 319, 182, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
 atlas = ExtResource("16_mvsps")
@@ -146,6 +154,7 @@ scale = Vector2(0.17, 0.17)
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_1ooyw")
+texture_hover = SubResource("AtlasTexture_msy1c")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("14_i8kv5")
@@ -157,6 +166,7 @@ offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_jvkml")
+texture_hover = SubResource("AtlasTexture_7dkav")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("13_i8kv5")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=28 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=30 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
@@ -21,9 +21,17 @@ shadow_size = 5
 atlas = ExtResource("10_ei1cj")
 region = Rect2(3093, 319, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_vc37n"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(3706, 319, 182, 189)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_5kvab"]
 atlas = ExtResource("10_ei1cj")
 region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngwnf"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dh8od"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
@@ -127,6 +135,7 @@ offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_ut605")
+texture_hover = SubResource("AtlasTexture_vc37n")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("6_np757")
@@ -142,6 +151,7 @@ scale = Vector2(0.17, 0.17)
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_5kvab")
+texture_hover = SubResource("AtlasTexture_ngwnf")
 ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("9_7oj2t")
