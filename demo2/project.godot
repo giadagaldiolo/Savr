@@ -23,6 +23,7 @@ GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
 [display]
 
 window/size/mode=1
+window/size/initial_screen=1
 window/stretch/aspect="ignore"
 
 [file_customization]

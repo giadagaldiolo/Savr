@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=8 format=3 uid="uid://du4psymgvbdki"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_x7v3q"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="2_to0qa"]
+[ext_resource type="Resource" uid="uid://n3egw5af66c4" path="res://experiments/foods/orange.tres" id="2_yt2cr"]
+[ext_resource type="Resource" uid="uid://cg4u0dx4jsutq" path="res://experiments/foods/lemon.tres" id="3_17ieh"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="4_y7deh"]
+[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://experiments/foods/sugar.tres" id="5_tnvd7"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="6_occk6"]
+
+[resource]
+script = ExtResource("2_to0qa")
+recipe_name = "CITRUS_BISCUITS"
+ingredients = Array[ExtResource("1_x7v3q")]([ExtResource("2_yt2cr"), ExtResource("3_17ieh"), ExtResource("4_y7deh"), ExtResource("5_tnvd7"), ExtResource("6_occk6")])
+outputs = Array[ExtResource("1_x7v3q")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

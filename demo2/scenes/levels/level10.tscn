@@ -1,0 +1,359 @@
+[gd_scene load_steps=40 format=3 uid="uid://ce551builbm43"]
+
+[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scenes/UIManager.gd" id="1_u8rrv"]
+[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="2_08hg2"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="3_xya0h"]
+[ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="4_272pl"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="5_6tq2a"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="6_w0e1c"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="7_hhgpn"]
+[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="8_4c83q"]
+[ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_tdih3"]
+[ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_3wmv4"]
+[ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_3w4lo"]
+[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scenes/level_charateristics.gd" id="12_i6on5"]
+[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="13_c8gdp"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="14_7np53"]
+[ext_resource type="Resource" uid="uid://dyeecerv0leb7" path="res://experiments/foods/yoghurt.tres" id="15_otn3r"]
+[ext_resource type="Resource" uid="uid://dpqemay44wdln" path="res://experiments/foods/banana.tres" id="16_u8rrv"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="18_ipfcg"]
+[ext_resource type="Resource" uid="uid://dbjnqiueb6u48" path="res://experiments/recipes/ProteinSmoothie.tres" id="20_08hg2"]
+[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://experiments/foods/sugar.tres" id="20_j1ei2"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="21_acsl5"]
+[ext_resource type="Resource" uid="uid://btd26mtophaxs" path="res://experiments/recipes/YoghurtBananaMuffins.tres" id="21_xya0h"]
+[ext_resource type="Resource" uid="uid://cdp4wfijfqkf4" path="res://experiments/recipes/yoghurtCake.tres" id="22_272pl"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scenes/drag_manager.gd" id="24_ee4q4"]
+[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scenes/cook_manager.gd" id="25_4yft0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q43j7"]
+bg_color = Color(0.63, 0.63, 0.63, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3oqy1"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mq0oc"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dxn3v"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14jow"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvsps"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2148, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w4mx"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(2761, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnai3"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(548, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ooyw"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(629, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ai3nx"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u068y"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(629, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_phfsf"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jvkml"]
+atlas = ExtResource("3_xya0h")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxn3v"]
+bg_color = Color(1, 1, 1, 1)
+shadow_size = 5
+
+[node name="Game" type="Node2D"]
+
+[node name="CanvasLayer_UI" type="CanvasLayer" parent="."]
+script = ExtResource("1_u8rrv")
+recipe_list_label_path = NodePath("RecipesListLabel")
+settings_panel_path = NodePath("SettingsPanel")
+level_chars_path = NodePath("../GameManager/LevelCharateristics")
+
+[node name="SettingsPanel" type="PopupPanel" parent="CanvasLayer_UI"]
+auto_translate_mode = 1
+position = Vector2i(1603, 130)
+size = Vector2i(100, 340)
+visible = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_q43j7")
+script = ExtResource("2_08hg2")
+normal_texture = SubResource("AtlasTexture_3oqy1")
+disabled_texture = SubResource("AtlasTexture_mq0oc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer_UI/SettingsPanel"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BackgroundMusic" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_dxn3v")
+texture_disabled = SubResource("AtlasTexture_14jow")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SoundEffect" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_mvsps")
+texture_disabled = SubResource("AtlasTexture_3w4mx")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="En_It" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_gnai3")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="BackButton" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_1ooyw")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("4_272pl")
+
+[node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
+offset_left = 1237.0
+offset_top = 913.0
+offset_right = 1423.0
+offset_bottom = 976.0
+texture_normal = SubResource("AtlasTexture_i8kv5")
+texture_hover = SubResource("AtlasTexture_ai3nx")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="ResetPositionButton" type="TextureButton" parent="CanvasLayer_UI"]
+offset_left = 1448.0
+offset_top = 913.0
+offset_right = 1792.0
+offset_bottom = 976.0
+texture_normal = SubResource("AtlasTexture_u068y")
+texture_hover = SubResource("AtlasTexture_phfsf")
+ignore_texture_size = true
+stretch_mode = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="SettingsButton" type="TextureButton" parent="CanvasLayer_UI"]
+offset_left = 1805.0
+offset_top = 38.0
+offset_right = 2325.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_jvkml")
+ignore_texture_size = true
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="PanelLogo" type="Panel" parent="CanvasLayer_UI"]
+offset_left = 26.0
+offset_top = 26.0
+offset_right = 200.0
+offset_bottom = 198.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dxn3v")
+metadata/_edit_use_anchors_ = true
+
+[node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 16.0
+offset_top = 472.0
+offset_right = 351.0
+offset_bottom = 912.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_6tq2a")
+theme_override_font_sizes/font_size = 35
+metadata/_edit_use_anchors_ = true
+
+[node name="LevelNumber" type="Label" parent="CanvasLayer_UI"]
+offset_left = 607.0
+offset_top = -17.0
+offset_right = 1251.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_fonts/font = ExtResource("6_w0e1c")
+theme_override_font_sizes/font_size = 180
+text = "LEVEL_1"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelLogo" type="Label" parent="CanvasLayer_UI"]
+offset_left = 53.0
+offset_top = 144.0
+offset_right = 168.0
+offset_bottom = 197.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_w0e1c")
+theme_override_font_sizes/font_size = 48
+text = "Savr"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CookLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 1239.0
+offset_top = 914.0
+offset_right = 1421.0
+offset_bottom = 972.0
+theme_override_colors/font_outline_color = Color(0.4305, 0.63, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_6tq2a")
+theme_override_font_sizes/font_size = 40
+text = "COOK"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 1453.0
+offset_top = 915.0
+offset_right = 1788.0
+offset_bottom = 970.0
+theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_6tq2a")
+theme_override_font_sizes/font_size = 40
+text = "RESET_POSITION"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Logo" type="Sprite2D" parent="CanvasLayer_UI"]
+z_index = 2
+position = Vector2(110, 95)
+scale = Vector2(0.09, 0.084)
+texture = ExtResource("7_hhgpn")
+
+[node name="worldSprites" type="Node2D" parent="."]
+
+[node name="background" type="Sprite2D" parent="worldSprites"]
+position = Vector2(1081.05, 202)
+scale = Vector2(1.117, 1.023)
+texture = ExtResource("8_4c83q")
+
+[node name="fridge" type="Sprite2D" parent="worldSprites"]
+position = Vector2(929, 712.25)
+scale = Vector2(0.103, 0.103066)
+texture = ExtResource("9_tdih3")
+
+[node name="spawnPoints" type="Node2D" parent="worldSprites/fridge"]
+position = Vector2(165.049, 744.669)
+
+[node name="Marker2D" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-1533.98, -1746.45)
+
+[node name="Marker2D2" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-796.117, -1746.45)
+
+[node name="Marker2D3" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-97.0872, -1727.05)
+
+[node name="Marker2D4" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-1475.73, -795.607)
+
+[node name="Marker2D5" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-776.699, -768.925)
+
+[node name="Marker2D6" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
+position = Vector2(-116.505, -785.904)
+
+[node name="pan" type="Sprite2D" parent="worldSprites"]
+position = Vector2(1562, 678)
+scale = Vector2(0.70752, 0.717773)
+texture = ExtResource("10_3wmv4")
+
+[node name="center" type="Marker2D" parent="worldSprites/pan"]
+position = Vector2(-182.327, -13.932)
+
+[node name="shelf" type="Sprite2D" parent="worldSprites"]
+position = Vector2(531.125, 691.906)
+scale = Vector2(0.13092, 0.177689)
+texture = ExtResource("11_3w4lo")
+
+[node name="spawnPoints" type="Node2D" parent="worldSprites/shelf"]
+
+[node name="Marker2D11" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(-864.077, -483.463)
+
+[node name="Marker2D7" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(-390.506, -489.09)
+
+[node name="Marker2D8" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(37.2364, -472.207)
+
+[node name="Marker2D9" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(434.426, -466.579)
+
+[node name="Marker2D10" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(877.444, -472.207)
+
+[node name="GameManager" type="Node2D" parent="."]
+
+[node name="LevelCharateristics" type="Node2D" parent="GameManager"]
+script = ExtResource("12_i6on5")
+food_scene = ExtResource("13_c8gdp")
+initial_foods = Array[ExtResource("14_7np53")]([ExtResource("15_otn3r"), ExtResource("16_u8rrv"), ExtResource("18_ipfcg"), ExtResource("20_j1ei2")])
+required_recipes = Array[ExtResource("21_acsl5")]([ExtResource("20_08hg2"), ExtResource("21_xya0h"), ExtResource("22_272pl")])
+fridge_spawn_container = NodePath("../../worldSprites/fridge/spawnPoints")
+pantry_spawn_container = NodePath("../../worldSprites/shelf/spawnPoints")
+
+[node name="DragManager" type="Node2D" parent="GameManager"]
+position = Vector2(345, 165)
+script = ExtResource("24_ee4q4")
+
+[node name="CookManager" type="Node2D" parent="GameManager"]
+script = ExtResource("25_4yft0")
+level_chars_path = NodePath("../LevelCharateristics")
+pan_path = NodePath("../../worldSprites/pan/center")
+combining_distance = 200.0
+food_scene = ExtResource("13_c8gdp")
+ui_path = NodePath("../../CanvasLayer_UI")
+
+[connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackgroundMusic" to="CanvasLayer_UI/SettingsPanel" method="_on_music_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/SoundEffect" to="CanvasLayer_UI/SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/En_It" to="CanvasLayer_UI" method="_on_en_it_toggled"]
+[connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackButton" to="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/CookButton" to="CanvasLayer_UI" method="_on_cook_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/CookButton" to="GameManager/CookManager" method="_on_cook_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/SettingsButton" to="CanvasLayer_UI" method="_on_settings_button_pressed"]

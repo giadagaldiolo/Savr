@@ -76,16 +76,6 @@ func _on_cook_pressed():
 	
 	print("Wrong ingredients!")
 
-func _on_reset_pressed():
-	for ingredient in all_ingredients:
-		if ingredient.body_ref:
-			ingredient.body_ref.remove_ingredient(ingredient)  # Rimuove l'ingrediente dalla piattaforma
-			ingredient.body_ref = null  # Resetta il riferimento alla piattaforma
-			
-		var tween = get_tree().create_tween()
-		tween.tween_property(ingredient, "global_position", ingredient.initialPos, 0.2).set_ease(Tween.EASE_OUT)
-		
-		
 func _on_settings_button_pressed():
 	settings_panel.popup()
 

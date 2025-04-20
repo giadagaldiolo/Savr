@@ -6,9 +6,10 @@ class_name Food
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 @export var square_size: Vector2 = Vector2(64, 64)  # The fixed size for the square
 @export var border_color: Color = Color(1, 0, 0)     # Red border
-@export var border_thickness: float = 2.0
+@export var border_thickness: float = 0.0
 
 func _ready() -> void:
+	add_to_group("food")
 	# 1) Assign the sprite texture from the resource:
 	if food_data and food_data.texture:
 		sprite.texture = food_data.texture

@@ -4,7 +4,7 @@ extends TextureButton
 signal level_selected
 
 @export var level_num: int = 1
-@export var locked: bool = true:
+@export var locked: bool = false:
 	set(value):
 		locked = value
 		if locked:
@@ -27,3 +27,4 @@ func level_state(value: bool) ->void:
 
 func _on_level_button_pressed() -> void:
 	level_selected.emit(level_num)
+	
