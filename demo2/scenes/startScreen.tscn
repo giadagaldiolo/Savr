@@ -1,8 +1,9 @@
-[gd_scene load_steps=31 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=32 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
+[ext_resource type="Script" uid="uid://cgcp8hgsmqnet" path="res://scripts/Screen.gd" id="3_unxv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
@@ -97,6 +98,7 @@ script = ExtResource("1_0bpvl")
 position = Vector2(1081.05, 202)
 scale = Vector2(1.117, 1.023)
 texture = ExtResource("1_fkpoo")
+script = ExtResource("3_unxv5")
 
 [node name="Logo" type="Sprite2D" parent="."]
 position = Vector2(601, 437)
