@@ -85,13 +85,32 @@ func _on_request_completed(result, response_code, headers, body):
 				show_error_message("Error: unable to get user ID") 
 
 		else:  # Errore
-			var error_message = response.get("message", "Unknown error")
+			var error_code = response.get("type", "")
 			print("Error HTTP:", response_code, "Details:", response)
+
+			# Trova il tipo di errore
+			var error_message = find_error_type(error_code, response)
 			show_error_message(error_message)
 
 	else:
 		print("Error parsing JSON:", json.get_error_message())
 		show_error_message("Error parsing JSON:")
+		
+		
+func find_error_type(error_code: String, response: Dictionary) -> String:
+	match error_code:
+		"general_argument_invalid":
+			if response.get("message").find("password") != -1:
+				return ("ERROR_INVALID_PASSWORD")
+			else:
+				return ("ERROR_INVALID_EMAIL")
+		"user_invalid_credentials":
+			return ("ERROR_INVALID_CREDENTIALS")
+		"user_already_exists":
+			return ("ERROR_USER_EXISTS")
+		_:
+			return ("ERROR_UNKNOWN")
+
 
 # Funzione per salvare il progresso dell'utente (livello)
 func save_progress(id, level):

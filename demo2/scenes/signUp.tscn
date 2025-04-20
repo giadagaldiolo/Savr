@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=28 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
@@ -61,6 +61,10 @@ atlas = ExtResource("8_smln7")
 region = Rect2(867, 2833, 607, 844)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_beqkl"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(1085, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7oj2t"]
 atlas = ExtResource("10_ei1cj")
 region = Rect2(1541, 433, 426, 189)
 
@@ -235,6 +239,7 @@ offset_top = 694.0
 offset_right = 451.0
 offset_bottom = 737.0
 texture_normal = SubResource("AtlasTexture_beqkl")
+texture_hover = SubResource("AtlasTexture_7oj2t")
 ignore_texture_size = true
 stretch_mode = 0
 
@@ -307,7 +312,7 @@ offset_left = 339.0
 offset_top = 695.0
 offset_right = 447.0
 offset_bottom = 732.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("9_ei1cj")
 theme_override_font_sizes/font_size = 20
 text = "LOGIN"
