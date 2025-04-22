@@ -17,7 +17,7 @@
 [ext_resource type="Resource" uid="uid://n3egw5af66c4" path="res://experiments/foods/orange.tres" id="15_75nnh"]
 [ext_resource type="Resource" uid="uid://cg4u0dx4jsutq" path="res://experiments/foods/lemon.tres" id="16_cydy4"]
 [ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="16_rpbc4"]
-[ext_resource type="Resource" uid="uid://b858dad8hjjo6" path="res://experiments/foods/butter.tres" id="18_4mfh8"]
+[ext_resource type="Resource" uid="uid://ci4gjfv8ppkn1" path="res://experiments/foods/tea.tres" id="18_75nnh"]
 [ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="19_b8bg4"]
 [ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="19_kmpa7"]
 [ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://experiments/foods/sugar.tres" id="20_w8oq5"]
@@ -112,6 +112,8 @@ disabled_texture = SubResource("AtlasTexture_mq0oc")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 100.0
+offset_bottom = 340.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -216,7 +218,7 @@ theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("6_4mfh8")
 theme_override_font_sizes/font_size = 180
-text = "LEVEL_1"
+text = "Level 8"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
@@ -329,12 +331,15 @@ position = Vector2(434.426, -466.579)
 [node name="Marker2D10" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
 position = Vector2(877.444, -472.207)
 
+[node name="Marker2D12" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(-833.524, 946.001)
+
 [node name="GameManager" type="Node2D" parent="."]
 
 [node name="LevelCharateristics" type="Node2D" parent="GameManager"]
 script = ExtResource("12_lsmld")
 food_scene = ExtResource("13_62bn4")
-initial_foods = Array[ExtResource("14_lvixk")]([ExtResource("15_75nnh"), ExtResource("16_cydy4"), ExtResource("16_rpbc4"), ExtResource("18_4mfh8"), ExtResource("19_b8bg4"), ExtResource("20_w8oq5"), ExtResource("21_0fqb2")])
+initial_foods = Array[ExtResource("14_lvixk")]([ExtResource("15_75nnh"), ExtResource("16_cydy4"), ExtResource("16_rpbc4"), ExtResource("18_75nnh"), ExtResource("19_b8bg4"), ExtResource("20_w8oq5"), ExtResource("21_0fqb2")])
 required_recipes = Array[ExtResource("19_kmpa7")]([ExtResource("23_7la6a"), ExtResource("24_g1evu")])
 fridge_spawn_container = NodePath("../../worldSprites/fridge/spawnPoints")
 pantry_spawn_container = NodePath("../../worldSprites/shelf/spawnPoints")

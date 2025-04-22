@@ -9,7 +9,7 @@
 
 [resource]
 script = ExtResource("2_1tm2a")
-recipe_name = "STRABERRY_CREPES"
+recipe_name = "Straberry Crepes"
 ingredients = Array[ExtResource("1_wbbfa")]([ExtResource("2_xyhad"), ExtResource("3_tf7us"), ExtResource("4_8yds1"), ExtResource("5_js4pn")])
 outputs = Array[ExtResource("1_wbbfa")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"

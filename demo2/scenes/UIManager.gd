@@ -33,7 +33,7 @@ func mark_recipe_completed(nameStr: String) -> void:
 
 # Re‐draws the checklist based on _current_recipes
 func _update_recipe_list() -> void:
-	var text = tr("RECIPES_TO_MAKE") + "\n\n"
+	var text = tr("Recipes to make:") + "\n\n" #TODO: add localization
 	for names in _current_recipes.keys():
 		if _current_recipes[names]:
 			text += "✓ " + names + "\n"

@@ -10,7 +10,7 @@
 
 [resource]
 script = ExtResource("2_t8ut1")
-recipe_name = "APPLE_PIE"
+recipe_name = "Apple Pie"
 ingredients = Array[ExtResource("1_npm7p")]([ExtResource("2_4syih"), ExtResource("3_ltce2"), ExtResource("4_ldtxb"), ExtResource("5_ip4nn"), ExtResource("6_ibdye")])
 outputs = Array[ExtResource("1_npm7p")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"

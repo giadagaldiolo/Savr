@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("2_b5f74")
-recipe_name = "TOMATO_CROUTONS"
+recipe_name = "Tomato Croutons"
 ingredients = Array[ExtResource("1_1i540")]([ExtResource("2_fl4p6"), ExtResource("3_8kw8w"), ExtResource("4_fyvnm")])
 outputs = Array[ExtResource("1_1i540")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"

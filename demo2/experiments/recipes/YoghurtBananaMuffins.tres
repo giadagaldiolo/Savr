@@ -9,7 +9,8 @@
 
 [resource]
 script = ExtResource("6_45sen")
-recipe_name = "YOGHURT_BANANA_SMOOTHIE"
+recipe_name = "Yoghurt and Banana 
+      muffins"
 ingredients = Array[ExtResource("1_ce1de")]([ExtResource("2_pp00c"), ExtResource("3_jffke"), ExtResource("4_pgr68"), ExtResource("5_icsyr")])
 outputs = Array[ExtResource("1_ce1de")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"

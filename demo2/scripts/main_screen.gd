@@ -19,9 +19,13 @@ func setup_level_box():
 	for grid in grid_container.get_children():
 		for box in grid.get_children():
 			var label = box.get_node("Label")
-			box.level_num = box.get_index() + 1 + grid.get_child_count() * grid.get_index()
-			label.text = str(box.get_index() + 1 + grid.get_child_count() * grid.get_index())
-			box.locked = false
+			var num = box.get_index() + 1 + grid.get_child_count() * grid.get_index()
+			box.level_num = num
+			label.text = str(num)
+			if num < 11:
+				box.locked = false
+			else: 
+				box.locked = true
 	grid_container.get_child(0).get_child(0).locked = false
 	
 func connect_level_selected_to_level_box():

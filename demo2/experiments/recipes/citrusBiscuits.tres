@@ -10,7 +10,7 @@
 
 [resource]
 script = ExtResource("2_to0qa")
-recipe_name = "CITRUS_BISCUITS"
+recipe_name = "Citrus Biscuits"
 ingredients = Array[ExtResource("1_x7v3q")]([ExtResource("2_yt2cr"), ExtResource("3_17ieh"), ExtResource("4_y7deh"), ExtResource("5_tnvd7"), ExtResource("6_occk6")])
 outputs = Array[ExtResource("1_x7v3q")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"

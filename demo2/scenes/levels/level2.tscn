@@ -218,7 +218,7 @@ theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("6_ttvjw")
 theme_override_font_sizes/font_size = 180
-text = "LEVEL_2"
+text = "Level 2"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
@@ -281,7 +281,7 @@ scale = Vector2(0.103, 0.103066)
 texture = ExtResource("9_odav0")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/fridge"]
-position = Vector2(135.922, -80.0458)
+position = Vector2(252.427, 783.479)
 
 [node name="Marker2D" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
 position = Vector2(-1533.98, -1746.45)

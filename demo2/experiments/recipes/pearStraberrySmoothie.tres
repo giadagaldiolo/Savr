@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("2_vj6tw")
-recipe_name = "PEAR_STRABERRY_SMOOTHIE"
+recipe_name = "Pear and Strabery Smoothie"
 ingredients = Array[ExtResource("1_4uwag")]([ExtResource("2_s6lvx"), ExtResource("3_kp7cf"), ExtResource("4_6doku")])
 outputs = Array[ExtResource("1_4uwag")]([])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"
