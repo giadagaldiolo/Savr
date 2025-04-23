@@ -7,4 +7,5 @@
 script = ExtResource("1_od40v")
 food_name = "Flour"
 texture = ExtResource("2_g4tta")
+spawn_location = 1
 metadata/_custom_type_script = "uid://dive2misk8ig2"

@@ -1,0 +1,67 @@
+# LevelCharacteristics.gd
+extends Node2D
+class_name LevelCharacteristics
+
+@export var food_scene              : PackedScene
+@export var initial_foods           : Array[FoodResource]  = []
+@export var recipes                 : Array[RecipeResource] = []
+@export var required_recipes        : Array[RecipeResource] = []  # only those needed to finish
+
+@export var fridge_spawn_container  : NodePath = "Fridge/SpawnPoints"
+@export var pantry_spawn_container  : NodePath = "Pantry/SpawnPoints"
+
+# internal pools
+var _fridge_positions : Array[Vector2] = []
+var _pantry_positions : Array[Vector2] = []
+
+func _ready() -> void:
+	# 1) spawn all foods at (0,0)
+	for res in initial_foods:
+		var inst = food_scene.instantiate()
+		inst.food_data = res
+		inst.position = Vector2.ZERO
+		add_child(inst)
+
+	# 2) immediately reset them into their correct spots
+	reset_food_positions()
+	recipes += required_recipes
+
+# single function: rebuild spawn pools and reposition every "food"
+func reset_food_positions() -> void:
+	# rebuild fridge pool
+	_fridge_positions.clear()
+	var fc = get_node_or_null(fridge_spawn_container) as Node2D
+	if fc:
+		for m in fc.get_children():
+			if m is Marker2D:
+				_fridge_positions.append(m.global_position)
+
+	# rebuild pantry pool
+	_pantry_positions.clear()
+	var pc = get_node_or_null(pantry_spawn_container) as Node2D
+	if pc:
+		for m in pc.get_children():
+			if m is Marker2D:
+				_pantry_positions.append(m.global_position)
+
+	# reposition each food exactly once
+	var foods = get_tree().get_nodes_in_group("food")
+	for f in foods:
+		var loc = f.food_data.spawn_location
+		var pool: Array[Vector2]
+		if loc == FoodResource.SpawnLocation.FRIDGE:
+			pool = _fridge_positions
+		else:
+			pool = _pantry_positions
+
+		# pick a random spot or fallback
+		if pool.is_empty():
+			f.global_position = global_position
+		else:
+			var idx = randi() % pool.size()
+			f.global_position = pool[idx]
+			pool.remove_at(idx)
+
+
+func _on_reset_position_button_pressed() -> void:
+	reset_food_positions()

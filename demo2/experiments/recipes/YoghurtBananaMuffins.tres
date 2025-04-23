@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3 uid="uid://btd26mtophaxs"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_ce1de"]
+[ext_resource type="Resource" uid="uid://dyeecerv0leb7" path="res://experiments/foods/yoghurt.tres" id="2_pp00c"]
+[ext_resource type="Resource" uid="uid://dpqemay44wdln" path="res://experiments/foods/banana.tres" id="3_jffke"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="4_pgr68"]
+[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://experiments/foods/sugar.tres" id="5_icsyr"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="6_45sen"]
+
+[resource]
+script = ExtResource("6_45sen")
+recipe_name = "Yoghurt and Banana 
+      muffins"
+ingredients = Array[ExtResource("1_ce1de")]([ExtResource("2_pp00c"), ExtResource("3_jffke"), ExtResource("4_pgr68"), ExtResource("5_icsyr")])
+outputs = Array[ExtResource("1_ce1de")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

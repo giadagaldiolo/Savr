@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3 uid="uid://ih5tvdvk1soc"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="1_0umso"]
+[ext_resource type="Resource" uid="uid://dpqemay44wdln" path="res://experiments/foods/banana.tres" id="2_myyey"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="2_y71l0"]
+[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://experiments/foods/milk.tres" id="3_i33n2"]
+
+[resource]
+script = ExtResource("2_y71l0")
+recipe_name = "Banana Smoothie"
+ingredients = Array[ExtResource("1_0umso")]([ExtResource("2_myyey"), ExtResource("3_i33n2")])
+outputs = Array[ExtResource("1_0umso")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

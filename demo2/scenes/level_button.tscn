@@ -23,7 +23,6 @@ offset_right = 40.0
 offset_bottom = 40.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-disabled = true
 texture_normal = ExtResource("1_6g3el")
 texture_pressed = SubResource("AtlasTexture_6acxe")
 texture_hover = SubResource("AtlasTexture_3d4ys")
@@ -33,7 +32,6 @@ stretch_mode = 5
 script = ExtResource("3_nfgsp")
 
 [node name="Label" type="Label" parent="."]
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

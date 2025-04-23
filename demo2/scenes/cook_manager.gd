@@ -1,0 +1,100 @@
+# CookManager.gd
+extends Node2D
+class_name CookManager
+
+@export var level_chars_path   : NodePath        # e.g. "GameManager/LevelCharacteristics"
+@export var pan_path           : NodePath        # e.g. "World/PanArea"
+@export var combining_distance : float    = 100.0 # radius to consider “in the pan”
+@export var food_scene         : PackedScene     # your Food.tscn
+
+var recipes      : Array[RecipeResource] = []
+var food_objects : Array = []
+var pan          : Node2D
+var level_chars  : LevelCharacteristics
+
+func _ready() -> void:
+	# Cache references
+	pan         = get_node(pan_path)         as Node2D
+	level_chars = get_node(level_chars_path) as LevelCharacteristics
+
+	# Pull in this level’s recipes
+	recipes = level_chars.recipes
+
+	# Gather all existing Food nodes
+	food_objects = get_tree().get_nodes_in_group("food")
+
+
+
+# Helper: which foods are “in” the pan area?
+func _get_foods_in_pan() -> Array:
+	var in_pan := []
+	for f in food_objects:
+		if pan.global_position.distance_to(f.global_position) <= combining_distance:
+			in_pan.append(f)
+	return in_pan
+
+
+# Helper: match a group of foods to one of our recipes
+func _find_matching_recipe(foods: Array) -> RecipeResource:
+	var names := []
+	for f in foods:
+		names.append(f.food_data.food_name)
+	names.sort()
+
+	for recipe in recipes:
+		var req := []
+		for ing in recipe.ingredients:
+			req.append(ing.food_name)
+		req.sort()
+
+		if names == req:
+			return recipe
+	return null
+
+# Spawn the cooked food(s) around a center point
+func _spawn_outputs(outputs: Array, center: Vector2) -> void:
+	var count = outputs.size()
+	for i in range(count):
+		var inst = food_scene.instantiate()
+		inst.food_data = outputs[i]
+
+		if count == 1:
+			inst.global_position = center
+		else:
+			var angle  = TAU * i / count
+			var offset = Vector2(combining_distance * cos(angle),
+								 combining_distance * sin(angle))
+			inst.global_position = center + offset
+
+		add_child(inst)
+		food_objects.append(inst)
+
+
+# Remove and free the input foods
+func _remove_inputs(group: Array) -> void:
+	for f in group:
+		if is_instance_valid(f):
+			f.queue_free()
+			food_objects.erase(f)
+
+@export var ui_path   : NodePath
+
+func _on_cook_button_pressed() -> void:
+	var group  = _get_foods_in_pan()
+	var recipe = _find_matching_recipe(group)
+	if recipe == null:
+		print("No valid recipe for:", group)
+		return
+
+	# Now you have the RecipeResource, so:
+	var recipe_name = recipe.recipe_name
+
+	# 1) Mark it completed in the UI:
+	var ui = get_node(ui_path) as UIManager
+	ui.mark_recipe_completed(recipe_name)
+
+	# 2) Spawn its outputs:
+	#_spawn_outputs(recipe.outputs, pan.global_position)
+
+	# 3) Remove the inputs:
+	#_remove_inputs(group)

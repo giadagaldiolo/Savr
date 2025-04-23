@@ -23,9 +23,9 @@ Screen="*res://scripts/Screen.gd"
 
 [display]
 
-window/size/viewport_width=1920
-window/size/viewport_height=1080
-window/stretch/mode="viewport"
+window/size/mode=1
+window/size/initial_screen=1
+window/stretch/aspect="ignore"
 
 [file_customization]
 
