@@ -11,7 +11,6 @@ var pending_data = {}  # to save temporary data
 var error_label : Label 
 
 func _ready():
-	TranslationServer.set_locale("en")
 	await get_tree().process_frame  # Aspetta un frame per sicurezza
 	http_request = get_node_or_null("HttpRequest")
 	

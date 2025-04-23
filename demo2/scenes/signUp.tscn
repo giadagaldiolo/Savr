@@ -6,7 +6,7 @@
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="4_53bpy"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_ei1cj"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_np757"]
-[ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="7_ut605"]
+[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="7_ut605"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="8_smln7"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_7oj2t"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_ei1cj"]

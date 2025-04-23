@@ -13,7 +13,6 @@ class_name UIManager
 var _current_recipes: Dictionary = {}
 # Holds the current “discovered” state for each recipe.
 func _ready() -> void:
-	TranslationServer.set_locale("en")
 	# Build the to‑do list from the level data
 	var lvl = get_node(level_chars_path) as LevelCharacteristics
 	_initialize_required(lvl.required_recipes)
@@ -43,14 +42,3 @@ func _update_recipe_list() -> void:
 
 # ————————————————————
 # Editor‐connected signals (no manual .connect() needed):
-
-
-func _on_settings_button_pressed() -> void:
-	settings_panel.popup()
-
-func _on_en_it_toggled(toggled_on: bool) -> void:
-	if toggled_on:
-		TranslationServer.set_locale("it")
-	else:
-		TranslationServer.set_locale("en")
-	_update_recipe_list()

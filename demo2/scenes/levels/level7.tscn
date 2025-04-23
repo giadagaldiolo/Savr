@@ -1,17 +1,19 @@
-[gd_scene load_steps=42 format=3 uid="uid://chvwm81iyccwh"]
+[gd_scene load_steps=45 format=3 uid="uid://chvwm81iyccwh"]
 
-[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scenes/UIManager.gd" id="1_hckfr"]
+[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_hckfr"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="2_ubfq5"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="3_08qf2"]
-[ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="4_vxsie"]
+[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="4_vxsie"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="5_7716e"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="5_yi5iu"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="6_7716e"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="7_5gm5m"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="7_7716e"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="8_f3jlr"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_057op"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_68ps3"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_h4erf"]
-[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scenes/level_charateristics.gd" id="12_1buan"]
+[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_1buan"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="13_bobwt"]
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="14_i1o7m"]
 [ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://experiments/foods/strawberrie.tres" id="15_vxsie"]
@@ -22,49 +24,41 @@
 [ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="19_e008a"]
 [ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://experiments/foods/sugar.tres" id="20_5gm5m"]
 [ext_resource type="Resource" uid="uid://cx1tpi4yj2ktc" path="res://experiments/foods/garlic.tres" id="21_f3jlr"]
-[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scenes/drag_manager.gd" id="22_7xlpa"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="22_7xlpa"]
 [ext_resource type="Resource" uid="uid://fbmfg65t6enl" path="res://experiments/recipes/straberryJam.tres" id="23_057op"]
-[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scenes/cook_manager.gd" id="23_gbfog"]
+[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="23_gbfog"]
 [ext_resource type="Resource" uid="uid://f80hrpgkd6ia" path="res://experiments/recipes/straberryCrepes.tres" id="24_68ps3"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q43j7"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yi5iu"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
 corner_radius_top_left = 5
 corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_3oqy1"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_7716e"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2148, 1844, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_mq0oc"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_5gm5m"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2761, 1844, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_dxn3v"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3jlr"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2148, 1844, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_14jow"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_057op"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2761, 1844, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_mvsps"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_68ps3"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2148, 2062, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_3w4mx"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4erf"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gnai3"]
-atlas = ExtResource("3_08qf2")
-region = Rect2(548, 668, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1ooyw"]
-atlas = ExtResource("3_08qf2")
-region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
 atlas = ExtResource("3_08qf2")
@@ -82,9 +76,21 @@ region = Rect2(629, 433, 425, 189)
 atlas = ExtResource("3_08qf2")
 region = Rect2(1541, 433, 426, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_jvkml"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_1buan"]
+atlas = ExtResource("3_08qf2")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bobwt"]
+atlas = ExtResource("3_08qf2")
+region = Rect2(810, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1o7m"]
 atlas = ExtResource("3_08qf2")
 region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4q1b"]
+atlas = ExtResource("3_08qf2")
+region = Rect2(3706, 319, 182, 189)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dxn3v"]
 bg_color = Color(1, 1, 1, 1)
@@ -95,25 +101,53 @@ shadow_size = 5
 [node name="CanvasLayer_UI" type="CanvasLayer" parent="."]
 script = ExtResource("1_hckfr")
 recipe_list_label_path = NodePath("RecipesListLabel")
-settings_panel_path = NodePath("SettingsPanel")
 level_chars_path = NodePath("../GameManager/LevelCharateristics")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer_UI"]
+custom_minimum_size = Vector2(1887, 227)
+offset_right = 1887.0
+offset_bottom = 227.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="LabelLevel" type="Label" parent="CanvasLayer_UI/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_fonts/font = ExtResource("6_7716e")
+theme_override_font_sizes/font_size = 180
+text = "LEVEL"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="LevelNumber" type="Label" parent="CanvasLayer_UI/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_fonts/font = ExtResource("6_7716e")
+theme_override_font_sizes/font_size = 180
+text = "7"
 
 [node name="SettingsPanel" type="PopupPanel" parent="CanvasLayer_UI"]
 auto_translate_mode = 1
-position = Vector2i(1603, 130)
-size = Vector2i(100, 340)
+position = Vector2i(1805, 130)
+size = Vector2i(100, 250)
 visible = true
-theme_override_styles/panel = SubResource("StyleBoxFlat_q43j7")
+theme_override_styles/panel = SubResource("StyleBoxFlat_yi5iu")
 script = ExtResource("2_ubfq5")
-normal_texture = SubResource("AtlasTexture_3oqy1")
-disabled_texture = SubResource("AtlasTexture_mq0oc")
+normal_texture = SubResource("AtlasTexture_7716e")
+disabled_texture = SubResource("AtlasTexture_5gm5m")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer_UI/SettingsPanel"]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = 100.0
-offset_bottom = 340.0
+offset_bottom = 250.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -123,8 +157,8 @@ custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_dxn3v")
-texture_disabled = SubResource("AtlasTexture_14jow")
+texture_normal = SubResource("AtlasTexture_f3jlr")
+texture_disabled = SubResource("AtlasTexture_057op")
 ignore_texture_size = true
 stretch_mode = 0
 
@@ -133,29 +167,17 @@ custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_mvsps")
-texture_disabled = SubResource("AtlasTexture_3w4mx")
+texture_normal = SubResource("AtlasTexture_68ps3")
+texture_disabled = SubResource("AtlasTexture_h4erf")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="En_It" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
+[node name="En_ItButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer" instance=ExtResource("4_vxsie")]
 custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_gnai3")
-ignore_texture_size = true
 stretch_mode = 0
-
-[node name="BackButton" type="TextureButton" parent="CanvasLayer_UI/SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_1ooyw")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("4_vxsie")
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
 offset_left = 1237.0
@@ -179,16 +201,32 @@ ignore_texture_size = true
 stretch_mode = 0
 metadata/_edit_use_anchors_ = true
 
+[node name="BackButton" type="TextureButton" parent="CanvasLayer_UI"]
+custom_minimum_size = Vector2(70, 70)
+offset_left = 1706.0
+offset_top = 38.0
+offset_right = 2226.0
+offset_bottom = 558.0
+scale = Vector2(0.17, 0.17)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_1buan")
+texture_hover = SubResource("AtlasTexture_bobwt")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("5_7716e")
+
 [node name="SettingsButton" type="TextureButton" parent="CanvasLayer_UI"]
 offset_left = 1805.0
 offset_top = 38.0
 offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
-texture_normal = SubResource("AtlasTexture_jvkml")
+texture_normal = SubResource("AtlasTexture_i1o7m")
+texture_hover = SubResource("AtlasTexture_q4q1b")
 ignore_texture_size = true
 stretch_mode = 5
-metadata/_edit_use_anchors_ = true
+script = ExtResource("7_7716e")
 
 [node name="PanelLogo" type="Panel" parent="CanvasLayer_UI"]
 offset_left = 26.0
@@ -206,20 +244,6 @@ offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5_yi5iu")
 theme_override_font_sizes/font_size = 35
-metadata/_edit_use_anchors_ = true
-
-[node name="LevelNumber" type="Label" parent="CanvasLayer_UI"]
-offset_left = 607.0
-offset_top = -17.0
-offset_right = 1251.0
-offset_bottom = 164.0
-theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
-theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_constants/outline_size = 70
-theme_override_fonts/font = ExtResource("6_7716e")
-theme_override_font_sizes/font_size = 180
-text = "Level 7"
-horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="LabelLogo" type="Label" parent="CanvasLayer_UI"]
@@ -355,9 +379,9 @@ ui_path = NodePath("../../CanvasLayer_UI")
 
 [connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackgroundMusic" to="CanvasLayer_UI/SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/SoundEffect" to="CanvasLayer_UI/SettingsPanel" method="_on_sound_effects_button_pressed"]
-[connection signal="toggled" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/En_It" to="CanvasLayer_UI" method="_on_en_it_toggled"]
-[connection signal="pressed" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackButton" to="CanvasLayer_UI/SettingsPanel/VBoxContainer/BackButton" method="_on_Back_button_pressed"]
+[connection signal="toggled" from="CanvasLayer_UI/SettingsPanel/VBoxContainer/En_ItButton" to="CanvasLayer_UI/SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="CanvasLayer_UI" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="GameManager/CookManager" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
-[connection signal="pressed" from="CanvasLayer_UI/SettingsButton" to="CanvasLayer_UI" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/BackButton" to="CanvasLayer_UI/BackButton" method="_on_Back_button_level_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/SettingsButton" to="CanvasLayer_UI/SettingsButton" method="_on_settings_button_pressed"]

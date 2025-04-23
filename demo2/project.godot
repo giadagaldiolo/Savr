@@ -23,7 +23,6 @@ Screen="*res://scripts/Screen.gd"
 
 [display]
 
-window/size/mode=1
 window/size/initial_screen=1
 window/stretch/aspect="ignore"
 

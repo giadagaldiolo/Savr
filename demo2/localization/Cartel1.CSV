@@ -1,7 +1,7 @@
 ,en,it,
 COOK,Cook,Cucina,
 RESET_POSITION,Reset Position,Posizioni iniziali,
-LEVEL_1,Level 1,Livello 1,
+LEVEL,Level,Livello,
 AVAILABLE_RECIPES,Available Recipes,Ricette Disponibili,
 HELLO,hello,ciao,
 LOGIN,Login,Accedi,
@@ -18,6 +18,7 @@ ERROR_INVALID_PASSWORD,Invalid password,Password non valida,
 ERROR_USER_EXISTS,User already exists,Utente già esistente,
 ERROR_INVALID_CREDENTIALS,Invalid credentials,Credenziali non valide,
 ERROR_UNKNOWN,Unknown error,Errore sconosciuto,
+LEVEL_SELECT,LEVEL SELECT,SELEZIONA LIVELLO,
 
 TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
 

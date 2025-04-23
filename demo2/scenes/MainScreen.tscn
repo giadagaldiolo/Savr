@@ -1,10 +1,11 @@
-[gd_scene load_steps=33 format=3 uid="uid://b1ba341rueyxt"]
+[gd_scene load_steps=34 format=3 uid="uid://b1ba341rueyxt"]
 
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_no7ry"]
 [ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_7oy5c"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_d0kku"]
+[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="7_d0kku"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="7_omtq4"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_f8bd6"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
@@ -46,10 +47,6 @@ region = Rect2(2148, 2062, 181, 189)
 atlas = ExtResource("13_wke1g")
 region = Rect2(2761, 2062, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_f8bd6"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(548, 668, 181, 189)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(3093, 319, 181, 189)
@@ -82,17 +79,21 @@ region = Rect2(810, 1844, 181, 189)
 atlas = ExtResource("12_3g2uh")
 region = Rect2(1057, 162, 926, 741)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_axqfy"]
-atlas = ExtResource("12_3g2uh")
-region = Rect2(1328, 64, 344, 56)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_q27m3"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(401, 2716, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8bd6"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(810, 2716, 181, 189)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_cyats"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(401, 2498, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rwmwn"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(810, 2498, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bdn38"]
 atlas = ExtResource("13_wke1g")
@@ -181,13 +182,11 @@ texture_disabled = SubResource("AtlasTexture_50uwr")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="En_It" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
+[node name="En_ItButton" parent="SettingsPanel/VBoxContainer" instance=ExtResource("7_d0kku")]
 custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_f8bd6")
-ignore_texture_size = true
 stretch_mode = 0
 
 [node name="SettingsButton" type="TextureButton" parent="."]
@@ -243,15 +242,6 @@ grow_horizontal = 0
 texture = SubResource("AtlasTexture_wke1g")
 expand_mode = 1
 
-[node name="Title" type="TextureRect" parent="LevelMenu"]
-layout_mode = 0
-offset_left = 249.0
-offset_top = 24.0
-offset_right = 681.0
-offset_bottom = 100.0
-texture = SubResource("AtlasTexture_axqfy")
-expand_mode = 1
-
 [node name="BackButton" type="TextureButton" parent="LevelMenu"]
 layout_mode = 1
 anchors_preset = 4
@@ -264,6 +254,7 @@ offset_bottom = 45.5
 grow_vertical = 2
 scale = Vector2(1.2, 1.2)
 texture_normal = SubResource("AtlasTexture_q27m3")
+texture_hover = SubResource("AtlasTexture_f8bd6")
 ignore_texture_size = true
 stretch_mode = 5
 
@@ -310,8 +301,23 @@ offset_bottom = 67.5
 grow_horizontal = 0
 grow_vertical = 2
 texture_normal = SubResource("AtlasTexture_cyats")
+texture_hover = SubResource("AtlasTexture_rwmwn")
 ignore_texture_size = true
 stretch_mode = 5
+
+[node name="Label" type="Label" parent="LevelMenu"]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 18.0
+offset_right = 688.0
+offset_bottom = 106.0
+theme_override_colors/font_outline_color = Color(0.72, 0.0864, 0.11808, 1)
+theme_override_constants/outline_size = 30
+theme_override_fonts/font = ExtResource("3_ju4p7")
+theme_override_font_sizes/font_size = 60
+text = "LEVEL_SELECT"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="TextureButton" type="TextureButton" parent="."]
 layout_mode = 0
@@ -327,6 +333,7 @@ stretch_mode = 5
 
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
 [connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
 [connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]

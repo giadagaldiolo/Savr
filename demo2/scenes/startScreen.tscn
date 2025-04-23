@@ -1,17 +1,17 @@
-[gd_scene load_steps=32 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=33 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
-[ext_resource type="Script" uid="uid://cgcp8hgsmqnet" path="res://scripts/Screen.gd" id="3_unxv5"]
+[ext_resource type="Script" path="res://scripts/Screen.gd" id="3_unxv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
-[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/our_goal.gd" id="9_3pu02"]
+[ext_resource type="Script" path="res://scripts/our_goal.gd" id="9_3pu02"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="9_q2f2s"]
-[ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="10_31t4c"]
+[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="10_31t4c"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="12_unxv5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
@@ -88,6 +88,10 @@ region = Rect2(2761, 2062, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_eee4g"]
 atlas = ExtResource("4_dclkl")
 region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rahgt"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(3706, 319, 182, 189)
 
 [node name="StartScreen" type="Control"]
 layout_mode = 3
@@ -273,6 +277,7 @@ offset_right = 2325.0
 offset_bottom = 558.0
 scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_eee4g")
+texture_hover = SubResource("AtlasTexture_rahgt")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("12_unxv5")
