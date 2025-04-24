@@ -195,6 +195,7 @@ offset_bottom = 912.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5_6tq2a")
 theme_override_font_sizes/font_size = 35
+autowrap_mode = 3
 metadata/_edit_use_anchors_ = true
 
 [node name="LabelLogo" type="Label" parent="CanvasLayer_UI"]
@@ -231,7 +232,7 @@ offset_bottom = 970.0
 theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5_6tq2a")
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 35
 text = "RESET_POSITION"
 horizontal_alignment = 1
 vertical_alignment = 1

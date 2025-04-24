@@ -55,12 +55,17 @@ func reset_food_positions() -> void:
 			pool = _pantry_positions
 
 		# pick a random spot or fallback
+		var target_pos: Vector2
 		if pool.is_empty():
-			f.global_position = global_position
+			target_pos = global_position
 		else:
 			var idx = randi() % pool.size()
-			f.global_position = pool[idx]
+			target_pos = pool[idx]
 			pool.remove_at(idx)
+
+		# crea e usa un Tween
+		var tween = create_tween()
+		tween.tween_property(f, "global_position", target_pos, 0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
 func _on_reset_position_button_pressed() -> void:
