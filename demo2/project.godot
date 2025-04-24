@@ -23,8 +23,10 @@ Screen="*res://scripts/Screen.gd"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/size/initial_screen=1
-window/stretch/aspect="ignore"
+window/stretch/mode="viewport"
 
 [file_customization]
 
@@ -52,3 +54,7 @@ locale/translations=PackedStringArray("res://localization/Cartel1.en.translation
 
 textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="mobile"
+textures/stretch/aspect="keep"
+textures/stretch/mode="viewport"
+textures/size/viewport_height=720
+textures/size/viewport_width=1280

@@ -1,71 +1,23 @@
-[gd_scene load_steps=34 format=3 uid="uid://b1ba341rueyxt"]
+[gd_scene load_steps=20 format=3 uid="uid://b1ba341rueyxt"]
 
-[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_no7ry"]
 [ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
-[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_7oy5c"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_d0kku"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
-[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_d0kku"]
-[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="7_d0kku"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="7_omtq4"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_f8bd6"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_ms6rp"]
+[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="4_d0kku"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="7_omtq4"]
+[ext_resource type="PackedScene" uid="uid://dx0ygptfrbrrb" path="res://scenes/back_button.tscn" id="8_d0kku"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="13_wke1g"]
-[ext_resource type="PackedScene" uid="uid://d35os5dxnhr67" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
+[ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svp2y"]
-bg_color = Color(1, 1, 1, 1)
-shadow_size = 5
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_axqfy"]
-bg_color = Color(0.63, 0.63, 0.63, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5tl7c"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdn38"]
 atlas = ExtResource("13_wke1g")
-region = Rect2(2148, 1844, 181, 189)
+region = Rect2(1142, 1190, 181, 190)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_mhkk6"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_tnevo"]
 atlas = ExtResource("13_wke1g")
-region = Rect2(2761, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_omtq4"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(2148, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_3g2uh"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(2761, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_d0kku"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(2148, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_50uwr"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(3093, 319, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_q5cmq"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(3706, 319, 182, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_y3p0d"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(197, 2716, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xdsyf"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(810, 2716, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qp5ud"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(810, 2716, 181, 189)
+region = Rect2(1755, 1190, 182, 190)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ms6rp"]
 atlas = ExtResource("13_wke1g")
@@ -87,158 +39,86 @@ region = Rect2(401, 2716, 181, 189)
 atlas = ExtResource("13_wke1g")
 region = Rect2(810, 2716, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_cyats"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_axqfy"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(401, 2498, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_rwmwn"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyats"]
 atlas = ExtResource("13_wke1g")
 region = Rect2(810, 2498, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bdn38"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(1142, 1190, 181, 190)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tnevo"]
-atlas = ExtResource("13_wke1g")
-region = Rect2(1755, 1190, 182, 190)
-
 [node name="MainScreen" type="Control"]
 layout_mode = 3
-anchors_preset = 0
-script = ExtResource("1_omtq4")
-
-[node name="Background" type="Sprite2D" parent="."]
-position = Vector2(1081.05, 202)
-scale = Vector2(1.117, 1.023)
-texture = ExtResource("1_no7ry")
-
-[node name="PanelLogo" type="Panel" parent="."]
-layout_mode = 0
-offset_left = 26.0
-offset_top = 26.0
-offset_right = 200.0
-offset_bottom = 198.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_svp2y")
-
-[node name="logo" type="Sprite2D" parent="."]
-position = Vector2(110, 95)
-scale = Vector2(0.09, 0.084)
-texture = ExtResource("2_7oy5c")
-
-[node name="LabelLogo" type="Label" parent="."]
-layout_mode = 0
-offset_left = 53.0
-offset_top = 144.0
-offset_right = 168.0
-offset_bottom = 197.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_ju4p7")
-theme_override_font_sizes/font_size = 48
-text = "Savr"
-horizontal_alignment = 1
-
-[node name="logo2" type="Sprite2D" parent="."]
-position = Vector2(110, 95)
-scale = Vector2(0.09, 0.084)
-texture = ExtResource("2_7oy5c")
-
-[node name="SettingsPanel" type="PopupPanel" parent="."]
-auto_translate_mode = 1
-position = Vector2i(1805, 130)
-size = Vector2i(100, 150)
-theme_override_styles/panel = SubResource("StyleBoxFlat_axqfy")
-script = ExtResource("5_d0kku")
-normal_texture = SubResource("AtlasTexture_5tl7c")
-disabled_texture = SubResource("AtlasTexture_mhkk6")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 100.0
-offset_bottom = 250.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 20
+script = ExtResource("1_omtq4")
 
-[node name="BackgroundMusic" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_omtq4")
-texture_disabled = SubResource("AtlasTexture_3g2uh")
-ignore_texture_size = true
-stretch_mode = 0
+[node name="Background" parent="." instance=ExtResource("2_d0kku")]
+layout_mode = 1
 
-[node name="SoundEffect" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_d0kku")
-texture_disabled = SubResource("AtlasTexture_50uwr")
-ignore_texture_size = true
-stretch_mode = 0
+[node name="Logo" parent="." instance=ExtResource("3_ms6rp")]
+layout_mode = 1
 
-[node name="En_ItButton" parent="SettingsPanel/VBoxContainer" instance=ExtResource("7_d0kku")]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-stretch_mode = 0
-
-[node name="SettingsButton" type="TextureButton" parent="."]
+[node name="InfoButton" type="TextureButton" parent="."]
 layout_mode = 0
-offset_left = 1805.0
+offset_left = 990.0
 offset_top = 38.0
-offset_right = 2325.0
-offset_bottom = 558.0
+offset_right = 1340.0
+offset_bottom = 388.0
 scale = Vector2(0.17, 0.17)
-texture_normal = SubResource("AtlasTexture_nkv16")
-texture_hover = SubResource("AtlasTexture_q5cmq")
+texture_normal = SubResource("AtlasTexture_bdn38")
+texture_hover = SubResource("AtlasTexture_tnevo")
+ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("7_omtq4")
-
-[node name="BackButton" type="TextureButton" parent="."]
-layout_mode = 0
-offset_left = 1706.0
-offset_top = 38.0
-offset_right = 2226.0
-offset_bottom = 558.0
-scale = Vector2(0.17, 0.17)
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_y3p0d")
-texture_pressed = SubResource("AtlasTexture_xdsyf")
-texture_hover = SubResource("AtlasTexture_qp5ud")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("9_f8bd6")
 
 [node name="BookRecipeButton" type="TextureButton" parent="."]
 layout_mode = 0
-offset_left = 1607.0
+offset_left = 1060.0
 offset_top = 38.0
-offset_right = 2127.0
-offset_bottom = 558.0
+offset_right = 1410.0
+offset_bottom = 388.0
 scale = Vector2(0.17, 0.17)
 texture_normal = SubResource("AtlasTexture_ms6rp")
 texture_hover = SubResource("AtlasTexture_daj3f")
 ignore_texture_size = true
 stretch_mode = 5
 
+[node name="SettingsButton" parent="." instance=ExtResource("4_d0kku")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="BackButton" parent="." instance=ExtResource("8_d0kku")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 350.0
+offset_bottom = 350.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="SettingsPanel" parent="." instance=ExtResource("7_omtq4")]
+
 [node name="LevelMenu" type="TextureRect" parent="."]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = 485.0
-offset_top = 182.0
-offset_right = 1411.0
-offset_bottom = 923.0
-grow_horizontal = 0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -331.5
+offset_top = -266.0
+offset_right = 331.5
+offset_bottom = 266.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = SubResource("AtlasTexture_wke1g")
 expand_mode = 1
 
@@ -247,10 +127,10 @@ layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
-offset_left = -98.0
-offset_top = -70.5
-offset_right = 18.0
-offset_bottom = 45.5
+offset_left = -60.0
+offset_top = -41.0
+offset_right = 22.0
+offset_bottom = 41.0
 grow_vertical = 2
 scale = Vector2(1.2, 1.2)
 texture_normal = SubResource("AtlasTexture_q27m3")
@@ -258,25 +138,46 @@ texture_hover = SubResource("AtlasTexture_f8bd6")
 ignore_texture_size = true
 stretch_mode = 5
 
+[node name="NextButton" type="TextureButton" parent="LevelMenu"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -53.0
+offset_top = -41.0
+offset_right = 29.0
+offset_bottom = 41.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(1.2, 1.2)
+texture_normal = SubResource("AtlasTexture_axqfy")
+texture_hover = SubResource("AtlasTexture_cyats")
+ignore_texture_size = true
+stretch_mode = 5
+
 [node name="ClipControl" type="Control" parent="LevelMenu"]
 clip_contents = true
-custom_minimum_size = Vector2(762, 403)
+custom_minimum_size = Vector2(553, 301)
 layout_mode = 1
-anchor_left = 0.072
-anchor_top = 0.273
-anchor_right = 0.895
-anchor_bottom = 0.816
-offset_left = 0.327995
-offset_top = -0.292999
-offset_right = 0.22998
-offset_bottom = 0.343994
+anchor_left = 0.068
+anchor_top = 0.261
+anchor_right = 0.902
+anchor_bottom = 0.827
+offset_left = -0.0840034
+offset_top = 0.147995
+offset_right = -0.026062
+offset_bottom = 0.0359802
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="Gridcontainer" type="HBoxContainer" parent="LevelMenu/ClipControl"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(762, 403)
+custom_minimum_size = Vector2(553, 301)
 layout_mode = 0
-offset_right = 2294.0
-offset_bottom = 403.0
+offset_right = 1667.0
+offset_bottom = 301.0
 
 [node name="GridContainer" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
 layout_mode = 2
@@ -287,54 +188,22 @@ layout_mode = 2
 [node name="GridContainer3" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
 layout_mode = 2
 
-[node name="NextButton" type="TextureButton" parent="LevelMenu"]
-layout_mode = 1
-anchors_preset = 6
-anchor_left = 1.0
-anchor_top = 0.5
-anchor_right = 1.0
-anchor_bottom = 0.5
-offset_left = -63.0
-offset_top = -70.5
-offset_right = 75.0
-offset_bottom = 67.5
-grow_horizontal = 0
-grow_vertical = 2
-texture_normal = SubResource("AtlasTexture_cyats")
-texture_hover = SubResource("AtlasTexture_rwmwn")
-ignore_texture_size = true
-stretch_mode = 5
-
 [node name="Label" type="Label" parent="LevelMenu"]
-layout_mode = 0
-offset_left = 238.0
-offset_top = 18.0
-offset_right = 688.0
-offset_bottom = 106.0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -225.0
+offset_right = 225.0
+offset_bottom = 88.0
+grow_horizontal = 2
 theme_override_colors/font_outline_color = Color(0.72, 0.0864, 0.11808, 1)
-theme_override_constants/outline_size = 30
+theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("3_ju4p7")
-theme_override_font_sizes/font_size = 60
+theme_override_font_sizes/font_size = 45
 text = "LEVEL_SELECT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TextureButton" type="TextureButton" parent="."]
-layout_mode = 0
-offset_left = 1508.0
-offset_top = 38.0
-offset_right = 2028.0
-offset_bottom = 558.0
-scale = Vector2(0.17, 0.17)
-texture_normal = SubResource("AtlasTexture_bdn38")
-texture_hover = SubResource("AtlasTexture_tnevo")
-ignore_texture_size = true
-stretch_mode = 5
-
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
-[connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
-[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
-[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]
 [connection signal="pressed" from="LevelMenu/NextButton" to="." method="_on_next_button_pressed"]

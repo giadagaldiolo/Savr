@@ -1,37 +1,18 @@
-[gd_scene load_steps=30 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=28 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
-[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_47uug"]
-[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="3_folf2"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_np757"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_5kvab"]
+[ext_resource type="PackedScene" uid="uid://dx0ygptfrbrrb" path="res://scenes/back_button.tscn" id="4_5kvab"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="4_53bpy"]
+[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="4_np757"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_ei1cj"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_np757"]
-[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="7_ut605"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="6_5kvab"]
+[ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/en_it_button.tscn" id="7_ut605"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="8_smln7"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_7oj2t"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_ei1cj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_ei1cj"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="10_ut605"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_folf2"]
-bg_color = Color(1, 1, 1, 1)
-shadow_size = 5
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ut605"]
-atlas = ExtResource("10_ei1cj")
-region = Rect2(3093, 319, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vc37n"]
-atlas = ExtResource("10_ei1cj")
-region = Rect2(3706, 319, 182, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5kvab"]
-atlas = ExtResource("10_ei1cj")
-region = Rect2(197, 2716, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ngwnf"]
-atlas = ExtResource("10_ei1cj")
-region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dh8od"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
@@ -84,77 +65,41 @@ region = Rect2(1085, 433, 426, 189)
 atlas = ExtResource("10_ei1cj")
 region = Rect2(1541, 433, 426, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1jtr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5v0d"]
+
 [node name="signUp" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = -1152.0
-offset_bottom = -648.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_vaamq")
 
-[node name="Background" type="Sprite2D" parent="."]
-position = Vector2(1081.05, 202)
-scale = Vector2(1.117, 1.023)
-texture = ExtResource("2_47uug")
+[node name="Background" parent="." instance=ExtResource("2_np757")]
+layout_mode = 1
 
-[node name="PanelLogo" type="Panel" parent="."]
-layout_mode = 0
-offset_left = 26.0
-offset_top = 26.0
-offset_right = 200.0
-offset_bottom = 198.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_folf2")
+[node name="Logo" parent="." instance=ExtResource("3_5kvab")]
+layout_mode = 1
+
+[node name="SettingsButton" parent="." instance=ExtResource("4_np757")]
+layout_mode = 1
+
+[node name="BackButton" parent="." instance=ExtResource("4_5kvab")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 350.0
+offset_bottom = 350.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="SettingsPanel2" parent="." instance=ExtResource("6_5kvab")]
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
-
-[node name="Logo" type="Sprite2D" parent="."]
-position = Vector2(110, 95)
-scale = Vector2(0.09, 0.084)
-texture = ExtResource("3_folf2")
-
-[node name="LabelLogo" type="Label" parent="."]
-layout_mode = 0
-offset_left = 53.0
-offset_top = 144.0
-offset_right = 168.0
-offset_bottom = 197.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("4_53bpy")
-theme_override_font_sizes/font_size = 48
-text = "Savr"
-horizontal_alignment = 1
-
-[node name="SettingsButton" type="TextureButton" parent="."]
-layout_mode = 0
-offset_left = 1805.0
-offset_top = 38.0
-offset_right = 2325.0
-offset_bottom = 558.0
-scale = Vector2(0.17, 0.17)
-texture_normal = SubResource("AtlasTexture_ut605")
-texture_hover = SubResource("AtlasTexture_vc37n")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("6_np757")
-
-[node name="BackButton" type="TextureButton" parent="."]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 0
-offset_left = 1706.0
-offset_top = 38.0
-offset_right = 2226.0
-offset_bottom = 558.0
-scale = Vector2(0.17, 0.17)
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_5kvab")
-texture_hover = SubResource("AtlasTexture_ngwnf")
-ignore_texture_size = true
-stretch_mode = 0
-script = ExtResource("9_7oj2t")
 
 [node name="SettingsPanel" type="PopupPanel" parent="."]
 auto_translate_mode = 1
@@ -203,26 +148,50 @@ size_flags_vertical = 4
 stretch_mode = 0
 
 [node name="SignupPanel" type="TextureRect" parent="."]
-layout_mode = 0
-offset_left = 1030.0
-offset_top = 60.0
-offset_right = 1637.0
-offset_bottom = 904.0
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -630.0
+offset_top = -285.0
+offset_right = -220.0
+offset_bottom = 285.0
+grow_horizontal = 0
+grow_vertical = 2
 texture = SubResource("AtlasTexture_4gng3")
+expand_mode = 1
 
-[node name="SignupLogin" type="Label" parent="SignupPanel"]
-layout_mode = 2
-offset_left = 104.0
-offset_top = 8.0
-offset_right = 502.0
-offset_bottom = 173.0
+[node name="ErrorLabel" type="Label" parent="SignupPanel"]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 415.0
+offset_right = 307.0
+offset_bottom = 462.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+
+[node name="SignupLabel" type="Label" parent="SignupPanel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -199.0
+offset_right = 199.0
+offset_bottom = 140.0
+grow_horizontal = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 18.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.492188, 0.142273, 0.160035, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("4_53bpy")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 60
 text = "SIGN UP
 "
 horizontal_alignment = 1
@@ -231,23 +200,23 @@ uppercase = true
 
 [node name="AlreadyAMemeberLabel" type="Label" parent="SignupPanel"]
 layout_mode = 2
-offset_left = 76.0
-offset_top = 675.0
-offset_right = 331.0
-offset_bottom = 750.0
+offset_left = 47.0
+offset_top = 474.0
+offset_right = 217.0
+offset_bottom = 497.0
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
 theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 20
 text = "ALREADY_A_MEMBER?"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="LoginPageButton" type="TextureButton" parent="SignupPanel"]
 layout_mode = 2
-offset_left = 335.0
-offset_top = 694.0
-offset_right = 451.0
-offset_bottom = 737.0
+offset_left = 221.0
+offset_top = 468.0
+offset_right = 315.0
+offset_bottom = 499.0
 texture_normal = SubResource("AtlasTexture_beqkl")
 texture_hover = SubResource("AtlasTexture_7oj2t")
 ignore_texture_size = true
@@ -255,10 +224,10 @@ stretch_mode = 0
 
 [node name="SignupButton" type="TextureButton" parent="SignupPanel"]
 layout_mode = 2
-offset_left = 102.0
-offset_top = 484.0
-offset_right = 468.0
-offset_bottom = 599.0
+offset_left = 71.0
+offset_top = 336.0
+offset_right = 310.0
+offset_bottom = 411.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 2
@@ -268,17 +237,51 @@ texture_hover = SubResource("AtlasTexture_lb0ii")
 ignore_texture_size = true
 stretch_mode = 0
 
+[node name="LabelSignUpButton" type="Label" parent="SignupPanel"]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 336.0
+offset_right = 306.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.62, 0.3162, 0.33139, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_font_sizes/font_size = 40
+text = "SIGNUP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelLoginButton" type="Label" parent="SignupPanel"]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 464.0
+offset_right = 312.0
+offset_bottom = 501.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("9_ei1cj")
+theme_override_font_sizes/font_size = 20
+text = "LOGIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="VBoxContainer" type="VBoxContainer" parent="SignupPanel"]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.11
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 48.23
-offset_top = 174.0
-offset_right = -148.0
-offset_bottom = -290.0
+offset_left = 28.9
+offset_top = 156.0
+offset_right = -98.0
+offset_bottom = -264.0
+theme_override_constants/separation = 50
 alignment = 1
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="SignupPanel/VBoxContainer"]
+position = Vector2(-2, -3.99999)
+scale = Vector2(240, 56)
+texture_normal = SubResource("AtlasTexture_n1jtr")
 
 [node name="EmailInput" type="LineEdit" parent="SignupPanel/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
@@ -288,7 +291,7 @@ size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
 theme_override_fonts/font = ExtResource("10_ut605")
-theme_override_font_sizes/font_size = 25
+theme_override_font_sizes/font_size = 20
 placeholder_text = "✉   Email"
 
 [node name="PasswordInput" type="LineEdit" parent="SignupPanel/VBoxContainer"]
@@ -297,53 +300,15 @@ layout_mode = 2
 size_flags_vertical = 2
 size_flags_stretch_ratio = 15.29
 theme_override_fonts/font = ExtResource("10_ut605")
-theme_override_font_sizes/font_size = 25
+theme_override_font_sizes/font_size = 20
 placeholder_text = "🔓︎   Password "
 secret = true
 
-[node name="LabelSignUpButton" type="Label" parent="SignupPanel"]
-layout_mode = 0
-offset_left = 114.0
-offset_top = 488.0
-offset_right = 456.0
-offset_bottom = 595.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0.62, 0.3162, 0.33139, 1)
-theme_override_constants/outline_size = 25
-theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 60
-text = "SIGNUP"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="SignupPanel/VBoxContainer"]
+position = Vector2(0, 101)
+scale = Vector2(235, 47)
+texture_normal = SubResource("AtlasTexture_w5v0d")
 
-[node name="LabelLoginButton" type="Label" parent="SignupPanel"]
-layout_mode = 0
-offset_left = 339.0
-offset_top = 695.0
-offset_right = 447.0
-offset_bottom = 732.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 20
-text = "LOGIN"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="ErrorLabel" type="Label" parent="SignupPanel"]
-layout_mode = 0
-offset_left = 105.0
-offset_top = 599.0
-offset_right = 469.0
-offset_bottom = 674.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
-theme_override_constants/outline_size = 2
-theme_override_fonts/font = ExtResource("9_ei1cj")
-theme_override_font_sizes/font_size = 20
-autowrap_mode = 3
-
-[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
-[connection signal="pressed" from="BackButton" to="." method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]

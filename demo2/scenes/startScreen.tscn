@@ -1,18 +1,16 @@
-[gd_scene load_steps=33 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=22 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
-[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="1_fkpoo"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_3pu02"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
-[ext_resource type="Script" path="res://scripts/Screen.gd" id="3_unxv5"]
+[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="3_unxv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
 [ext_resource type="Script" path="res://scripts/our_goal.gd" id="9_3pu02"]
-[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="9_q2f2s"]
-[ext_resource type="PackedScene" path="res://scenes/en_it_button.tscn" id="10_31t4c"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="12_unxv5"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="11_dcuep"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
 atlas = ExtResource("4_31t4c")
@@ -54,59 +52,31 @@ region = Rect2(1541, 433, 426, 189)
 atlas = ExtResource("4_dclkl")
 region = Rect2(1541, 433, 426, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31t4c"]
-bg_color = Color(0.63, 0.63, 0.63, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_v72k8"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2148, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_aoodk"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2761, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_bx2h0"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2148, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wajtc"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2761, 1844, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jcoww"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2148, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_2yyog"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(2761, 2062, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_eee4g"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(3093, 319, 181, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_rahgt"]
-atlas = ExtResource("4_dclkl")
-region = Rect2(3706, 319, 182, 189)
-
 [node name="StartScreen" type="Control"]
 layout_mode = 3
-anchors_preset = 0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_0bpvl")
 
-[node name="Background" type="Sprite2D" parent="."]
-position = Vector2(1081.05, 202)
-scale = Vector2(1.117, 1.023)
-texture = ExtResource("1_fkpoo")
-script = ExtResource("3_unxv5")
+[node name="Background" parent="." instance=ExtResource("2_3pu02")]
+layout_mode = 1
+
+[node name="SettingsButton" parent="." instance=ExtResource("3_unxv5")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 350.0
+offset_bottom = 350.0
+grow_horizontal = 1
+grow_vertical = 1
 
 [node name="Logo" type="Sprite2D" parent="."]
-position = Vector2(601, 437)
-scale = Vector2(0.2, 0.2)
+position = Vector2(335, 335)
+scale = Vector2(0.105078, 0.103599)
 texture = ExtResource("2_vn56n")
 
 [node name="Label" type="Label" parent="Logo"]
@@ -127,11 +97,18 @@ Save Food. Make Meals."
 horizontal_alignment = 1
 
 [node name="Panel" type="TextureRect" parent="."]
-layout_mode = 0
-offset_left = 1113.0
-offset_top = 52.0
-offset_right = 1729.0
-offset_bottom = 774.0
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -630.0
+offset_top = -285.0
+offset_right = -220.0
+offset_bottom = 285.0
+grow_horizontal = 0
+grow_vertical = 2
 texture = SubResource("AtlasTexture_dprdv")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
@@ -141,10 +118,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -310.0
-offset_top = -362.0
-offset_right = 364.0
-offset_bottom = 657.0
+offset_left = -190.0
+offset_top = -244.0
+offset_right = 235.0
+offset_bottom = 413.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.9, 0.7)
@@ -152,140 +129,86 @@ theme_override_constants/separation = 45
 alignment = 1
 
 [node name="LoginButton" type="TextureButton" parent="Panel/VBoxContainer"]
-custom_minimum_size = Vector2(20, 20)
+custom_minimum_size = Vector2(300, 150)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_dclkl")
 texture_pressed = SubResource("AtlasTexture_31t4c")
 texture_hover = SubResource("AtlasTexture_dcuep")
+ignore_texture_size = true
+stretch_mode = 5
 script = ExtResource("4_m73xm")
 
 [node name="SignUpButton" type="TextureButton" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 150)
 layout_mode = 2
 size_flags_horizontal = 4
 texture_normal = SubResource("AtlasTexture_0bpvl")
 texture_pressed = SubResource("AtlasTexture_3pu02")
 texture_hover = SubResource("AtlasTexture_unxv5")
+ignore_texture_size = true
+stretch_mode = 5
 script = ExtResource("5_qnop8")
 
 [node name="InfoButton" type="TextureButton" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 150)
 layout_mode = 2
 size_flags_horizontal = 4
 texture_normal = SubResource("AtlasTexture_q2f2s")
 texture_pressed = SubResource("AtlasTexture_jfa8q")
 texture_hover = SubResource("AtlasTexture_tus4y")
+ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("9_3pu02")
 
 [node name="LoginLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 108.0
-offset_top = 129.0
-offset_right = 490.0
-offset_bottom = 241.0
+offset_left = 78.0
+offset_top = 90.0
+offset_right = 333.0
+offset_bottom = 168.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 82
+theme_override_font_sizes/font_size = 65
 text = "LOGIN"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="OurGoalLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 112.0
-offset_top = 454.0
-offset_right = 493.0
-offset_bottom = 567.0
+offset_left = 77.0
+offset_top = 364.0
+offset_right = 336.0
+offset_bottom = 443.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 82
+theme_override_font_sizes/font_size = 65
 text = "INFO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SignupLabel" type="Label" parent="Panel"]
 layout_mode = 0
-offset_left = 111.0
-offset_top = 291.0
-offset_right = 490.0
-offset_bottom = 404.0
+offset_left = 77.0
+offset_top = 227.0
+offset_right = 334.0
+offset_bottom = 308.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_vn56n")
-theme_override_font_sizes/font_size = 82
+theme_override_font_sizes/font_size = 65
 text = "SIGNUP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="SettingsPanel" type="PopupPanel" parent="."]
-auto_translate_mode = 1
-position = Vector2i(1805, 130)
-size = Vector2i(100, 150)
-theme_override_styles/panel = SubResource("StyleBoxFlat_31t4c")
-script = ExtResource("9_q2f2s")
-normal_texture = SubResource("AtlasTexture_v72k8")
-disabled_texture = SubResource("AtlasTexture_aoodk")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_right = 100.0
-offset_bottom = 250.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 20
-
-[node name="BackgroundMusic" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_bx2h0")
-texture_disabled = SubResource("AtlasTexture_wajtc")
-ignore_texture_size = true
-stretch_mode = 0
-
-[node name="SoundEffect" type="TextureButton" parent="SettingsPanel/VBoxContainer"]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_jcoww")
-texture_disabled = SubResource("AtlasTexture_2yyog")
-ignore_texture_size = true
-stretch_mode = 0
-
-[node name="En_ItButton" parent="SettingsPanel/VBoxContainer" instance=ExtResource("10_31t4c")]
-custom_minimum_size = Vector2(70, 70)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-stretch_mode = 0
-
-[node name="SettingsButton" type="TextureButton" parent="."]
-layout_mode = 0
-offset_left = 1805.0
-offset_top = 38.0
-offset_right = 2325.0
-offset_bottom = 558.0
-scale = Vector2(0.17, 0.17)
-texture_normal = SubResource("AtlasTexture_eee4g")
-texture_hover = SubResource("AtlasTexture_rahgt")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("12_unxv5")
+[node name="SettingsPanel" parent="." instance=ExtResource("11_dcuep")]
 
 [connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/InfoButton" to="Panel/VBoxContainer/InfoButton" method="_on_pressed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
-[connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
-[connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
-[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]

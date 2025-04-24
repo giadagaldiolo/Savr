@@ -1,0 +1,86 @@
+[gd_scene load_steps=11 format=3 uid="uid://bnkuwweqs787b"]
+
+[ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="1_f21vk"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="2_ys8gc"]
+[ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/en_it_button.tscn" id="3_lsrvi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31t4c"]
+bg_color = Color(0.63, 0.63, 0.63, 0)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v72k8"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoodk"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bx2h0"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2148, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wajtc"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcoww"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2148, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yyog"]
+atlas = ExtResource("2_ys8gc")
+region = Rect2(2761, 2062, 181, 189)
+
+[node name="SettingsPanel" type="PopupPanel"]
+auto_translate_mode = 1
+position = Vector2i(1205, 110)
+size = Vector2i(58, 190)
+visible = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_31t4c")
+script = ExtResource("1_f21vk")
+normal_texture = SubResource("AtlasTexture_v72k8")
+disabled_texture = SubResource("AtlasTexture_aoodk")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = -1
+anchor_right = 0.59
+anchor_bottom = 0.76
+offset_right = 20.5
+offset_bottom = 45.6
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="BackgroundMusic" type="TextureButton" parent="VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_bx2h0")
+texture_disabled = SubResource("AtlasTexture_wajtc")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SoundEffect" type="TextureButton" parent="VBoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_jcoww")
+texture_disabled = SubResource("AtlasTexture_2yyog")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="En_ItButton" parent="VBoxContainer" instance=ExtResource("3_lsrvi")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+stretch_mode = 0
+
+[connection signal="pressed" from="VBoxContainer/BackgroundMusic" to="." method="_on_music_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SoundEffect" to="." method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="VBoxContainer/En_ItButton" to="VBoxContainer/En_ItButton" method="_on_en_it_toggled"]

@@ -4,7 +4,7 @@ extends Control
 
 var num_grids = 1
 var current_grid = 1
-var grid_width = 762
+var grid_width = 553
 
 func _ready():
 	num_grids = grid_container.get_child_count()

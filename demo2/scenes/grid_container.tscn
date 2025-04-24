@@ -1,11 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://d35os5dxnhr67"]
+[gd_scene load_steps=2 format=3 uid="uid://cdcfqro30oo6f"]
 
 [ext_resource type="PackedScene" uid="uid://1r0ad0bfhn26" path="res://scenes/level_button.tscn" id="1_qijup"]
 
 [node name="GridContainer" type="GridContainer"]
-custom_minimum_size = Vector2(762, 403)
-offset_right = 548.0
-offset_bottom = 292.0
+custom_minimum_size = Vector2(553, 301)
+offset_right = 553.0
+offset_bottom = 301.0
 columns = 5
 
 [node name="LevelButton" parent="." instance=ExtResource("1_qijup")]
