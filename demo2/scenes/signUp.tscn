@@ -1,11 +1,9 @@
-[gd_scene load_steps=28 format=3 uid="uid://bop533kplbrwd"]
+[gd_scene load_steps=32 format=3 uid="uid://bop533kplbrwd"]
 
 [ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_vaamq"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_np757"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_5kvab"]
-[ext_resource type="PackedScene" uid="uid://dx0ygptfrbrrb" path="res://scenes/back_button.tscn" id="4_5kvab"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="4_53bpy"]
-[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="4_np757"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="5_ei1cj"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="6_5kvab"]
 [ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/en_it_button.tscn" id="7_ut605"]
@@ -13,6 +11,8 @@
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_ei1cj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_ei1cj"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="10_ut605"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="12_np757"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="13_5kvab"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dh8od"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
@@ -69,6 +69,22 @@ region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_w5v0d"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kvab"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vc37n"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(810, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngwnf"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yiggb"]
+atlas = ExtResource("10_ei1cj")
+region = Rect2(3706, 319, 182, 189)
+
 [node name="signUp" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -83,19 +99,6 @@ layout_mode = 1
 
 [node name="Logo" parent="." instance=ExtResource("3_5kvab")]
 layout_mode = 1
-
-[node name="SettingsButton" parent="." instance=ExtResource("4_np757")]
-layout_mode = 1
-
-[node name="BackButton" parent="." instance=ExtResource("4_5kvab")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 350.0
-offset_bottom = 350.0
-grow_horizontal = 1
-grow_vertical = 1
 
 [node name="SettingsPanel2" parent="." instance=ExtResource("6_5kvab")]
 
@@ -309,8 +312,35 @@ position = Vector2(0, 101)
 scale = Vector2(235, 47)
 texture_normal = SubResource("AtlasTexture_w5v0d")
 
+[node name="BackButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(350, 350)
+offset_left = 1130.0
+offset_top = 38.0
+offset_right = 1480.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_5kvab")
+texture_hover = SubResource("AtlasTexture_vc37n")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("12_np757")
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_ngwnf")
+texture_hover = SubResource("AtlasTexture_yiggb")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("13_5kvab")
+
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/BackgroundMusic" to="SettingsPanel" method="_on_music_button_pressed"]
 [connection signal="pressed" from="SettingsPanel/VBoxContainer/SoundEffect" to="SettingsPanel" method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="SettingsPanel/VBoxContainer/En_ItButton" to="SettingsPanel/VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
 [connection signal="pressed" from="SignupPanel/LoginPageButton" to="." method="_on_LoginPage_button_pressed"]
 [connection signal="pressed" from="SignupPanel/SignupButton" to="." method="_on_sign_up_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]

@@ -1,16 +1,16 @@
-[gd_scene load_steps=19 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=23 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_47vyr"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_47vyr"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_cs5o2"]
-[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="4_47vyr"]
-[ext_resource type="PackedScene" uid="uid://dx0ygptfrbrrb" path="res://scenes/back_button.tscn" id="5_47vyr"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="5_wlyqo"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="6_47vyr"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="6_tbijj"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="8_wlyqo"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_tbijj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_wlyqo"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_tbijj"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p2j7e"]
 atlas = ExtResource("5_wlyqo")
@@ -36,6 +36,22 @@ region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gk31c"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_47vyr"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(810, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jktlv"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqi20"]
+atlas = ExtResource("10_wlyqo")
+region = Rect2(3706, 319, 182, 189)
+
 [node name="Login" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -51,25 +67,7 @@ layout_mode = 1
 [node name="Logo" parent="." instance=ExtResource("3_47vyr")]
 layout_mode = 1
 
-[node name="SettingsButton" parent="." instance=ExtResource("4_47vyr")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 350.0
-offset_bottom = 350.0
-grow_horizontal = 1
-grow_vertical = 1
-
 [node name="HttpRequest" type="HTTPRequest" parent="."]
-
-[node name="BackButton" parent="." instance=ExtResource("5_47vyr")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-grow_horizontal = 1
-grow_vertical = 1
 
 [node name="SettingsPanel" parent="." instance=ExtResource("6_47vyr")]
 
@@ -237,7 +235,34 @@ theme_override_fonts/font = ExtResource("6_tbijj")
 theme_override_font_sizes/font_size = 15
 autowrap_mode = 3
 
+[node name="BackButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(350, 350)
+offset_left = 1130.0
+offset_top = 38.0
+offset_right = 1480.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_47vyr")
+texture_hover = SubResource("AtlasTexture_8mo1x")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("10_tbijj")
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_jktlv")
+texture_hover = SubResource("AtlasTexture_fqi20")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("11_tbijj")
+
 [connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/LoginButton" to="." method="_on_login_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton" to="." method="_on_touch_screen_button_pressed"]
 [connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton2" to="." method="_on_touch_screen_button_2_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]

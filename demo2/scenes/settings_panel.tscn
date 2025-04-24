@@ -38,7 +38,7 @@ region = Rect2(2761, 2062, 181, 189)
 [node name="SettingsPanel" type="PopupPanel"]
 auto_translate_mode = 1
 position = Vector2i(1205, 110)
-size = Vector2i(58, 190)
+size = Vector2i(50, 170)
 visible = true
 theme_override_styles/panel = SubResource("StyleBoxFlat_31t4c")
 script = ExtResource("1_54ti7")
@@ -46,11 +46,9 @@ normal_texture = SubResource("AtlasTexture_v72k8")
 disabled_texture = SubResource("AtlasTexture_aoodk")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
-anchors_preset = -1
-anchor_right = 0.59
-anchor_bottom = 0.76
-offset_right = 23.78
-offset_bottom = 45.6
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10

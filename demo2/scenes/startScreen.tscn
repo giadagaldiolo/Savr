@@ -1,15 +1,15 @@
-[gd_scene load_steps=22 format=3 uid="uid://bq3on8b3nisrk"]
+[gd_scene load_steps=24 format=3 uid="uid://bq3on8b3nisrk"]
 
 [ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_3pu02"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
-[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="3_unxv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
 [ext_resource type="Script" path="res://scripts/our_goal.gd" id="9_3pu02"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_3pu02"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="11_dcuep"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
@@ -52,6 +52,14 @@ region = Rect2(1541, 433, 426, 189)
 atlas = ExtResource("4_dclkl")
 region = Rect2(1541, 433, 426, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_rahgt"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8pob"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(3706, 319, 182, 189)
+
 [node name="StartScreen" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -63,16 +71,6 @@ script = ExtResource("1_0bpvl")
 
 [node name="Background" parent="." instance=ExtResource("2_3pu02")]
 layout_mode = 1
-
-[node name="SettingsButton" parent="." instance=ExtResource("3_unxv5")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 350.0
-offset_bottom = 350.0
-grow_horizontal = 1
-grow_vertical = 1
 
 [node name="Logo" type="Sprite2D" parent="."]
 position = Vector2(335, 335)
@@ -209,6 +207,20 @@ vertical_alignment = 1
 
 [node name="SettingsPanel" parent="." instance=ExtResource("11_dcuep")]
 
+[node name="SettingsButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_rahgt")
+texture_hover = SubResource("AtlasTexture_p8pob")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("11_3pu02")
+
 [connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]
 [connection signal="pressed" from="Panel/VBoxContainer/InfoButton" to="Panel/VBoxContainer/InfoButton" method="_on_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]

@@ -7,16 +7,7 @@
 bg_color = Color(1, 1, 1, 1)
 shadow_size = 5
 
-[node name="Logo" type="Control"]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="Panel" parent="."]
-layout_mode = 1
+[node name="Panel" type="Panel"]
 offset_left = 26.0
 offset_top = 26.0
 offset_right = 196.0
@@ -25,10 +16,9 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_6tpak")
 
 [node name="webSiteName" type="Label" parent="."]
 layout_mode = 0
-offset_left = 53.0
-offset_top = 144.0
-offset_right = 168.0
-offset_bottom = 197.0
+offset_top = 124.0
+offset_right = 170.0
+offset_bottom = 177.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("1_redmh")
 theme_override_font_sizes/font_size = 48
@@ -36,6 +26,6 @@ text = "Savr"
 horizontal_alignment = 1
 
 [node name="logo" type="Sprite2D" parent="."]
-position = Vector2(110, 95)
+position = Vector2(84, 74)
 scale = Vector2(0.09, 0.084)
 texture = ExtResource("2_574r7")

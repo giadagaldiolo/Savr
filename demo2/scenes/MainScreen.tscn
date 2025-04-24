@@ -1,12 +1,12 @@
-[gd_scene load_steps=20 format=3 uid="uid://b1ba341rueyxt"]
+[gd_scene load_steps=24 format=3 uid="uid://b1ba341rueyxt"]
 
 [ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_d0kku"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_ms6rp"]
-[ext_resource type="PackedScene" uid="uid://y81he4l4afg7" path="res://scenes/settings_button.tscn" id="4_d0kku"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="7_omtq4"]
-[ext_resource type="PackedScene" uid="uid://dx0ygptfrbrrb" path="res://scenes/back_button.tscn" id="8_d0kku"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_50uwr"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="10_omtq4"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="13_wke1g"]
 [ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
@@ -47,6 +47,22 @@ region = Rect2(401, 2498, 181, 189)
 atlas = ExtResource("13_wke1g")
 region = Rect2(810, 2498, 181, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_omtq4"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d0kku"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(810, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3g2uh"]
+atlas = ExtResource("13_wke1g")
+region = Rect2(3706, 319, 182, 189)
+
 [node name="MainScreen" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -85,24 +101,6 @@ texture_normal = SubResource("AtlasTexture_ms6rp")
 texture_hover = SubResource("AtlasTexture_daj3f")
 ignore_texture_size = true
 stretch_mode = 5
-
-[node name="SettingsButton" parent="." instance=ExtResource("4_d0kku")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-grow_horizontal = 1
-grow_vertical = 1
-
-[node name="BackButton" parent="." instance=ExtResource("8_d0kku")]
-layout_mode = 1
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 350.0
-offset_bottom = 350.0
-grow_horizontal = 1
-grow_vertical = 1
 
 [node name="SettingsPanel" parent="." instance=ExtResource("7_omtq4")]
 
@@ -205,5 +203,32 @@ text = "LEVEL_SELECT"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="BackButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(350, 350)
+offset_left = 1130.0
+offset_top = 38.0
+offset_right = 1480.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_omtq4")
+texture_hover = SubResource("AtlasTexture_d0kku")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("9_50uwr")
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_nkv16")
+texture_hover = SubResource("AtlasTexture_3g2uh")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("10_omtq4")
+
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]
 [connection signal="pressed" from="LevelMenu/NextButton" to="." method="_on_next_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
