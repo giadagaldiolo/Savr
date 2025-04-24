@@ -49,6 +49,7 @@ atlas = ExtResource("8_noc0f")
 region = Rect2(810, 2716, 181, 189)
 
 [node name="Info" type="Control"]
+texture_filter = 2
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -155,6 +156,7 @@ bbcode_enabled = true
 text = "TEXT2"
 
 [node name="SettingsButton" type="TextureButton" parent="."]
+layout_mode = 0
 offset_left = 1200.0
 offset_top = 38.0
 offset_right = 1550.0
@@ -168,6 +170,7 @@ script = ExtResource("9_wqi3p")
 
 [node name="BackButton" type="TextureButton" parent="."]
 custom_minimum_size = Vector2(350, 350)
+layout_mode = 0
 offset_left = 1130.0
 offset_top = 38.0
 offset_right = 1480.0

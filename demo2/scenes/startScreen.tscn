@@ -61,6 +61,7 @@ atlas = ExtResource("4_dclkl")
 region = Rect2(3706, 319, 182, 189)
 
 [node name="StartScreen" type="Control"]
+texture_filter = 1
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -208,6 +209,7 @@ vertical_alignment = 1
 [node name="SettingsPanel" parent="." instance=ExtResource("11_dcuep")]
 
 [node name="SettingsButton" type="TextureButton" parent="."]
+texture_filter = 1
 layout_mode = 0
 offset_left = 1200.0
 offset_top = 38.0

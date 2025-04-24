@@ -53,6 +53,7 @@ atlas = ExtResource("10_wlyqo")
 region = Rect2(3706, 319, 182, 189)
 
 [node name="Login" type="Control"]
+texture_filter = 2
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -237,6 +238,7 @@ autowrap_mode = 3
 
 [node name="BackButton" type="TextureButton" parent="."]
 custom_minimum_size = Vector2(350, 350)
+layout_mode = 0
 offset_left = 1130.0
 offset_top = 38.0
 offset_right = 1480.0
@@ -249,6 +251,7 @@ stretch_mode = 5
 script = ExtResource("10_tbijj")
 
 [node name="SettingsButton" type="TextureButton" parent="."]
+layout_mode = 0
 offset_left = 1200.0
 offset_top = 38.0
 offset_right = 1550.0

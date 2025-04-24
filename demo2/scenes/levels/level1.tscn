@@ -68,10 +68,15 @@ level_chars_path = NodePath("../GameManager/LevelCharateristics")
 [node name="Logo" parent="CanvasLayer_UI" instance=ExtResource("2_c2nc4")]
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
-offset_left = 1237.0
-offset_top = 913.0
-offset_right = 1423.0
-offset_bottom = 976.0
+anchors_preset = -1
+anchor_left = 0.0078125
+anchor_top = 0.00972222
+anchor_right = -0.0265625
+anchor_bottom = 0.00972222
+offset_left = 860.0
+offset_top = 640.0
+offset_right = 1046.0
+offset_bottom = 703.0
 texture_normal = SubResource("AtlasTexture_i8kv5")
 texture_hover = SubResource("AtlasTexture_ai3nx")
 ignore_texture_size = true
@@ -79,10 +84,16 @@ stretch_mode = 0
 metadata/_edit_use_anchors_ = true
 
 [node name="ResetPositionButton" type="TextureButton" parent="CanvasLayer_UI"]
+custom_minimum_size = Vector2(242, 65)
+anchors_preset = -1
+anchor_left = -0.335156
+anchor_top = -0.370833
+anchor_right = -0.414844
+anchor_bottom = -0.377778
 offset_left = 1448.0
 offset_top = 913.0
 offset_right = 1792.0
-offset_bottom = 976.0
+offset_bottom = 983.0
 texture_normal = SubResource("AtlasTexture_u068y")
 texture_hover = SubResource("AtlasTexture_phfsf")
 ignore_texture_size = true
@@ -90,17 +101,29 @@ stretch_mode = 0
 metadata/_edit_use_anchors_ = true
 
 [node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI"]
+anchors_preset = -1
+anchor_left = 0.01875
+anchor_top = -0.119444
+anchor_right = 0.0421875
+anchor_bottom = -0.0652778
 offset_left = 16.0
 offset_top = 472.0
 offset_right = 351.0
 offset_bottom = 912.0
+size_flags_horizontal = 3
+size_flags_vertical = 6
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("5_bw3ef")
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
 metadata/_edit_use_anchors_ = true
 
 [node name="CookLabel" type="Label" parent="CanvasLayer_UI"]
+anchors_preset = -1
+anchor_left = -0.297656
+anchor_top = -0.366667
+anchor_right = -0.297656
+anchor_bottom = -0.366667
 offset_left = 1239.0
 offset_top = 914.0
 offset_right = 1421.0
@@ -115,6 +138,11 @@ vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
 [node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI"]
+anchors_preset = -1
+anchor_left = -0.416406
+anchor_top = -0.379167
+anchor_right = -0.416406
+anchor_bottom = -0.379167
 offset_left = 1453.0
 offset_top = 915.0
 offset_right = 1788.0
@@ -122,7 +150,7 @@ offset_bottom = 970.0
 theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5_bw3ef")
-theme_override_font_sizes/font_size = 35
+theme_override_font_sizes/font_size = 25
 text = "RESET_POSITION"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -130,8 +158,14 @@ metadata/_edit_use_anchors_ = true
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer_UI"]
 custom_minimum_size = Vector2(1887, 227)
-offset_right = 1887.0
-offset_bottom = 227.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -303.0
+offset_right = 304.0
+offset_bottom = -493.0
+grow_horizontal = 2
+grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 50
@@ -143,7 +177,7 @@ theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("6_07dy8")
-theme_override_font_sizes/font_size = 180
+theme_override_font_sizes/font_size = 140
 text = "LEVEL"
 horizontal_alignment = 1
 metadata/_edit_use_anchors_ = true
@@ -154,7 +188,7 @@ theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
 theme_override_fonts/font = ExtResource("6_07dy8")
-theme_override_font_sizes/font_size = 180
+theme_override_font_sizes/font_size = 140
 text = "1"
 
 [node name="BackButton" type="TextureButton" parent="CanvasLayer_UI"]
@@ -190,8 +224,8 @@ scale = Vector2(1.117, 1.023)
 texture = ExtResource("8_igeo0")
 
 [node name="fridge" type="Sprite2D" parent="worldSprites"]
-position = Vector2(929, 712.25)
-scale = Vector2(0.103, 0.103066)
+position = Vector2(687, 565)
+scale = Vector2(0.0711667, 0.0715713)
 texture = ExtResource("9_y71nm")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/fridge"]
@@ -216,16 +250,16 @@ position = Vector2(-776.699, -768.925)
 position = Vector2(-116.505, -785.904)
 
 [node name="pan" type="Sprite2D" parent="worldSprites"]
-position = Vector2(1562, 678)
-scale = Vector2(0.70752, 0.717773)
+position = Vector2(1076.69, 535.375)
+scale = Vector2(0.410767, 0.38208)
 texture = ExtResource("10_6d4iq")
 
 [node name="center" type="Marker2D" parent="worldSprites/pan"]
 position = Vector2(-182.327, -13.932)
 
 [node name="shelf" type="Sprite2D" parent="worldSprites"]
-position = Vector2(531.125, 691.906)
-scale = Vector2(0.13092, 0.177689)
+position = Vector2(409, 551)
+scale = Vector2(0.0974424, 0.121803)
 texture = ExtResource("11_7plwd")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/shelf"]
@@ -270,5 +304,5 @@ ui_path = NodePath("../../CanvasLayer_UI")
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="CanvasLayer_UI" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="GameManager/CookManager" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
-[connection signal="pressed" from="CanvasLayer_UI/BackButton" to="CanvasLayer_UI/BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/BackButton" to="CanvasLayer_UI/BackButton" method="_on_Back_button_level_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/SettingsButton" to="CanvasLayer_UI/SettingsButton" method="_on_settings_button_pressed"]

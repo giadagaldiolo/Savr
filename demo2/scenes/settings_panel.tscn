@@ -19,7 +19,7 @@ region = Rect2(2148, 1844, 181, 189)
 atlas = ExtResource("2_8fxpn")
 region = Rect2(2761, 1844, 181, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_bx2h0"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_54ti7"]
 atlas = ExtResource("2_8fxpn")
 region = Rect2(2148, 1844, 181, 189)
 
@@ -37,6 +37,7 @@ region = Rect2(2761, 2062, 181, 189)
 
 [node name="SettingsPanel" type="PopupPanel"]
 auto_translate_mode = 1
+canvas_item_default_texture_repeat = 1
 position = Vector2i(1205, 110)
 size = Vector2i(50, 170)
 visible = true
@@ -46,9 +47,12 @@ normal_texture = SubResource("AtlasTexture_v72k8")
 disabled_texture = SubResource("AtlasTexture_aoodk")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
+texture_repeat = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 50.0
+offset_bottom = 170.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10
@@ -58,7 +62,7 @@ custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-texture_normal = SubResource("AtlasTexture_bx2h0")
+texture_normal = SubResource("AtlasTexture_54ti7")
 texture_disabled = SubResource("AtlasTexture_wajtc")
 ignore_texture_size = true
 stretch_mode = 0
