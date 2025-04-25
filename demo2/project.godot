@@ -20,6 +20,7 @@ config/icon="res://assets/icon.svg"
 
 GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
 Screen="*res://scripts/Screen.gd"
+LanguageManager="*res://scripts/LanguageManager.gd"
 
 [display]
 
@@ -27,6 +28,7 @@ window/size/viewport_width=1280
 window/size/viewport_height=720
 window/size/initial_screen=1
 window/stretch/mode="canvas_items"
+window/vsync/vsync_mode=2
 window/canvas_textures/default_texture_filter=0
 
 [file_customization]

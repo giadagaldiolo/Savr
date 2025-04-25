@@ -69,7 +69,7 @@ level_chars_path = NodePath("../GameManager/LevelCharateristics")
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
 anchors_preset = -1
-anchor_left = 0.0078125
+anchor_left = -0.0265625
 anchor_top = 0.00972222
 anchor_right = -0.0265625
 anchor_bottom = 0.00972222
@@ -86,8 +86,8 @@ metadata/_edit_use_anchors_ = true
 [node name="ResetPositionButton" type="TextureButton" parent="CanvasLayer_UI"]
 custom_minimum_size = Vector2(242, 65)
 anchors_preset = -1
-anchor_left = -0.335156
-anchor_top = -0.370833
+anchor_left = -0.414844
+anchor_top = -0.377778
 anchor_right = -0.414844
 anchor_bottom = -0.377778
 offset_left = 1448.0

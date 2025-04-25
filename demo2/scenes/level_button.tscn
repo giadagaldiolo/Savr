@@ -7,11 +7,11 @@
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6acxe"]
 atlas = ExtResource("2_ium1h")
-region = Rect2(759, 668, 181, 189)
+region = Rect2(1179, 668, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3d4ys"]
 atlas = ExtResource("2_ium1h")
-region = Rect2(759, 668, 181, 189)
+region = Rect2(1179, 668, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8iiq"]
 atlas = ExtResource("2_ium1h")

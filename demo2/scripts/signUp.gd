@@ -144,3 +144,10 @@ func _on_LoginPage_button_pressed():
 	
 func _on_Back_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/startScreen.tscn")
+	
+	
+func _on_touch_screen_button_pressed() -> void:
+	$SignupPanel/VBoxContainer/EmailInput.grab_focus()
+
+func _on_touch_screen_button_2_pressed() -> void:
+	$SignupPanel/VBoxContainer/PasswordInput.grab_focus()

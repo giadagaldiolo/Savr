@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://biwgobxxn7t3i"]
+[gd_scene load_steps=13 format=3 uid="uid://biwgobxxn7t3i"]
 
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="1_54ti7"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="2_8fxpn"]
@@ -18,6 +18,14 @@ region = Rect2(2148, 1844, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_aoodk"]
 atlas = ExtResource("2_8fxpn")
 region = Rect2(2761, 1844, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fxpn"]
+atlas = ExtResource("2_8fxpn")
+region = Rect2(548, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70r2r"]
+atlas = ExtResource("2_8fxpn")
+region = Rect2(1179, 668, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_54ti7"]
 atlas = ExtResource("2_8fxpn")
@@ -45,14 +53,14 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_31t4c")
 script = ExtResource("1_54ti7")
 normal_texture = SubResource("AtlasTexture_v72k8")
 disabled_texture = SubResource("AtlasTexture_aoodk")
+normal_textureEnIt = SubResource("AtlasTexture_8fxpn")
+disabled_textureEnIt = SubResource("AtlasTexture_70r2r")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 texture_repeat = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 50.0
-offset_bottom = 170.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10
@@ -85,4 +93,5 @@ stretch_mode = 0
 
 [connection signal="pressed" from="VBoxContainer/BackgroundMusic" to="." method="_on_music_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/SoundEffect" to="." method="_on_sound_effects_button_pressed"]
+[connection signal="toggled" from="VBoxContainer/En_ItButton" to="." method="_on_en_it_toggled"]
 [connection signal="toggled" from="VBoxContainer/En_ItButton" to="VBoxContainer/En_ItButton" method="_on_en_it_toggled"]
