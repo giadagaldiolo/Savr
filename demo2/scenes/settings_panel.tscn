@@ -91,7 +91,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 stretch_mode = 0
 
-[connection signal="pressed" from="VBoxContainer/BackgroundMusic" to="." method="_on_music_button_pressed"]
+[connection signal="button_down" from="VBoxContainer/BackgroundMusic" to="." method="_on_music_button_down"]
 [connection signal="pressed" from="VBoxContainer/SoundEffect" to="." method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="VBoxContainer/En_ItButton" to="." method="_on_en_it_toggled"]
 [connection signal="toggled" from="VBoxContainer/En_ItButton" to="VBoxContainer/En_ItButton" method="_on_en_it_toggled"]

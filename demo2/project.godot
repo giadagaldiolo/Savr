@@ -18,9 +18,9 @@ config/icon="res://assets/icon.svg"
 
 [autoload]
 
+LanguageManager="*res://scripts/LanguageManager.gd"
 GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
 Screen="*res://scripts/Screen.gd"
-LanguageManager="*res://scripts/LanguageManager.gd"
 
 [display]
 

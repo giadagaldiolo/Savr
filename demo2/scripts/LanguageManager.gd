@@ -2,7 +2,7 @@ extends Node
 
 var current_language: String = "en"
 
-func ready():
+func _ready():
 	TranslationServer.set_locale(current_language)
 	
 func toggle_language():

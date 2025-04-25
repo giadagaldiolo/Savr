@@ -29,7 +29,7 @@ func update_music_button():
 	else:
 		music_button.texture_normal = disabled_texture 
 
-func _on_music_button_pressed():
+func _on_music_button_down():
 	GlobalAudioStreamPlayer.toggle_music()
 	update_music_button() 
 
