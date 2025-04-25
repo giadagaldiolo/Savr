@@ -6,8 +6,8 @@ AVAILABLE_RECIPES,Available Recipes,Ricette Disponibili,
 HELLO,hello,ciao,
 LOGIN,Login,Accedi,
 SIGNUP,Signup,Registrati,
-HOW_TO_PLAY,How to play,Regole del gioco,
-OUR_GOAL,Our goal,Il nostro obiettivo,
+HOW_TO_PLAY,How to play,Regole,
+GAME_OBJECTIVE,Game objective,Obiettivo,
 ALREADY_A_MEMBER?,Already a member?,Hai un account?,
 NOT_A_MEMBER?,Not a member?,Nuovo utente?,
 INFO,Info,Info,
@@ -19,34 +19,66 @@ ERROR_USER_EXISTS,User already exists,Utente già esistente,
 ERROR_INVALID_CREDENTIALS,Invalid credentials,Credenziali non valide,
 ERROR_UNKNOWN,Unknown error,Errore sconosciuto,
 LEVEL_SELECT,LEVEL SELECT,SELEZIONA LIVELLO,
+CONTRIBUTORS,Contributors,Collaboratori,
+SUSTAINABILITY_IMPACT,Sustainability impact,Impatto sostenibile,
+TOOLS,Tools,Strumenti,
+
 
 TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
 
 This game supports the United Nations Sustainable Development Goal 12 (SDG 12): ""Ensure sustainable consumption and production patterns.""
 
-SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions.","""Savr. Save Food. Make Meals."" è un gioco educativo pensato per sensibilizzare sulla gestione del cibo in casa. Attraverso un gameplay interattivo e divertente, i giocatori imparano a evitare lo spreco alimentare usando gli ingredienti prima che scadano per creare ricette complete.
+SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions.","""Savr. Save Food. Make Meals."" è un gioco educativo pensato per sensibilizzare sulla gestione del cibo in casa. Attraverso un gameplay interattivo e divertente, i giocatori imparano a evitare lo spreco alimentare usando gli ingredienti prima che scadano.
 
 Questo gioco supporta l’Obiettivo di Sviluppo Sostenibile 12 (SDG 12) delle Nazioni Unite: ""Garantire modelli sostenibili di consumo e produzione.""
 
-Il SDG 12 promuove l’uso efficiente delle risorse, la riduzione dei rifiuti e stili di vita sostenibili. Lo spreco alimentare è una delle principali sfide per raggiungere questo obiettivo, e il nostro gioco lo affronta direttamente incoraggiando i giocatori a prendere decisioni consapevoli.",
-TEXT2,"This project is part of the Cross-Cultural Collaboration Project, a course that brings together students from different countries to work on a common goal.
+SDG 12 promuove l’uso efficiente delle risorse, la riduzione dei rifiuti e stili di vita sostenibili. Lo spreco alimentare è una delle principali sfide per raggiungere questo obiettivo, e il nostro gioco lo affronta direttamente incoraggiando i giocatori a prendere decisioni consapevoli.",
+TEXT3,"This project is part of the Cross-Cultural Collaboration Project, a course that brings together students from different countries to work on a common goal.
 
 Team Members:
-Maddie Reardon, Penn State University (Project Manager)
-Max Lancaster, Penn State University (User Experience Manager)
-Colin Rooney, Penn State University (Content Developer)
-Tanush Sanjay, Penn State University (Marketing Manager)
-Alessandro Mastroianni, SUPSI (Technical Expert)
-Giada Galdiolo, SUPSI (Technical Expert)","Questo progetto fa parte del Cross-Cultural Collaboration Project, un corso che unisce studenti di diversi Paesi per lavorare insieme verso un obiettivo comune.
+- Maddie Reardon, Penn State University (Project Manager)
+- Max Lancaster, Penn State University (User Experience Manager)
+- Colin Rooney, Penn State University (Content Developer)
+- Tanush Sanjay, Penn State University (Marketing Manager)
+- Alessandro Mastroianni, SUPSI (Technical Expert)
+- Giada Galdiolo, SUPSI (Technical Expert)","Questo progetto fa parte del Cross-Cultural Collaboration Project, un corso che unisce studenti di diversi Paesi per lavorare insieme verso un obiettivo comune.
 
 Membri del team:
-Maddie Reardon, Penn State University (Project Manager)
-Max Lancaster, Penn State University (User Experience Manager)
-Colin Rooney, Penn State University (Content Developer)
-Tanush Sanjay, Penn State University (Marketing Manager)
-Alessandro Mastroianni, SUPSI (Technical Expert)
-Giada Galdiolo, SUPSI (Technical Expert)",
+- Maddie Reardon, Penn State University (Project Manager)
+- Max Lancaster, Penn State University (User Experience Manager)
+- Colin Rooney, Penn State University (Content Developer)
+- Tanush Sanjay, Penn State University (Marketing Manager)
+- Alessandro Mastroianni, SUPSI (Esperto Tecnico)
+- Giada Galdiolo, SUPSI (Esperta Tecnica)",
+TEXT2,"Mouse:
+- Click and drag ingredients to the correct location.
+- Click ""Cook"" to prepare the recipe.
+- Click ""Reset positions"" to reset ingredient positions.
 
+Keyboard:
+- Press ""P"" to pause the game.","Mouse:
+- Clicca e trascina gli ingredienti nella posizione corretta.
+- Clicca su ""Cucina"" per preparare la ricetta.
+- Clicca su ""Posizioni iniziali"" per resettare la posizione degli ingredienti.
+
+Tastiera:
+- Premi ""P"" per mettere in pausa.",
+TEXT4,"Did you know that American and Swiss households generate a large share of food waste in their countries?
+
+This waste not only contributes unnecessarily to greenhouse gas emissions but also represents a financial loss.
+
+Our game encourages better food management habits to help reduce this impact.","Sapevi che le famiglie americane e svizzere producono gran parte dello spreco alimentare nei loro Paesi?
+
+Questo spreco non solo contribuisce inutilmente alle emissioni di gas serra, ma rappresenta anche una perdita economica.
+
+Il nostro gioco incoraggia abitudini più consapevoli nella gestione del cibo per ridurre questo impatto.",
+TEXT5,"Game Engine: Godot Engine
+Programming Language: GDScript
+Graphics: 2D, with stylized sprites of ingredients, pots, and kitchen environment.
+Platforms: Windows, macOS, Linux","Motore di gioco: Godot Engine
+Linguaggio di programmazione: GDScript
+Grafica: 2D, con sprite stilizzati di ingredienti, pentole e ambientazione da cucina.
+Piattaforme: Windows, macOS, Linux",
 
 
 

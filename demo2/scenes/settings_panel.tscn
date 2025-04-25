@@ -61,6 +61,8 @@ texture_repeat = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 50.0
+offset_bottom = 170.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 10
@@ -70,6 +72,7 @@ custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+toggle_mode = true
 texture_normal = SubResource("AtlasTexture_54ti7")
 texture_disabled = SubResource("AtlasTexture_wajtc")
 ignore_texture_size = true
@@ -91,7 +94,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 stretch_mode = 0
 
-[connection signal="button_down" from="VBoxContainer/BackgroundMusic" to="." method="_on_music_button_down"]
+[connection signal="toggled" from="VBoxContainer/BackgroundMusic" to="." method="_on_background_music_toggled"]
 [connection signal="pressed" from="VBoxContainer/SoundEffect" to="." method="_on_sound_effects_button_pressed"]
 [connection signal="toggled" from="VBoxContainer/En_ItButton" to="." method="_on_en_it_toggled"]
 [connection signal="toggled" from="VBoxContainer/En_ItButton" to="VBoxContainer/En_ItButton" method="_on_en_it_toggled"]

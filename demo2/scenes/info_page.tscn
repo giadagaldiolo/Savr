@@ -1,0 +1,228 @@
+[gd_scene load_steps=17 format=3 uid="uid://bfi0jxeu8wiuf"]
+
+[ext_resource type="Script" uid="uid://bcpc2dqufpsii" path="res://scripts/info_page.gd" id="1_m2mjk"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_rl7aq"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_731gv"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="4_731gv"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="5_gdnve"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_i6ut5"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="7_phwb3"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="8_731gv"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_gdnve"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waenk"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bw2jt"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(3706, 319, 182, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_snnrn"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(197, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1klt2"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(810, 2716, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0ilt"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(173, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xhov"]
+atlas = ExtResource("5_gdnve")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_731gv"]
+bg_color = Color(1, 1, 1, 0.556863)
+
+[node name="InfoPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_m2mjk")
+
+[node name="Background" parent="." instance=ExtResource("2_rl7aq")]
+layout_mode = 1
+
+[node name="Logo" parent="." instance=ExtResource("3_731gv")]
+
+[node name="SettingsPanel" parent="." instance=ExtResource("4_731gv")]
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_waenk")
+texture_hover = SubResource("AtlasTexture_bw2jt")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("6_i6ut5")
+
+[node name="BackButton" type="TextureButton" parent="."]
+custom_minimum_size = Vector2(350, 350)
+layout_mode = 0
+offset_left = 1130.0
+offset_top = 38.0
+offset_right = 1480.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_snnrn")
+texture_hover = SubResource("AtlasTexture_1klt2")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("7_phwb3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 122.0
+offset_top = 247.0
+offset_right = -119.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="MenuLeft" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="GameObjective" type="TextureButton" parent="HBoxContainer/MarginContainer/MenuLeft"]
+layout_mode = 2
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_s0ilt")
+texture_hover = SubResource("AtlasTexture_8xhov")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/GameObjective"]
+layout_mode = 2
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 311.0
+offset_bottom = 63.0
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 40
+text = "GAME_OBJECTIVE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HowToPlay" type="TextureButton" parent="HBoxContainer/MarginContainer/MenuLeft"]
+layout_mode = 2
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_s0ilt")
+texture_hover = SubResource("AtlasTexture_8xhov")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label2" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/HowToPlay"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 310.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 40
+text = "HOW_TO_PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SustainabilityImpact" type="TextureButton" parent="HBoxContainer/MarginContainer/MenuLeft"]
+layout_mode = 2
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_s0ilt")
+texture_hover = SubResource("AtlasTexture_8xhov")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label3" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/SustainabilityImpact"]
+layout_mode = 0
+offset_left = -26.0
+offset_top = 6.0
+offset_right = 340.0
+offset_bottom = 68.0
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 38
+text = "SUSTAINABILITY_IMPACT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Contributors" type="TextureButton" parent="HBoxContainer/MarginContainer/MenuLeft"]
+layout_mode = 2
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_s0ilt")
+texture_hover = SubResource("AtlasTexture_8xhov")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label4" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Contributors"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 309.0
+offset_bottom = 66.0
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 40
+text = "CONTRIBUTORS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Tools" type="TextureButton" parent="HBoxContainer/MarginContainer/MenuLeft"]
+layout_mode = 2
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_s0ilt")
+texture_hover = SubResource("AtlasTexture_8xhov")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label5" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Tools"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 309.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 40
+text = "TOOLS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuRight" type="PanelContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_731gv")
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/MenuRight"]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_right = 15
+
+[node name="RichTextLabel" type="RichTextLabel" parent="HBoxContainer/MenuRight/MarginContainer"]
+layout_mode = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("9_gdnve")
+theme_override_font_sizes/normal_font_size = 20
+fit_content = true
+vertical_alignment = 1
+
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]

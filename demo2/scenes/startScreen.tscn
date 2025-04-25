@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
-[ext_resource type="Script" path="res://scripts/our_goal.gd" id="9_3pu02"]
+[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/our_goal.gd" id="9_3pu02"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_3pu02"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="11_dcuep"]
 
