@@ -19,9 +19,9 @@ func show_section(name_section):
 		"HowToPlay":
 			content.text = "TEXT2"
 		"SustainabilityImpact":
-			content.text = "TEXT3"
-		"Contributors":
 			content.text = "TEXT4"
+		"Contributors":
+			content.text = "TEXT3"
 		"Tools":
 			content.text = "TEXT5"
 		_:
