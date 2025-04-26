@@ -21,6 +21,7 @@ config/icon="uid://ux1hive6806x"
 LanguageManager="*res://scripts/LanguageManager.gd"
 GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
 Screen="*res://scripts/Screen.gd"
+SceneTransition="*res://scenes/scene_transition.tscn"
 
 [display]
 

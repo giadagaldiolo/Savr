@@ -1,0 +1,228 @@
+[gd_scene load_steps=24 format=3 uid="uid://bq3on8b3nisrk"]
+
+[ext_resource type="Script" uid="uid://cih22os12feei" path="res://scripts/start_screen.gd" id="1_0bpvl"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_3pu02"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_vn56n"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_vn56n"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="4_31t4c"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="4_dclkl"]
+[ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
+[ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
+[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/our_goal.gd" id="9_3pu02"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_3pu02"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="11_dcuep"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
+atlas = ExtResource("4_31t4c")
+region = Rect2(1201, 1186, 371, 561)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dclkl"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(173, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31t4c"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dcuep"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bpvl"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(173, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3pu02"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unxv5"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2f2s"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(173, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jfa8q"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tus4y"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(1541, 433, 426, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rahgt"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(3093, 319, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8pob"]
+atlas = ExtResource("4_dclkl")
+region = Rect2(3706, 319, 182, 189)
+
+[node name="StartScreen" type="Control"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0bpvl")
+
+[node name="Background" parent="." instance=ExtResource("2_3pu02")]
+layout_mode = 1
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(335, 335)
+scale = Vector2(0.105078, 0.103599)
+texture = ExtResource("2_vn56n")
+
+[node name="Label" type="Label" parent="Logo"]
+offset_left = -2665.0
+offset_top = 860.0
+offset_right = 2639.0
+offset_bottom = 2024.0
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/shadow_offset_y = 0
+theme_override_constants/outline_size = 350
+theme_override_constants/shadow_outline_size = 200
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 550
+text = "Savr
+Save Food. Make Meals."
+horizontal_alignment = 1
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -630.0
+offset_top = -285.0
+offset_right = -220.0
+offset_bottom = 285.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = SubResource("AtlasTexture_dprdv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -244.0
+offset_right = 235.0
+offset_bottom = 413.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9, 0.7)
+theme_override_constants/separation = 45
+alignment = 1
+
+[node name="LoginButton" type="TextureButton" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_dclkl")
+texture_pressed = SubResource("AtlasTexture_31t4c")
+texture_hover = SubResource("AtlasTexture_dcuep")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("4_m73xm")
+
+[node name="SignUpButton" type="TextureButton" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = SubResource("AtlasTexture_0bpvl")
+texture_pressed = SubResource("AtlasTexture_3pu02")
+texture_hover = SubResource("AtlasTexture_unxv5")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("5_qnop8")
+
+[node name="InfoButton" type="TextureButton" parent="Panel/VBoxContainer"]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = SubResource("AtlasTexture_q2f2s")
+texture_pressed = SubResource("AtlasTexture_jfa8q")
+texture_hover = SubResource("AtlasTexture_tus4y")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("9_3pu02")
+
+[node name="LoginLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 90.0
+offset_right = 333.0
+offset_bottom = 168.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 65
+text = "LOGIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OurGoalLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 364.0
+offset_right = 336.0
+offset_bottom = 443.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 65
+text = "INFO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SignupLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 227.0
+offset_right = 334.0
+offset_bottom = 308.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.368, 0.46, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_vn56n")
+theme_override_font_sizes/font_size = 65
+text = "SIGNUP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsPanel" parent="." instance=ExtResource("11_dcuep")]
+
+[node name="SettingsButton" type="TextureButton" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 1200.0
+offset_top = 38.0
+offset_right = 1550.0
+offset_bottom = 388.0
+scale = Vector2(0.17, 0.17)
+texture_normal = SubResource("AtlasTexture_rahgt")
+texture_hover = SubResource("AtlasTexture_p8pob")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("11_3pu02")
+
+[connection signal="pressed" from="Panel/VBoxContainer/LoginButton" to="Panel/VBoxContainer/LoginButton" method="_on_login_button_startScreen_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/SignUpButton" to="Panel/VBoxContainer/SignUpButton" method="_on_signup_button_startScreen_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/InfoButton" to="Panel/VBoxContainer/InfoButton" method="_on_pressed"]
+[connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
