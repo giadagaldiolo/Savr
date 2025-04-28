@@ -5,9 +5,12 @@ class_name UIManager
 @export var recipe_list_label_path : NodePath
 @export var settings_panel_path    : NodePath
 @export var level_chars_path       : NodePath
+@export var score_label_path       : NodePath
 
 @onready var recipe_list_label = get_node(recipe_list_label_path) as Label
 @onready var settings_panel    = get_node(settings_panel_path)    as PopupPanel
+@onready var score_label = get_node(score_label_path) as Label
+
 
 
 var _current_recipes: Dictionary = {}
@@ -39,6 +42,9 @@ func _update_recipe_list() -> void:
 		else:
 			text += "☐ " + names + "\n"
 	recipe_list_label.text = text
+	
+func update_score(punti: int) -> void:
+	score_label.text = tr("Score:") + " %d" % punti
 
 # ————————————————————
 # Editor‐connected signals (no manual .connect() needed):

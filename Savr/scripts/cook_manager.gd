@@ -7,10 +7,13 @@ class_name CookManager
 @export var combining_distance : float    = 100.0 # radius to consider “in the pan”
 @export var food_scene         : PackedScene     # your Food.tscn
 
+
 var recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
 var pan          : Node2D
 var level_chars  : LevelCharacteristics
+var points: int = 0
+var completed_recipes: Array = []
 
 func _ready() -> void:
 	# Cache references
@@ -82,19 +85,48 @@ func _remove_inputs(group: Array) -> void:
 func _on_cook_button_pressed() -> void:
 	var group  = _get_foods_in_pan()
 	var recipe = _find_matching_recipe(group)
+	var ui = get_node(ui_path) as UIManager
+	
 	if recipe == null:
 		print("No valid recipe for:", group)
+		points -= 10
+		ui.update_score(points) 
 		return
 
 	# Now you have the RecipeResource, so:
 	var recipe_name = recipe.recipe_name
 
-	# 1) Mark it completed in the UI:
-	var ui = get_node(ui_path) as UIManager
+	# Mark it completed in the UI:
 	ui.mark_recipe_completed(recipe_name)
+	points += 10
+	
+	# controlla se ci sono ingredienti extra
+	var foods_in_pan = _get_foods_in_pan()
+	if foods_in_pan.size() > recipe.ingredients.size():
+		var extra = foods_in_pan.size() - recipe.ingredients.size()
+		points -= extra * 5
+
+	ui.update_score(points)
+
+	# aggiorna ricette completate
+	if not completed_recipes.has(recipe_name):
+		completed_recipes.append(recipe_name)
+
+	# vinci se tutte le required sono fatte
+	if completed_recipes.size() == level_chars.required_recipes.size():
+		_vittoria()
 
 	# 2) Spawn its outputs:
 	#_spawn_outputs(recipe.outputs, pan.global_position)
 
 	# 3) Remove the inputs:
 	#_remove_inputs(group)
+	
+	
+func _vittoria() -> void:
+	print("Hai completato il livello!") # o mostra popup
+	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
+	
+func _sconfitta() -> void:
+	print("Hai perso! Un ingrediente è scaduto.") # oppure mostra popup
+	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 

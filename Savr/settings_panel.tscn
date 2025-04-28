@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://bnkuwweqs787b"]
+[gd_scene load_steps=11 format=3 uid="uid://ch1eigr85sv3l"]
 
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="1_f21vk"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="2_ys8gc"]
@@ -49,8 +49,8 @@ disabled_texture = SubResource("AtlasTexture_aoodk")
 anchors_preset = -1
 anchor_right = 0.59
 anchor_bottom = 0.76
-offset_right = 20.5
-offset_bottom = 45.6
+offset_right = 58.0
+offset_bottom = 190.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20

@@ -1,13 +1,14 @@
-[gd_scene load_steps=32 format=3 uid="uid://cryogod68mtmc"]
+[gd_scene load_steps=31 format=3 uid="uid://cryogod68mtmc"]
 
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_6gwlt"]
 [ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_arkx4"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="2_6gwlt"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="2_c2nc4"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="3_noix2"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="5_bw3ef"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="6_07dy8"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="6_c2nc4"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="8_6gwlt"]
-[ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="8_igeo0"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_y71nm"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_6d4iq"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_7plwd"]
@@ -24,19 +25,11 @@
 [ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="25_a21j6"]
 [ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="26_3e3xw"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_i8kv5"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqv5m"]
 atlas = ExtResource("3_noix2")
-region = Rect2(629, 433, 425, 189)
+region = Rect2(173, 433, 425, 189)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ai3nx"]
-atlas = ExtResource("3_noix2")
-region = Rect2(1541, 433, 426, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_u068y"]
-atlas = ExtResource("3_noix2")
-region = Rect2(629, 433, 425, 189)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_phfsf"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_noix2"]
 atlas = ExtResource("3_noix2")
 region = Rect2(1541, 433, 426, 189)
 
@@ -58,47 +51,26 @@ region = Rect2(3706, 319, 182, 189)
 
 [node name="Game" type="Node2D"]
 
+[node name="Background" parent="." instance=ExtResource("1_6gwlt")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_top = -152.0
+offset_right = 1280.0
+offset_bottom = 872.0
+grow_horizontal = 1
+grow_vertical = 1
+expand_mode = 1
+
 [node name="CanvasLayer_UI" type="CanvasLayer" parent="."]
 script = ExtResource("1_arkx4")
 recipe_list_label_path = NodePath("RecipesListLabel")
 level_chars_path = NodePath("../GameManager/LevelCharateristics")
+score_label_path = NodePath("ScoreLabel")
 
 [node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("2_6gwlt")]
 
 [node name="Logo" parent="CanvasLayer_UI" instance=ExtResource("2_c2nc4")]
-
-[node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
-anchors_preset = -1
-anchor_left = -0.0265625
-anchor_top = 0.00972222
-anchor_right = -0.0265625
-anchor_bottom = 0.00972222
-offset_left = 860.0
-offset_top = 640.0
-offset_right = 1046.0
-offset_bottom = 703.0
-texture_normal = SubResource("AtlasTexture_i8kv5")
-texture_hover = SubResource("AtlasTexture_ai3nx")
-ignore_texture_size = true
-stretch_mode = 0
-metadata/_edit_use_anchors_ = true
-
-[node name="ResetPositionButton" type="TextureButton" parent="CanvasLayer_UI"]
-custom_minimum_size = Vector2(242, 65)
-anchors_preset = -1
-anchor_left = -0.414844
-anchor_top = -0.377778
-anchor_right = -0.414844
-anchor_bottom = -0.377778
-offset_left = 1448.0
-offset_top = 913.0
-offset_right = 1792.0
-offset_bottom = 983.0
-texture_normal = SubResource("AtlasTexture_u068y")
-texture_hover = SubResource("AtlasTexture_phfsf")
-ignore_texture_size = true
-stretch_mode = 0
-metadata/_edit_use_anchors_ = true
 
 [node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI"]
 anchors_preset = -1
@@ -113,22 +85,42 @@ offset_bottom = 912.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_bw3ef")
+theme_override_fonts/font = ExtResource("6_c2nc4")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
 metadata/_edit_use_anchors_ = true
 
+[node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
+offset_left = 858.0
+offset_top = 656.0
+offset_right = 1054.0
+offset_bottom = 715.0
+texture_normal = SubResource("AtlasTexture_jqv5m")
+texture_hover = SubResource("AtlasTexture_noix2")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ResetPositionButton" type="TextureButton" parent="CanvasLayer_UI"]
+offset_left = 1059.0
+offset_top = 658.0
+offset_right = 1274.0
+offset_bottom = 715.0
+texture_normal = SubResource("AtlasTexture_jqv5m")
+texture_hover = SubResource("AtlasTexture_noix2")
+ignore_texture_size = true
+stretch_mode = 0
+
 [node name="CookLabel" type="Label" parent="CanvasLayer_UI"]
 anchors_preset = -1
 anchor_left = -0.297656
-anchor_top = -0.366667
+anchor_top = -0.2125
 anchor_right = -0.297656
-anchor_bottom = -0.366667
-offset_left = 1239.0
-offset_top = 914.0
-offset_right = 1421.0
-offset_bottom = 972.0
-theme_override_colors/font_outline_color = Color(0.4305, 0.63, 0, 1)
+anchor_bottom = -0.2125
+offset_left = 1247.0
+offset_top = 806.0
+offset_right = 1429.0
+offset_bottom = 864.0
+theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5_bw3ef")
 theme_override_font_sizes/font_size = 40
@@ -139,15 +131,15 @@ metadata/_edit_use_anchors_ = true
 
 [node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI"]
 anchors_preset = -1
-anchor_left = -0.416406
-anchor_top = -0.379167
-anchor_right = -0.416406
-anchor_bottom = -0.379167
-offset_left = 1453.0
-offset_top = 915.0
-offset_right = 1788.0
-offset_bottom = 970.0
-theme_override_colors/font_outline_color = Color(0.431373, 0.631373, 0, 1)
+anchor_left = -0.307031
+anchor_top = -0.225
+anchor_right = -0.289063
+anchor_bottom = -0.225
+offset_left = 1456.0
+offset_top = 816.0
+offset_right = 1638.0
+offset_bottom = 874.0
+theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("5_bw3ef")
 theme_override_font_sizes/font_size = 25
@@ -216,12 +208,20 @@ ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("8_6gwlt")
 
+[node name="ScoreLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 217.0
+offset_top = 221.0
+offset_right = 891.0
+offset_bottom = 357.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_c2nc4")
+theme_override_font_sizes/font_size = 30
+
 [node name="worldSprites" type="Node2D" parent="."]
 
 [node name="background" type="Sprite2D" parent="worldSprites"]
 position = Vector2(1081.05, 202)
 scale = Vector2(1.117, 1.023)
-texture = ExtResource("8_igeo0")
 
 [node name="fridge" type="Sprite2D" parent="worldSprites"]
 position = Vector2(687, 565)
@@ -301,7 +301,6 @@ combining_distance = 200.0
 food_scene = ExtResource("13_b2isc")
 ui_path = NodePath("../../CanvasLayer_UI")
 
-[connection signal="pressed" from="CanvasLayer_UI/CookButton" to="CanvasLayer_UI" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="GameManager/CookManager" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/BackButton" to="CanvasLayer_UI/BackButton" method="_on_Back_button_level_pressed"]
