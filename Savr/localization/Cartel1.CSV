@@ -22,6 +22,10 @@ LEVEL_SELECT,LEVEL SELECT,SELEZIONA LIVELLO,
 CONTRIBUTORS,Contributors,Collaboratori,
 SUSTAINABILITY_IMPACT,Sustainability impact,Impatto sostenibile,
 TOOLS,Tools,Strumenti,
+YOU_WIN,You win!,Hai vinto!,
+YOU_LOST,You lost!,Hai perso!,
+MENU,MENU,MENU,
+RESTART,RESTART,RIPROVA,
 
 
 TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.

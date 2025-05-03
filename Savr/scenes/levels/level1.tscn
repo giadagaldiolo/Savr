@@ -1,4 +1,4 @@
-[gd_scene load_steps=31 format=3 uid="uid://cryogod68mtmc"]
+[gd_scene load_steps=35 format=3 uid="uid://cryogod68mtmc"]
 
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_6gwlt"]
 [ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_arkx4"]
@@ -12,7 +12,10 @@
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_y71nm"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_6d4iq"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_7plwd"]
+[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scenes/levels/win_panel.gd" id="11_vhxpm"]
 [ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_agrr7"]
+[ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/main_menu_button.tscn" id="12_arkx4"]
+[ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/restart_button.tscn" id="12_jqv5m"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="13_b2isc"]
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="14_qg8x4"]
 [ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="15_nm6kf"]
@@ -49,6 +52,9 @@ region = Rect2(3093, 319, 181, 189)
 atlas = ExtResource("3_noix2")
 region = Rect2(3706, 319, 182, 189)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhxpm"]
+bg_color = Color(1, 0.64, 0.28, 0.878431)
+
 [node name="Game" type="Node2D"]
 
 [node name="Background" parent="." instance=ExtResource("1_6gwlt")]
@@ -67,6 +73,7 @@ script = ExtResource("1_arkx4")
 recipe_list_label_path = NodePath("RecipesListLabel")
 level_chars_path = NodePath("../GameManager/LevelCharateristics")
 score_label_path = NodePath("ScoreLabel")
+end_game_popup_path = NodePath("EndGamePanel")
 
 [node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("2_6gwlt")]
 
@@ -217,6 +224,47 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("6_c2nc4")
 theme_override_font_sizes/font_size = 30
 
+[node name="EndGamePanel" type="PopupPanel" parent="CanvasLayer_UI"]
+initial_position = 1
+size = Vector2i(500, 300)
+visible = true
+min_size = Vector2i(500, 300)
+theme_override_styles/panel = SubResource("StyleBoxFlat_vhxpm")
+script = ExtResource("11_vhxpm")
+
+[node name="Control" type="Control" parent="CanvasLayer_UI/EndGamePanel"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 500.0
+offset_bottom = 300.0
+
+[node name="end_game_label" type="Label" parent="CanvasLayer_UI/EndGamePanel/Control"]
+layout_mode = 0
+offset_top = 12.0
+offset_right = 499.0
+offset_bottom = 63.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_07dy8")
+theme_override_font_sizes/font_size = 80
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer_UI/EndGamePanel/Control"]
+layout_mode = 0
+offset_top = 187.0
+offset_right = 500.0
+offset_bottom = 268.0
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="RestartButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_jqv5m")]
+layout_mode = 2
+
+[node name="MainMenuButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_arkx4")]
+layout_mode = 2
+
 [node name="worldSprites" type="Node2D" parent="."]
 
 [node name="background" type="Sprite2D" parent="worldSprites"]
@@ -305,3 +353,5 @@ ui_path = NodePath("../../CanvasLayer_UI")
 [connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/BackButton" to="CanvasLayer_UI/BackButton" method="_on_Back_button_level_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/SettingsButton" to="CanvasLayer_UI/SettingsButton" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer/RestartButton" to="CanvasLayer_UI/EndGamePanel" method="_on_restart_button_pressed"]
+[connection signal="pressed" from="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer/MainMenuButton" to="CanvasLayer_UI/EndGamePanel" method="_on_main_menu_button_pressed"]

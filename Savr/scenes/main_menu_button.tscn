@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://xyt7knpodw8o"]
+
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="1_ah3is"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="2_0v3bg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_025c5"]
+atlas = ExtResource("1_ah3is")
+region = Rect2(173, 433, 425, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bw3ef"]
+atlas = ExtResource("1_ah3is")
+region = Rect2(1541, 433, 426, 189)
+
+[node name="MainMenuButton" type="TextureButton"]
+custom_minimum_size = Vector2(200, 50)
+texture_normal = SubResource("AtlasTexture_025c5")
+texture_hover = SubResource("AtlasTexture_bw3ef")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 74.0
+theme_override_fonts/font = ExtResource("2_0v3bg")
+theme_override_font_sizes/font_size = 50
+text = "MENU"
+horizontal_alignment = 1
+vertical_alignment = 1
