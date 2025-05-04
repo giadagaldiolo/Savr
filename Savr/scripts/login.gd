@@ -7,7 +7,6 @@ var COLLECTION_ID = "67d2e5070024e43a4bb8"
 
 var http_request
 var pending_action = ""  # to know what request is pending
-var pending_data = {}  # to save temporary data
 var error_label : Label 
 
 func _ready():
@@ -49,37 +48,19 @@ func login_user(email, password):
 
 # Gestisce la risposta HTTP
 func _on_request_completed(result, response_code, headers, body):
-	# Converte il PackedByteArray in una stringa
 	var body_str = body.get_string_from_utf8()
-	
-	# Crea un'istanza di JSON per il parsing
 	var json = JSON.new()
 	var parse_result = json.parse(body_str)
 
 	if parse_result == OK:
 		var response = json.get_data()
-		print("Response Body: ", response) 
+		print("Risposta JSON:", response)
 		
-		if pending_action == "get_account":
-			Global.player_id = response.get("$id", "")
-			Global.username = response.get("name", "")
-			
-			print("Player ID:", Global.player_id)
-			print("Username:", Global.username)
-
+		if pending_action == "login" and (response_code == 201 or response_code == 200):
+			Global.player_id = response.get("userId", "")
+			print("Login riuscito. ID utente:", Global.player_id)
 			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 			return
-
-		if response_code == 201 or response_code == 200:
-			# Salva cookie della sessione
-			for header in headers:
-				if header.begins_with("Set-Cookie:"):
-					var cookie = header.replace("Set-Cookie: ", "").split(";")[0]
-					Global.session_cookie = cookie
-					break
-
-			# Richiedi informazioni sull’account (per ottenere player_id e username)
-			_get_account_info()
 
 		else:  # Errore
 			var error_code = response.get("type", "")
@@ -92,17 +73,6 @@ func _on_request_completed(result, response_code, headers, body):
 	else:
 		print("Error parsing JSON:", json.get_error_message())
 		show_error_message("Error parsing JSON:")
-
-func _get_account_info():
-	var url = APPWRITE_URL + "/account"
-	var headers = [
-		"X-Appwrite-Project: " + PROJECT_ID,
-		"Cookie: " + Global.session_cookie
-	]
-
-	pending_action = "get_account"
-	http_request.request(url, headers, HTTPClient.METHOD_GET)
-
 
 func find_error_type(error_code: String, response: Dictionary) -> String:
 	match error_code:
@@ -120,8 +90,8 @@ func find_error_type(error_code: String, response: Dictionary) -> String:
 
 # Funzione chiamata quando il bottone di login viene premuto
 func _on_login_button_pressed():
-	var email = $LoginPanel/VBoxContainer/EmailInput.text
-	var password = $LoginPanel/VBoxContainer/PasswordInput.text
+	var email = $LoginPanel/VBoxContainer/EmailInput.text.strip_edges()
+	var password = $LoginPanel/VBoxContainer/PasswordInput.text.strip_edges()
 	login_user(email, password)
 	
 func _on_SignUpPage_button_pressed():
