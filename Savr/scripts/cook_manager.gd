@@ -6,14 +6,15 @@ class_name CookManager
 @export var pan_path           : NodePath        # e.g. "World/PanArea"
 @export var combining_distance : float    = 100.0 # radius to consider “in the pan”
 @export var food_scene         : PackedScene     # your Food.tscn
-
+@export var ui_path   : NodePath
 
 var recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
 var pan          : Node2D
 var level_chars  : LevelCharacteristics
-var points: int = 0
+var points: int = 12
 var completed_recipes: Array = []
+var _score_per_recipe: float = 0
 
 func _ready() -> void:
 	# Cache references
@@ -22,6 +23,8 @@ func _ready() -> void:
 
 	# Pull in this level’s recipes
 	recipes = level_chars.recipes
+	
+	_score_per_recipe = 12.0 / level_chars.required_recipes.size()
 
 	# Gather all existing Food nodes
 	food_objects = get_tree().get_nodes_in_group("food")
@@ -80,7 +83,7 @@ func _remove_inputs(group: Array) -> void:
 			f.queue_free()
 			food_objects.erase(f)
 
-@export var ui_path   : NodePath
+
 
 func _on_cook_button_pressed() -> void:
 	var group  = _get_foods_in_pan()
@@ -89,7 +92,8 @@ func _on_cook_button_pressed() -> void:
 	
 	if recipe == null:
 		print("No valid recipe for:", group)
-		points -= 10
+		points -= 1
+		points = max(points, 0)
 		ui.update_score(points) 
 		return
 
@@ -98,14 +102,15 @@ func _on_cook_button_pressed() -> void:
 
 	# Mark it completed in the UI:
 	ui.mark_recipe_completed(recipe_name)
-	points += 10
+	points += _score_per_recipe
 	
 	# controlla se ci sono ingredienti extra
 	var foods_in_pan = _get_foods_in_pan()
 	if foods_in_pan.size() > recipe.ingredients.size():
 		var extra = foods_in_pan.size() - recipe.ingredients.size()
-		points -= extra * 5
+		points -= extra 
 
+	points = max(points, 0)
 	ui.update_score(points)
 
 	# aggiorna ricette completate
@@ -124,9 +129,8 @@ func _on_cook_button_pressed() -> void:
 	
 	
 func _vittoria() -> void:
-	print("Hai completato il livello!") # o mostra popup
+	save_highscore_if_needed()
 	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
 	
 func _sconfitta() -> void:
-	print("Hai perso! Un ingrediente è scaduto.") # oppure mostra popup
 	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 

@@ -60,9 +60,26 @@ func _on_request_completed(result, response_code, headers, body):
 		var response = json.get_data()
 		print("Response Body: ", response) 
 		
-		if response_code == 201 or response_code == 200: 
-			print("Response received:", response)
+		if pending_action == "get_account":
+			Global.player_id = response.get("$id", "")
+			Global.username = response.get("name", "")
+			
+			print("Player ID:", Global.player_id)
+			print("Username:", Global.username)
+
 			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
+			return
+
+		if response_code == 201 or response_code == 200:
+			# Salva cookie della sessione
+			for header in headers:
+				if header.begins_with("Set-Cookie:"):
+					var cookie = header.replace("Set-Cookie: ", "").split(";")[0]
+					Global.session_cookie = cookie
+					break
+
+			# Richiedi informazioni sull’account (per ottenere player_id e username)
+			_get_account_info()
 
 		else:  # Errore
 			var error_code = response.get("type", "")
@@ -75,6 +92,17 @@ func _on_request_completed(result, response_code, headers, body):
 	else:
 		print("Error parsing JSON:", json.get_error_message())
 		show_error_message("Error parsing JSON:")
+
+func _get_account_info():
+	var url = APPWRITE_URL + "/account"
+	var headers = [
+		"X-Appwrite-Project: " + PROJECT_ID,
+		"Cookie: " + Global.session_cookie
+	]
+
+	pending_action = "get_account"
+	http_request.request(url, headers, HTTPClient.METHOD_GET)
+
 
 func find_error_type(error_code: String, response: Dictionary) -> String:
 	match error_code:

@@ -69,6 +69,8 @@ layout_mode = 1
 
 [node name="HttpRequest" type="HTTPRequest" parent="."]
 
+[node name="HTTPRequestProgress" type="HTTPRequest" parent="."]
+
 [node name="SettingsPanel" parent="." instance=ExtResource("6_5kvab")]
 
 [node name="SignupPanel" type="TextureRect" parent="."]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=3 uid="uid://cryogod68mtmc"]
+[gd_scene load_steps=36 format=3 uid="uid://cryogod68mtmc"]
 
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_6gwlt"]
 [ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_arkx4"]
@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_y71nm"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_6d4iq"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_7plwd"]
-[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scenes/levels/win_panel.gd" id="11_vhxpm"]
+[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_vhxpm"]
 [ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_agrr7"]
 [ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/main_menu_button.tscn" id="12_arkx4"]
 [ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/restart_button.tscn" id="12_jqv5m"]
@@ -27,6 +27,7 @@
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="22_db1r7"]
 [ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="25_a21j6"]
 [ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="26_3e3xw"]
+[ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/PlayerProgressManager.gd" id="28_noix2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jqv5m"]
 atlas = ExtResource("3_noix2")
@@ -348,6 +349,11 @@ pan_path = NodePath("../../worldSprites/pan/center")
 combining_distance = 200.0
 food_scene = ExtResource("13_b2isc")
 ui_path = NodePath("../../CanvasLayer_UI")
+
+[node name="PlayerProgressManager" type="Node2D" parent="GameManager"]
+script = ExtResource("28_noix2")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="GameManager/PlayerProgressManager"]
 
 [connection signal="pressed" from="CanvasLayer_UI/CookButton" to="GameManager/CookManager" method="_on_cook_button_pressed"]
 [connection signal="pressed" from="CanvasLayer_UI/ResetPositionButton" to="GameManager/LevelCharateristics" method="_on_reset_position_button_pressed"]
