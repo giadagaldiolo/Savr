@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://dht6e0aldc43"]
 
-[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scenes/drag_manager.gd" id="1_rr4op"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="1_rr4op"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="2_hyubh"]
 [ext_resource type="Resource" uid="uid://dfer71nl3pnql" path="res://experiments/foods/cheese.tres" id="3_phmjd"]
 [ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="4_phmjd"]

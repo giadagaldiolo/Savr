@@ -1,4 +1,4 @@
-[gd_scene load_steps=33 format=3 uid="uid://c2rpp2v5ac7sf"]
+[gd_scene load_steps=32 format=3 uid="uid://c2rpp2v5ac7sf"]
 
 [ext_resource type="Script" uid="uid://onmxjhrcycft" path="res://scripts/gameManager.gd" id="1_w5qn1"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="2_130oc"]
@@ -6,14 +6,13 @@
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="3_e06ye"]
 [ext_resource type="PackedScene" uid="uid://d0nlqydh7yjqh" path="res://scenes/ingredient.tscn" id="3_f1cy3"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="4_t3kxh"]
-[ext_resource type="PackedScene" uid="uid://bo6s7vteuw2a5" path="res://scenes/en_it_button.tscn" id="5_dxn3v"]
+[ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/en_it_button.tscn" id="5_dxn3v"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="6_tm046"]
 [ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="8_bbk5w"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="10_i8kv5"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="12_gnai3"]
 [ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/progress_bar.gd" id="13_14jow"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="13_i8kv5"]
-[ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="14_i8kv5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="16_dxn3v"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="16_mvsps"]
 
@@ -157,7 +156,6 @@ texture_normal = SubResource("AtlasTexture_1ooyw")
 texture_hover = SubResource("AtlasTexture_msy1c")
 ignore_texture_size = true
 stretch_mode = 0
-script = ExtResource("14_i8kv5")
 
 [node name="SettingsButton" type="TextureButton" parent="GameManager"]
 offset_left = 1805.0

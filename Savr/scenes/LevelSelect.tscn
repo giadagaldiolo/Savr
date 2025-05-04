@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bll6vuqjeklqd" path="res://scripts/level_select.gd" id="1_fmuyb"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="2_6y6kj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="3_ibarm"]
-[ext_resource type="PackedScene" uid="uid://d35os5dxnhr67" path="res://scenes/grid_container.tscn" id="4_ibarm"]
+[ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/grid_container.tscn" id="4_ibarm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ibarm"]
 atlas = ExtResource("2_6y6kj")

@@ -52,8 +52,8 @@ func _update_recipe_list() -> void:
 			text += "☐ " + names + "\n"
 	recipe_list_label.text = text
 	
-func update_score(punti: int) -> void:
-	score_label.text = tr("Score:") + " %d" % punti
+func update_score(points: int) -> void:
+	score_label.text = tr("Score:") + " %d" % points
 
 func are_all_recipes_completed() -> bool:
 	for status in _current_recipes.values():

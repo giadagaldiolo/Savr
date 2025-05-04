@@ -1,12 +1,19 @@
 extends Area2D
 class_name Food
 
-@export var food_data: FoodResource
+
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
+
+@export var expiration_time: float = 15.0
+@export var food_data: FoodResource
 @export var square_size: Vector2 = Vector2(64, 64)  # The fixed size for the square
 @export var border_color: Color = Color(1, 0, 0)     # Red border
 @export var border_thickness: float = 0.0
+@export var cook_manager: Node
+@export var ui_manager: Node
+
+
 
 func _ready() -> void:
 	add_to_group("food")
@@ -30,7 +37,15 @@ func _ready() -> void:
 	# Trigger a redraw in the editor.
 	queue_redraw()
 	
+	var bar = $ProgressBar
+	bar.expiration_time = expiration_time
+	bar.connect("expired", Callable(self, "_on_food_expired"))
+	
 func _draw() -> void:
 	# Draw a square border (not filled) centered at the node's origin.
 	var rect = Rect2(-square_size * 0.5, square_size)
 	draw_rect(rect, border_color, false, border_thickness)
+
+func _on_food_expired():
+	ui_manager.show_lose_popup()
+	cook_manager._sconfitta()

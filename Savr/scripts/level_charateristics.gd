@@ -10,17 +10,25 @@ class_name LevelCharacteristics
 @export var fridge_spawn_container  : NodePath = "Fridge/SpawnPoints"
 @export var pantry_spawn_container  : NodePath = "Pantry/SpawnPoints"
 
+@export var ui_manager              : NodePath  
+@export var cook_manager            : NodePath
+
 # internal pools
 var _fridge_positions : Array[Vector2] = []
 var _pantry_positions : Array[Vector2] = []
 
 func _ready() -> void:
+	var ui_instance = get_node(ui_manager) as UIManager
+	var cook_instance = get_node(cook_manager) as CookManager
+	
 	# 1) spawn all foods at (0,0)
 	for res in initial_foods:
 		var inst = food_scene.instantiate()
 		inst.food_data = res
 		inst.position = Vector2.ZERO
 		add_child(inst)
+		inst.ui_manager = ui_instance
+		inst.cook_manager = cook_instance
 
 	# 2) immediately reset them into their correct spots
 	reset_food_positions()

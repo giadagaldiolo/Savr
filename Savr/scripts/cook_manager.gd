@@ -24,6 +24,7 @@ func _ready() -> void:
 	pan         = get_node(pan_path)         as Node2D
 	level_chars = get_node(level_chars_path) as LevelCharacteristics
 	player_progress_manager = get_node(player_progress_manager_path) as PlayerProgressManager
+	var ui = get_node(ui_path) as UIManager
 
 	# Pull in this level’s recipes
 	recipes = level_chars.recipes
@@ -32,6 +33,7 @@ func _ready() -> void:
 
 	# Gather all existing Food nodes
 	food_objects = get_tree().get_nodes_in_group("food")
+	ui.update_score(points) 
 
 
 
@@ -137,16 +139,20 @@ func _sconfitta() -> void:
 	
 
 func win():
-	# Check record
-	if points > Global.score[level_index]:
-		# Update global
+	var updated = false
+
+	# Controlla se hai fatto un nuovo record
+	if points >= Global.score[level_index]:
 		Global.score[level_index] = points
-		
-		# if record, update Appwrite
-		player_progress_manager.update_score_in_appwrite()
-	
-		# if next level exists, unlock next level
-		if level_index + 1 < Global.level_locked.size():
-			Global.level_locked[level_index + 1] = true
-			player_progress_manager.unlock_next_level_in_appwrite()
-		get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
+		updated = true
+
+	# Controlla se c'è un livello successivo da sbloccare
+	if level_index + 1 < Global.level_locked.size() and not Global.level_locked[level_index + 1]:
+		Global.level_locked[level_index + 1] = true
+		updated = true
+
+	# Se c'è stato un miglioramento, aggiorna Appwrite
+	if updated:
+		player_progress_manager.update_score_and_unlock_next_level()
+
+	get_tree().change_scene_to_file("res://path/to/startScreen.tscn")

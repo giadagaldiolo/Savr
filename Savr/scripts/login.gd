@@ -24,6 +24,7 @@ func _ready():
 		error_label.text = ""
 		error_label.visible = false
 		
+		
 func show_error_message(error_message: String):
 	if error_label:
 		error_label.text = error_message 

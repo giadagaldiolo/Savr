@@ -15,11 +15,14 @@ func _ready():
 func setup_level_box():
 	for grid in grid_container.get_children():
 		for box in grid.get_children():
+			var level_index = box.get_index() + grid.get_child_count() * grid.get_index()
 			var label = box.get_node("Label")
-			box.level_num = box.get_index() + 1 + grid.get_child_count() * grid.get_index()
-			label.text = str(box.get_index() + 1 + grid.get_child_count() * grid.get_index())
-			box.locked = false
-	grid_container.get_child(0).get_child(0).locked = false
+			
+			box.level_num = level_index + 1
+			label.text = str(level_index + 1)
+			
+			# Blocca o sblocca in base a Global.level_locked
+			box.locked = not (level_index < Global.level_locked.size() and Global.level_locked[level_index])
 	
 func connect_level_selected_to_level_box():
 	for grid in grid_container.get_children():

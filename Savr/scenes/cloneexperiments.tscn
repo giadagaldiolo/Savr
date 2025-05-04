@@ -1,15 +1,14 @@
-[gd_scene load_steps=39 format=3 uid="uid://c806noqk5y7fy"]
+[gd_scene load_steps=38 format=3 uid="uid://c806noqk5y7fy"]
 
-[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scenes/UIManager.gd" id="1_4flnb"]
+[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_4flnb"]
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="2_ermmt"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="3_4flnb"]
-[ext_resource type="Script" uid="uid://dnbqr1uy1r0jb" path="res://scripts/back_button_level.gd" id="4_pihfy"]
 [ext_resource type="Texture2D" uid="uid://ck4gicmg88h15" path="res://assets/background.png" id="5_c4hdr"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="6_3eref"]
 [ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="7_canmn"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="8_hoea8"]
-[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scenes/level_charateristics.gd" id="12_4flnb"]
-[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scenes/drag_manager.gd" id="12_ermmt"]
+[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_4flnb"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="12_ermmt"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="12_g8ovt"]
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="13_4flnb"]
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="13_qqbhg"]
@@ -22,7 +21,7 @@
 [ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://experiments/exp_scripts/RecipeResource.gd" id="18_g8ovt"]
 [ext_resource type="Resource" uid="uid://23un44pqv5fn" path="res://experiments/recipes/Omlette.tres" id="19_ydmes"]
 [ext_resource type="Resource" uid="uid://2ic4wu0cbuip" path="res://experiments/recipes/frenchToast.tres" id="20_rqfeg"]
-[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scenes/cook_manager.gd" id="23_vjyfx"]
+[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="23_vjyfx"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_odldw"]
 bg_color = Color(0.63, 0.63, 0.63, 1)
@@ -152,7 +151,6 @@ size_flags_vertical = 4
 texture_normal = SubResource("AtlasTexture_1ooyw")
 ignore_texture_size = true
 stretch_mode = 0
-script = ExtResource("4_pihfy")
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
 offset_left = 1237.0

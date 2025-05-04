@@ -228,7 +228,6 @@ theme_override_font_sizes/font_size = 30
 [node name="EndGamePanel" type="PopupPanel" parent="CanvasLayer_UI"]
 initial_position = 1
 size = Vector2i(500, 300)
-visible = true
 min_size = Vector2i(500, 300)
 theme_override_styles/panel = SubResource("StyleBoxFlat_vhxpm")
 script = ExtResource("11_vhxpm")
@@ -337,6 +336,8 @@ initial_foods = Array[ExtResource("14_qg8x4")]([ExtResource("15_nm6kf"), ExtReso
 required_recipes = Array[ExtResource("21_gr08b")]([ExtResource("19_db1r7"), ExtResource("20_6gwlt")])
 fridge_spawn_container = NodePath("../../worldSprites/fridge/spawnPoints")
 pantry_spawn_container = NodePath("../../worldSprites/shelf/spawnPoints")
+ui_manager = NodePath("../../CanvasLayer_UI")
+cook_manager = NodePath("../CookManager")
 
 [node name="DragManager" type="Node2D" parent="GameManager"]
 position = Vector2(345, 165)
