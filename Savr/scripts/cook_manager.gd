@@ -6,20 +6,24 @@ class_name CookManager
 @export var pan_path           : NodePath        # e.g. "World/PanArea"
 @export var combining_distance : float    = 100.0 # radius to consider “in the pan”
 @export var food_scene         : PackedScene     # your Food.tscn
-@export var ui_path   : NodePath
+@export var ui_path            : NodePath
+@export var level_index        : int = 0         # 0-> level 1
+@export var player_progress_manager_path : NodePath # Nodo PlayerProgressManager
 
 var recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
 var pan          : Node2D
 var level_chars  : LevelCharacteristics
-var points: int = 12
+var points: int = 0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
+var player_progress_manager : PlayerProgressManager
 
 func _ready() -> void:
 	# Cache references
 	pan         = get_node(pan_path)         as Node2D
 	level_chars = get_node(level_chars_path) as LevelCharacteristics
+	player_progress_manager = get_node(player_progress_manager_path) as PlayerProgressManager
 
 	# Pull in this level’s recipes
 	recipes = level_chars.recipes
@@ -119,7 +123,7 @@ func _on_cook_button_pressed() -> void:
 
 	# vinci se tutte le required sono fatte
 	if completed_recipes.size() == level_chars.required_recipes.size():
-		_vittoria()
+		win()
 
 	# 2) Spawn its outputs:
 	#_spawn_outputs(recipe.outputs, pan.global_position)
@@ -128,9 +132,21 @@ func _on_cook_button_pressed() -> void:
 	#_remove_inputs(group)
 	
 	
-func _vittoria() -> void:
-	save_highscore_if_needed()
-	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
-	
 func _sconfitta() -> void:
 	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
+	
+
+func win():
+	# Check record
+	if points > Global.score[level_index]:
+		# Update global
+		Global.score[level_index] = points
+		
+		# if record, update Appwrite
+		player_progress_manager.update_score_in_appwrite()
+	
+		# if next level exists, unlock next level
+		if level_index + 1 < Global.level_locked.size():
+			Global.level_locked[level_index + 1] = true
+			player_progress_manager.unlock_next_level_in_appwrite()
+		get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 

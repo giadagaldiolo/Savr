@@ -54,13 +54,22 @@ func _on_request_completed(result, response_code, headers, body):
 
 	if parse_result == OK:
 		var response = json.get_data()
-		print("Risposta JSON:", response)
 		
 		if pending_action == "login" and (response_code == 201 or response_code == 200):
 			Global.player_id = response.get("userId", "")
 			print("Login riuscito. ID utente:", Global.player_id)
-			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
+			
+			pending_action = "load_user_data"
+			load_user_data();
 			return
+			
+		elif pending_action == "load_user_data" and response_code == 200:
+			Global.score = response.get("score", [])
+			Global.level_locked = response.get("level_locked", [])
+			
+			print("Dati utente caricati:", Global.score, Global.level_locked)
+			
+			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 
 		else:  # Errore
 			var error_code = response.get("type", "")
@@ -88,6 +97,15 @@ func find_error_type(error_code: String, response: Dictionary) -> String:
 		_:
 			return ("ERROR_UNKNOWN")
 
+func load_user_data():
+	var url = APPWRITE_URL + "/databases/%s/collections/%s/documents/%s" % [DATABASE_ID, COLLECTION_ID, Global.player_id]
+	var headers = [
+		"X-Appwrite-Project: " + PROJECT_ID
+	]
+	
+	# Fai una richiesta GET per ottenere i dati dell'utente
+	http_request.request(url, headers, HTTPClient.METHOD_GET)
+	
 # Funzione chiamata quando il bottone di login viene premuto
 func _on_login_button_pressed():
 	var email = $LoginPanel/VBoxContainer/EmailInput.text.strip_edges()

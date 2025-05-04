@@ -12,8 +12,8 @@ class_name UIManager
 @onready var score_label = get_node(score_label_path) as Label
 @onready var end_game_popup = get_node(end_game_popup_path) as PopupPanel
 @onready var end_game_label = end_game_popup.get_node("Control/end_game_label") as Label
-@onready var restart_button = end_game_popup.get_node("Control/RestartButton") as Button
-@onready var main_menu_button = end_game_popup.get_node("Control/MainMenuButton") as Button
+@onready var restart_button = end_game_popup.get_node("Control/HBoxContainer/RestartButton") as Button
+@onready var main_menu_button = end_game_popup.get_node("Control/HBoxContainer/MainMenuButton") as Button
 
 
 

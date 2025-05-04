@@ -349,6 +349,7 @@ pan_path = NodePath("../../worldSprites/pan/center")
 combining_distance = 200.0
 food_scene = ExtResource("13_b2isc")
 ui_path = NodePath("../../CanvasLayer_UI")
+player_progress_manager_path = NodePath("../PlayerProgressManager")
 
 [node name="PlayerProgressManager" type="Node2D" parent="GameManager"]
 script = ExtResource("28_noix2")

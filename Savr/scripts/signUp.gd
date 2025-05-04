@@ -124,7 +124,7 @@ func create_progress(id):
 		"X-Appwrite-Key: " + API_KEY
 	]
 	var body = {
-		"documentId": "unique()",
+		"documentId": id,
 		"data": {
 			"id": id,
 			"level_locked": [true, false, false, false, false, false, false, false, false, false],
@@ -136,22 +136,6 @@ func create_progress(id):
 	if err != OK:
 		print("Errore nella richiesta:", err)
 	
-	
-func update_progress(document_id, new_score_array):
-	var url = "%s/databases/%s/collections/%s/documents" % [APPWRITE_URL, DATABASE_ID, COLLECTION_ID]
-	var headers = [
-		"Content-Type: application/json",
-		"X-Appwrite-Project: " + PROJECT_ID,
-		"X-Appwrite-Key: " + API_KEY
-	]
-	var body = JSON.stringify({
- 		"data": {
-			"score": new_score_array
-		}
-	})
-	http_request.request(url, headers, HTTPClient.METHOD_PATCH, body)
-	pending_action = "update_progress"
-
 
 
 # Funzione chiamata quando il bottone di registrazione viene premuto
