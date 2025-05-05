@@ -17,6 +17,7 @@ class_name Food
 
 func _ready() -> void:
 	add_to_group("food")
+	
 	# 1) Assign the sprite texture from the resource:
 	if food_data and food_data.texture:
 		sprite.texture = food_data.texture
@@ -33,14 +34,20 @@ func _ready() -> void:
 		var shape := collision_shape.shape as RectangleShape2D
 		# extents is half the total size
 		shape.extents = square_size * 0.5
+		
+	queue_redraw()  # Trigger a redraw in the editor.
 	
-	# Trigger a redraw in the editor.
-	queue_redraw()
-	
-	var bar = $ProgressBar
-	bar.expiration_time = expiration_time
-	bar.connect("expired", Callable(self, "_on_food_expired"))
-	bar.add_to_group("food_timer")
+	# SOLO se è nel frigo, attiva la barra
+	if food_data.spawn_location == FoodResource.SpawnLocation.FRIDGE:
+		var bar = $ProgressBar
+		bar.expiration_time = expiration_time
+		bar.visible = true
+		bar.connect("expired", Callable(self, "_on_food_expired"))
+		bar.add_to_group("food_timer")
+	else:
+		$ProgressBar.visible = false
+		
+
 	
 func _draw() -> void:
 	# Draw a square border (not filled) centered at the node's origin.

@@ -14,7 +14,7 @@ var recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
 var pan          : Node2D
 var level_chars  : LevelCharacteristics
-var points: int = 0
+var points: int = 0.0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
 var player_progress_manager : PlayerProgressManager

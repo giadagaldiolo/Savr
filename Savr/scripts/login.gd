@@ -48,7 +48,7 @@ func login_user(email, password):
 	http_request.request(url, headers, HTTPClient.METHOD_POST, body)
 
 # Gestisce la risposta HTTP
-func _on_request_completed(result, response_code, headers, body):
+func _on_request_completed(_result, response_code, _headers, body):
 	var body_str = body.get_string_from_utf8()
 	var json = JSON.new()
 	var parse_result = json.parse(body_str)

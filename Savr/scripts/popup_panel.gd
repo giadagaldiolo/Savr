@@ -30,7 +30,7 @@ func update_music_button():
 		music_button.texture_normal = disabled_texture 
 
 
-func _on_en_it_toggled(toggled_on: bool) -> void:
+func _on_en_it_toggled(_toggled_on: bool) -> void:
 	LanguageManager.toggle_language()
 	apply_saved_language()	
 
@@ -40,6 +40,6 @@ func _on_sound_effects_button_pressed():
 	print("Effetti sonori attivati:", sound_effects_enabled)
 
 
-func _on_background_music_toggled(toggled_on: bool) -> void:
+func _on_background_music_toggled(_toggled_on: bool) -> void:
 	GlobalAudioStreamPlayer.toggle_music()
 	update_music_button() 

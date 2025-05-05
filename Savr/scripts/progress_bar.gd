@@ -8,7 +8,7 @@ var start_color = Color(0, 1, 0)  # green
 var end_color   = Color(1, 0, 0)  # red
 
 var style_box := StyleBoxFlat.new()
-var expiration_time
+var expiration_time := 1.0         # default
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
