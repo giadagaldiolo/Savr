@@ -7,28 +7,25 @@ class_name CookManager
 @export var combining_distance : float    = 100.0 # radius to consider “in the pan”
 @export var food_scene         : PackedScene     # your Food.tscn
 @export var ui_path            : NodePath
-@export var level_index        : int = 0         # 0-> level 1
 @export var player_progress_manager_path : NodePath # Nodo PlayerProgressManager
+
+@onready var pan = get_node(pan_path) as Node2D
+@onready var level_chars = get_node(level_chars_path) as LevelCharacteristics
+@onready var player_progress_manager = get_node(player_progress_manager_path) as PlayerProgressManager
+@onready var ui = get_node(ui_path) as UIManager
 
 var recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
-var pan          : Node2D
-var level_chars  : LevelCharacteristics
 var points: int = 0.0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
-var player_progress_manager : PlayerProgressManager
+var level_index = 0
 
 func _ready() -> void:
-	# Cache references
-	pan         = get_node(pan_path)         as Node2D
-	level_chars = get_node(level_chars_path) as LevelCharacteristics
-	player_progress_manager = get_node(player_progress_manager_path) as PlayerProgressManager
-	var ui = get_node(ui_path) as UIManager
 
 	# Pull in this level’s recipes
 	recipes = level_chars.recipes
-	
+	level_index = level_chars.level_index
 	_score_per_recipe = 12.0 / level_chars.required_recipes.size()
 
 	# Gather all existing Food nodes

@@ -1,5 +1,6 @@
 extends Node
 
+signal language_changed
 var current_language: String = "en"
 
 func _ready():
@@ -12,3 +13,4 @@ func toggle_language():
 		current_language = "en"
 
 	TranslationServer.set_locale(current_language)
+	emit_signal("language_changed")

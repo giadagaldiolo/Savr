@@ -26,6 +26,9 @@ YOU_WIN,You win!,Hai vinto!,
 YOU_LOST,You lost!,Hai perso!,
 MENU,MENU,MENU,
 RESTART,RESTART,RIPROVA,
+CURRENT_SCORE,Your current score: ,Punteggio attuale: ,
+RECIPES_TO_MAKE,Recipes to make: ,Ricette: ,
+RECORD_POINTS,Record: ,Record: ,
 
 
 TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.

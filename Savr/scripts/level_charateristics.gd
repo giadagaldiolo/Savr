@@ -6,6 +6,7 @@ class_name LevelCharacteristics
 @export var initial_foods           : Array[FoodResource]  = []
 @export var recipes                 : Array[RecipeResource] = []
 @export var required_recipes        : Array[RecipeResource] = []  # only those needed to finish
+@export var level_index             : int = 0         # 0-> level 1
 
 @export var fridge_spawn_container  : NodePath = "Fridge/SpawnPoints"
 @export var pantry_spawn_container  : NodePath = "Pantry/SpawnPoints"

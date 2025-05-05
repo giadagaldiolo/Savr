@@ -7,23 +7,37 @@ class_name UIManager
 @export var level_chars_path       : NodePath
 @export var score_label_path       : NodePath
 @export var end_game_popup_path    : NodePath
+@export var record_score_label_path : NodePath
 
 @onready var recipe_list_label = get_node(recipe_list_label_path) as Label
 @onready var score_label = get_node(score_label_path) as Label
+@onready var record_score_label = get_node(record_score_label_path) as Label
 @onready var end_game_popup = get_node(end_game_popup_path) as PopupPanel
 @onready var end_game_label = end_game_popup.get_node("Control/end_game_label") as Label
 @onready var restart_button = end_game_popup.get_node("Control/HBoxContainer/RestartButton") as Button
 @onready var main_menu_button = end_game_popup.get_node("Control/HBoxContainer/MainMenuButton") as Button
+@onready var lvl = get_node(level_chars_path) as LevelCharacteristics
 
-
+var levelPoints = 0.0 # per la traduzione
 
 var _current_recipes: Dictionary = {}
 # Holds the current “discovered” state for each recipe.
 func _ready() -> void:
-	# Build the to‑do list from the level data
-	var lvl = get_node(level_chars_path) as LevelCharacteristics
+	var lang_manager = get_node("/root/LanguageManager")  # percorso corretto
+	if lang_manager:
+		lang_manager.connect("language_changed", Callable(self, "update_texts"))
+	update_texts()
+	
 	_initialize_required(lvl.required_recipes)
 	end_game_popup.hide()
+	show_record_score()
+	
+
+func update_texts() -> void:
+	show_record_score()
+	_update_recipe_list()
+	update_score(levelPoints)
+	
 
 # INTERNAL: Populate the dictionary from an Array of RecipeResource
 func _initialize_required(required: Array) -> void:
@@ -32,6 +46,9 @@ func _initialize_required(required: Array) -> void:
 		_current_recipes[recipe.recipe_name] = false
 	_update_recipe_list()
 
+func show_record_score() -> void:
+	record_score_label.text = tr("RECORD_POINTS") + " %d" % Global.score[lvl.level_index]
+	
 # PUBLIC: call this when you successfully cook one
 func mark_recipe_completed(nameStr: String) -> void:
 	if _current_recipes.has(nameStr):
@@ -44,7 +61,7 @@ func mark_recipe_completed(nameStr: String) -> void:
 
 # Re‐draws the checklist based on _current_recipes
 func _update_recipe_list() -> void:
-	var text = tr("Recipes to make:") + "\n\n" #TODO: add localization
+	var text = tr("RECIPES_TO_MAKE") + "\n\n" 
 	for names in _current_recipes.keys():
 		if _current_recipes[names]:
 			text += "✓ " + names + "\n"
@@ -53,7 +70,8 @@ func _update_recipe_list() -> void:
 	recipe_list_label.text = text
 	
 func update_score(points: int) -> void:
-	score_label.text = tr("Score:") + " %d" % points
+	levelPoints = points
+	score_label.text = tr("CURRENT_SCORE") + " %d" % points
 
 func are_all_recipes_completed() -> bool:
 	for status in _current_recipes.values():
