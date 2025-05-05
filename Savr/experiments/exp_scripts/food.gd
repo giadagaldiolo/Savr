@@ -40,6 +40,7 @@ func _ready() -> void:
 	var bar = $ProgressBar
 	bar.expiration_time = expiration_time
 	bar.connect("expired", Callable(self, "_on_food_expired"))
+	bar.add_to_group("food_timer")
 	
 func _draw() -> void:
 	# Draw a square border (not filled) centered at the node's origin.

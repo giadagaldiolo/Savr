@@ -139,6 +139,9 @@ func _sconfitta() -> void:
 	
 
 func win():
+	for bar in get_tree().get_nodes_in_group("food_timer"):
+		bar.set_process(false)
+		
 	var updated = false
 
 	# Controlla se hai fatto un nuovo record
