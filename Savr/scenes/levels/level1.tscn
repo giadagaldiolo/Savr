@@ -10,7 +10,6 @@
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="6_c2nc4"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="8_6gwlt"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_y71nm"]
-[ext_resource type="Texture2D" uid="uid://dxnim00bsxgta" path="res://assets/pan.png" id="10_6d4iq"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_7plwd"]
 [ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_vhxpm"]
 [ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_agrr7"]
@@ -19,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="13_b2isc"]
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://experiments/exp_scripts/FoodResource.gd" id="14_qg8x4"]
 [ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://experiments/foods/egg.tres" id="15_nm6kf"]
+[ext_resource type="Texture2D" uid="uid://ch8mjylyn6bdt" path="res://assets/pan (1).png" id="15_noix2"]
 [ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://experiments/foods/milk.tres" id="16_88m6t"]
 [ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://experiments/foods/flour.tres" id="18_p5q6g"]
 [ext_resource type="Resource" uid="uid://dfclacsn2welb" path="res://experiments/recipes/pasta.tres" id="19_db1r7"]
@@ -272,60 +272,69 @@ position = Vector2(1081.05, 202)
 scale = Vector2(1.117, 1.023)
 
 [node name="fridge" type="Sprite2D" parent="worldSprites"]
-position = Vector2(687, 565)
-scale = Vector2(0.0711667, 0.0715713)
+position = Vector2(695, 495)
+scale = Vector2(0.589844, 0.613281)
 texture = ExtResource("9_y71nm")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/fridge"]
 position = Vector2(252.427, 783.479)
 
 [node name="Marker2D" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-1533.98, -1746.45)
+position = Vector2(-395, -925)
 
 [node name="Marker2D2" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-796.117, -1746.45)
+position = Vector2(-300, -925)
 
 [node name="Marker2D3" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-97.0872, -1727.05)
+position = Vector2(-205, -925)
 
 [node name="Marker2D4" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-1475.73, -795.607)
+position = Vector2(-395, -639)
 
 [node name="Marker2D5" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-776.699, -768.925)
+position = Vector2(-300, -639)
 
 [node name="Marker2D6" type="Marker2D" parent="worldSprites/fridge/spawnPoints"]
-position = Vector2(-116.505, -785.904)
+position = Vector2(-205, -639)
 
 [node name="pan" type="Sprite2D" parent="worldSprites"]
-position = Vector2(1076.69, 535.375)
-scale = Vector2(0.410767, 0.38208)
-texture = ExtResource("10_6d4iq")
+position = Vector2(1066, 470)
+scale = Vector2(0.792969, 0.699219)
+texture = ExtResource("15_noix2")
 
 [node name="center" type="Marker2D" parent="worldSprites/pan"]
-position = Vector2(-182.327, -13.932)
+position = Vector2(-80.7093, 75.7989)
 
 [node name="shelf" type="Sprite2D" parent="worldSprites"]
-position = Vector2(409, 551)
-scale = Vector2(0.0974424, 0.121803)
+position = Vector2(404.5, 495)
+scale = Vector2(0.494141, 0.601563)
 texture = ExtResource("11_7plwd")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/shelf"]
 
 [node name="Marker2D11" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
-position = Vector2(-864.077, -483.463)
+position = Vector2(-145, 83)
 
 [node name="Marker2D7" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
-position = Vector2(-390.506, -489.09)
+position = Vector2(-145, -115)
 
 [node name="Marker2D8" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
-position = Vector2(37.2364, -472.207)
+position = Vector2(-50, -115)
 
 [node name="Marker2D9" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
-position = Vector2(434.426, -466.579)
+position = Vector2(45, -115)
 
 [node name="Marker2D10" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
-position = Vector2(877.444, -472.207)
+position = Vector2(140, -115)
+
+[node name="Marker2D12" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(140, 83)
+
+[node name="Marker2D13" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(45, 83)
+
+[node name="Marker2D14" type="Marker2D" parent="worldSprites/shelf/spawnPoints"]
+position = Vector2(-50, 83)
 
 [node name="GameManager" type="Node2D" parent="."]
 
