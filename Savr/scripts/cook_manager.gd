@@ -21,6 +21,7 @@ var completed_recipes: Array = []
 var _score_per_recipe: float = 0
 var level_index = 0
 
+
 func _ready() -> void:
 
 	# Pull in this level’s recipes
@@ -91,13 +92,12 @@ func _remove_inputs(group: Array) -> void:
 func _on_cook_button_pressed() -> void:
 	var group  = _get_foods_in_pan()
 	var recipe = _find_matching_recipe(group)
-	var ui = get_node(ui_path) as UIManager
-	
+	print(recipe)
 	if recipe == null:
-		print("No valid recipe for:", group)
-		points -= 1
-		points = max(points, 0)
+		points -= 1.0
+		points = max(points, 0.0)
 		ui.update_score(points) 
+		ui.update_feedback_label(tr("NO_VALID_RECIPE"))
 		return
 
 	# Now you have the RecipeResource, so:
@@ -106,16 +106,18 @@ func _on_cook_button_pressed() -> void:
 	# Mark it completed in the UI:
 	ui.mark_recipe_completed(recipe_name)
 	points += _score_per_recipe
+	ui.update_feedback_label("%s %d %s" % [tr("VALID_RECIPE"), _score_per_recipe, tr("POINTS")])
 	
 	# controlla se ci sono ingredienti extra
 	var foods_in_pan = _get_foods_in_pan()
 	if foods_in_pan.size() > recipe.ingredients.size():
 		var extra = foods_in_pan.size() - recipe.ingredients.size()
 		points -= extra 
+		ui.update_feedback_label(tr("TOO_MANY_INGREDIENDS"))
 
 	points = max(points, 0)
 	ui.update_score(points)
-
+   
 	# aggiorna ricette completate
 	if not completed_recipes.has(recipe_name):
 		completed_recipes.append(recipe_name)
@@ -131,8 +133,6 @@ func _on_cook_button_pressed() -> void:
 	#_remove_inputs(group)
 	
 	
-func _sconfitta() -> void:
-	get_tree().change_scene_to_file("res://path/to/startScreen.tscn") 
 	
 
 func win():
@@ -154,5 +154,3 @@ func win():
 	# Se c'è stato un miglioramento, aggiorna Appwrite
 	if updated:
 		player_progress_manager.update_score_and_unlock_next_level()
-
-	get_tree().change_scene_to_file("res://path/to/startScreen.tscn")

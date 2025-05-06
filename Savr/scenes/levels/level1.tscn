@@ -75,6 +75,7 @@ level_chars_path = NodePath("../GameManager/LevelCharateristics")
 score_label_path = NodePath("ScoreLabel")
 end_game_popup_path = NodePath("EndGamePanel")
 record_score_label_path = NodePath("RecordScoreLabel")
+feedback_label_path = NodePath("ScrollContainer/FeedbackLabel")
 
 [node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("2_6gwlt")]
 
@@ -121,7 +122,7 @@ stretch_mode = 0
 [node name="CookLabel" type="Label" parent="CanvasLayer_UI"]
 anchors_preset = -1
 anchor_left = -0.297656
-anchor_top = -0.2
+anchor_top = -0.2125
 anchor_right = -0.297656
 anchor_bottom = -0.2125
 offset_left = 1247.0
@@ -140,7 +141,7 @@ metadata/_edit_use_anchors_ = true
 [node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI"]
 anchors_preset = -1
 anchor_left = -0.307031
-anchor_top = -0.216667
+anchor_top = -0.222222
 anchor_right = -0.289063
 anchor_bottom = -0.222222
 offset_left = 1456.0
@@ -273,6 +274,18 @@ layout_mode = 2
 
 [node name="MainMenuButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_arkx4")]
 layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer_UI"]
+offset_left = 647.0
+offset_top = 198.0
+offset_right = 1067.0
+offset_bottom = 312.0
+
+[node name="FeedbackLabel" type="Label" parent="CanvasLayer_UI/ScrollContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_c2nc4")
+theme_override_font_sizes/font_size = 30
 
 [node name="worldSprites" type="Node2D" parent="."]
 

@@ -8,10 +8,12 @@ class_name UIManager
 @export var score_label_path       : NodePath
 @export var end_game_popup_path    : NodePath
 @export var record_score_label_path : NodePath
+@export var feedback_label_path    : NodePath
 
 @onready var recipe_list_label = get_node(recipe_list_label_path) as Label
 @onready var score_label = get_node(score_label_path) as Label
 @onready var record_score_label = get_node(record_score_label_path) as Label
+@onready var feedback_label = get_node(feedback_label_path) as Label
 @onready var end_game_popup = get_node(end_game_popup_path) as PopupPanel
 @onready var end_game_label = end_game_popup.get_node("Control/end_game_label") as Label
 @onready var restart_button = end_game_popup.get_node("Control/HBoxContainer/RestartButton") as Button
@@ -48,6 +50,9 @@ func _initialize_required(required: Array) -> void:
 
 func show_record_score() -> void:
 	record_score_label.text = tr("RECORD_POINTS") + " %d" % Global.score[lvl.level_index]
+	
+func update_feedback_label(message: String) -> void:
+	feedback_label.text += message + "\n"
 	
 # PUBLIC: call this when you successfully cook one
 func mark_recipe_completed(nameStr: String) -> void:
