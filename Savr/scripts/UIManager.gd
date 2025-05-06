@@ -21,6 +21,7 @@ class_name UIManager
 @onready var lvl = get_node(level_chars_path) as LevelCharacteristics
 
 var levelPoints = 0.0 # per la traduzione
+var labelTextRecipes = "" # per la traduzione
 
 var _current_recipes: Dictionary = {}
 # Holds the current “discovered” state for each recipe.
@@ -39,6 +40,7 @@ func update_texts() -> void:
 	show_record_score()
 	_update_recipe_list()
 	update_score(levelPoints)
+	update_language_recipe_list_label()
 	
 
 # INTERNAL: Populate the dictionary from an Array of RecipeResource
@@ -68,11 +70,16 @@ func mark_recipe_completed(nameStr: String) -> void:
 func _update_recipe_list() -> void:
 	var text = tr("RECIPES_TO_MAKE") + "\n\n" 
 	for names in _current_recipes.keys():
+		var name_translated = tr(names) 
 		if _current_recipes[names]:
-			text += "✓ " + names + "\n"
+			text += "✓ " + name_translated + "\n"
 		else:
-			text += "☐ " + names + "\n"
+			text += "☐ " + name_translated + "\n"
 	recipe_list_label.text = text
+	labelTextRecipes = text
+	
+func update_language_recipe_list_label() -> void:
+	recipe_list_label.text = labelTextRecipes
 	
 func update_score(points: int) -> void:
 	levelPoints = points

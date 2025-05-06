@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("2_x65jx")
-recipe_name = "Omlette"
+recipe_name = "OMELETTE"
 ingredients = Array[ExtResource("1_nfwso")]([ExtResource("2_jrfss"), ExtResource("3_r2c4n")])
 outputs = Array[ExtResource("1_nfwso")]([ExtResource("4_pmje2")])
 metadata/_custom_type_script = "uid://bt5glruuytk4l"
