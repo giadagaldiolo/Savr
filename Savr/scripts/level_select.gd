@@ -31,8 +31,10 @@ func connect_level_selected_to_level_box():
 	
 func change_to_scene(level_num: int):
 	var next_level: String = "res://level" + str(level_num) + ".tscn"
-	 # if FileAccess.file_exists(next_level): get_tree().change_scene_to_file(next_level)
-	get_tree().change_scene_to_file("res://scenes/level1.tscn")
+	if FileAccess.file_exists(next_level):
+		get_tree().change_scene_to_file(next_level)
+	else:
+		printerr("Level file not found: ", next_level)
 	
 	
 func _on_back_button_pressed() -> void:

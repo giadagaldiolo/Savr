@@ -1,6 +1,5 @@
 extends Control
 
-signal level_selected
 @onready var grid_container = %Gridcontainer
 
 var num_grids = 1
@@ -18,13 +17,14 @@ func setup_level_box():
 		for box in grid.get_children():
 			var label = box.get_node("Label")
 			var num = box.get_index() + 1 + grid.get_child_count() * grid.get_index()
+			var level_index = num -1
+			
 			box.level_num = num
 			label.text = str(num)
-			if num < 11:
-				box.locked = false
-			else: 
-				box.locked = true
-	grid_container.get_child(0).get_child(0).locked = false
+			
+	
+			# Blocca o sblocca in base a Global.level_locked
+			box.locked = not (level_index < Global.level_locked.size() and Global.level_locked[level_index])
 	
 func connect_level_selected_to_level_box():
 	for grid in grid_container.get_children():
@@ -33,8 +33,10 @@ func connect_level_selected_to_level_box():
 	
 func change_to_scene(level_num: int):
 	var next_level: String = "res://scenes/levels/level" + str(level_num) + ".tscn"
-	 # if FileAccess.file_exists(next_level): get_tree().change_scene_to_file(next_level)
-	get_tree().change_scene_to_file(next_level)
+	if FileAccess.file_exists(next_level):
+		get_tree().change_scene_to_file(next_level)
+	else:
+		printerr("Level file not found: ", next_level)
 	
 	
 func _on_back_button_pressed() -> void:
