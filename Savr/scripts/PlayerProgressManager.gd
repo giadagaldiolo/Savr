@@ -36,11 +36,11 @@ func update_score_and_unlock_next_level():
 	var body = JSON.stringify({
 		"data": {
 			"score": Global.score,
-			"level_locked": Global.level_locked
+			"level_locked": Global.level_locked,
+			"discovered_recipes": Global.discovered_recipes
 		}
 	})
 
-	print("Body inviato: ", body)
 	http_request.request(url, headers, HTTPClient.METHOD_PATCH, body)
 
 

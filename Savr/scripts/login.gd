@@ -67,8 +67,9 @@ func _on_request_completed(_result, response_code, _headers, body):
 		elif pending_action == "load_user_data" and response_code == 200:
 			Global.score = response.get("score", [])
 			Global.level_locked = response.get("level_locked", [])
+			Global.discovered_recipes = response.get("discovered_recipes", [])
 			
-			print("Dati utente caricati:", Global.score, Global.level_locked)
+			print("Dati utente caricati:", Global.score, Global.level_locked, Global.discovered_recipes)
 			
 			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 

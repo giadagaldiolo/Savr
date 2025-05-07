@@ -54,3 +54,7 @@ func animateGridPosition(finalValue):
 	var tween = create_tween()
 	tween.set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tween.tween_property(grid_container, "position:x", finalValue, 0.5)
+
+
+func _on_book_recipe_button_pressed() -> void:
+	SceneTransition.change_scene("res://scenes/dictionary.tscn", "dissolve")

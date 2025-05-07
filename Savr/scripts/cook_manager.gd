@@ -127,20 +127,25 @@ func _on_cook_button_pressed() -> void:
 		win()
 
 func lose():
+	for recipe_name in completed_recipes:
+		if not Global.discovered_recipes.has(recipe_name):
+			Global.discovered_recipes.append(recipe_name) 
+			
 	var updated = false
-
 	# Controlla se hai fatto un nuovo record
 	if points >= Global.score[level_index]:
 		Global.score[level_index] = points
-		updated = true
-	
-	if updated:
 		player_progress_manager.update_score_and_unlock_next_level()
 
 func win():
+	#stop Timer
 	for bar in get_tree().get_nodes_in_group("food_timer"):
 		bar.set_process(false)
-		
+	
+	# update dictionary
+	for recipe_name in completed_recipes:
+		if not Global.discovered_recipes.has(recipe_name):
+			Global.discovered_recipes.append(recipe_name) 
 	var updated = false
 
 	# Controlla se hai fatto un nuovo record

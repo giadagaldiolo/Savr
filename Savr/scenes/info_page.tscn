@@ -51,7 +51,7 @@ script = ExtResource("1_m2mjk")
 [node name="Background" parent="." instance=ExtResource("2_rl7aq")]
 layout_mode = 1
 
-[node name="Logo" parent="Background" instance=ExtResource("3_731gv")]
+[node name="Logo" parent="." instance=ExtResource("3_731gv")]
 layout_mode = 1
 
 [node name="SettingsPanel" parent="." instance=ExtResource("4_731gv")]
