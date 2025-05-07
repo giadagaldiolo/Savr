@@ -126,14 +126,16 @@ func _on_cook_button_pressed() -> void:
 	if completed_recipes.size() == level_chars.required_recipes.size():
 		win()
 
-	# 2) Spawn its outputs:
-	#_spawn_outputs(recipe.outputs, pan.global_position)
+func lose():
+	var updated = false
 
-	# 3) Remove the inputs:
-	#_remove_inputs(group)
+	# Controlla se hai fatto un nuovo record
+	if points >= Global.score[level_index]:
+		Global.score[level_index] = points
+		updated = true
 	
-	
-	
+	if updated:
+		player_progress_manager.update_score_and_unlock_next_level()
 
 func win():
 	for bar in get_tree().get_nodes_in_group("food_timer"):

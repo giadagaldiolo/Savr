@@ -56,3 +56,4 @@ func _draw() -> void:
 
 func _on_food_expired():
 	ui_manager.show_lose_popup()
+	cook_manager.lose()

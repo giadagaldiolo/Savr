@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=3 uid="uid://cryogod68mtmc"]
+[gd_scene load_steps=37 format=3 uid="uid://cryogod68mtmc"]
 
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_6gwlt"]
 [ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="1_arkx4"]
@@ -9,6 +9,7 @@
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="6_c2nc4"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="8_6gwlt"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="9_y71nm"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="10_noix2"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="11_7plwd"]
 [ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_vhxpm"]
 [ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="12_agrr7"]
@@ -52,8 +53,13 @@ region = Rect2(3093, 319, 181, 189)
 atlas = ExtResource("3_noix2")
 region = Rect2(3706, 319, 182, 189)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhxpm"]
-bg_color = Color(1, 0.64, 0.28, 0.878431)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_025c5"]
+texture = ExtResource("10_noix2")
+region_rect = Rect2(1001, 2026, 769, 619)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_025c5"]
+atlas = ExtResource("10_noix2")
+region = Rect2(2872, 4238, 300, 108)
 
 [node name="Game" type="Node2D"]
 
@@ -236,37 +242,39 @@ theme_override_fonts/font = ExtResource("6_c2nc4")
 theme_override_font_sizes/font_size = 30
 
 [node name="EndGamePanel" type="PopupPanel" parent="CanvasLayer_UI"]
-initial_position = 1
-size = Vector2i(500, 300)
+position = Vector2i(390, 200)
+size = Vector2i(500, 400)
+visible = true
 min_size = Vector2i(500, 300)
-theme_override_styles/panel = SubResource("StyleBoxFlat_vhxpm")
+theme_override_styles/panel = SubResource("StyleBoxTexture_025c5")
 script = ExtResource("11_vhxpm")
 
 [node name="Control" type="Control" parent="CanvasLayer_UI/EndGamePanel"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 500.0
-offset_bottom = 300.0
+offset_bottom = 400.0
 
 [node name="end_game_label" type="Label" parent="CanvasLayer_UI/EndGamePanel/Control"]
 layout_mode = 0
-offset_top = 12.0
-offset_right = 499.0
-offset_bottom = 63.0
+offset_left = 95.0
+offset_top = 6.0
+offset_right = 395.0
+offset_bottom = 76.0
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
+theme_override_colors/font_outline_color = Color(0.64, 0.0768, 0.10496, 1)
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("6_07dy8")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 70
 horizontal_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer_UI/EndGamePanel/Control"]
 layout_mode = 0
-offset_top = 187.0
-offset_right = 500.0
-offset_bottom = 268.0
-theme_override_constants/separation = 30
+offset_top = 256.0
+offset_right = 481.0
+offset_bottom = 326.0
+theme_override_constants/separation = 15
 alignment = 1
 
 [node name="RestartButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_jqv5m")]
@@ -274,6 +282,41 @@ layout_mode = 2
 
 [node name="MainMenuButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_arkx4")]
 layout_mode = 2
+
+[node name="star" type="TextureRect" parent="CanvasLayer_UI/EndGamePanel/Control"]
+layout_mode = 0
+offset_left = 258.0
+offset_top = 157.0
+offset_right = 428.0
+offset_bottom = 218.0
+texture = SubResource("AtlasTexture_025c5")
+expand_mode = 1
+
+[node name="LabelPoints" type="Label" parent="CanvasLayer_UI/EndGamePanel/Control"]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 157.0
+offset_right = 237.0
+offset_bottom = 218.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.937255, 0.705882, 0.411765, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_07dy8")
+theme_override_font_sizes/font_size = 60
+text = "POINTS"
+
+[node name="LabelPointsOfLevel" type="Label" parent="CanvasLayer_UI/EndGamePanel/Control"]
+layout_mode = 0
+offset_left = 325.0
+offset_top = 166.0
+offset_right = 420.0
+offset_bottom = 209.0
+theme_override_colors/font_color = Color(0.984375, 0.984375, 0.984375, 1)
+theme_override_colors/font_outline_color = Color(0.937255, 0.705882, 0.411765, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("6_07dy8")
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer_UI"]
 offset_left = 647.0

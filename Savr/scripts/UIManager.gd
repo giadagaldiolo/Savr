@@ -17,6 +17,7 @@ class_name UIManager
 @onready var end_game_popup = get_node(end_game_popup_path) as PopupPanel
 @onready var end_game_label = end_game_popup.get_node("Control/end_game_label") as Label
 @onready var restart_button = end_game_popup.get_node("Control/HBoxContainer/RestartButton") as Button
+@onready var points_label = end_game_popup.get_node("Control/LabelPointsOfLevel") as Label
 @onready var main_menu_button = end_game_popup.get_node("Control/HBoxContainer/MainMenuButton") as Button
 @onready var lvl = get_node(level_chars_path) as LevelCharacteristics
 
@@ -93,8 +94,10 @@ func are_all_recipes_completed() -> bool:
 	
 func show_win_popup() -> void:
 	end_game_label.text = tr("YOU_WIN")
+	points_label.text = str(levelPoints) + " / 12"
 	end_game_popup.popup_centered()
 
 func show_lose_popup() -> void:
 	end_game_label.text = tr("YOU_LOST")
+	points_label.text = str(levelPoints) + " / 12"
 	end_game_popup.popup_centered()
