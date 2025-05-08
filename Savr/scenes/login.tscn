@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://drv4fyqjxito6"]
+[gd_scene load_steps=24 format=3 uid="uid://drv4fyqjxito6"]
 
 [ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_47vyr"]
@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_tbijj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_wlyqo"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_tbijj"]
+[ext_resource type="Script" uid="uid://deolx7k002m4v" path="res://scripts/login_database_manager.gd" id="12_47vyr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p2j7e"]
 atlas = ExtResource("5_wlyqo")
@@ -67,8 +68,6 @@ layout_mode = 1
 
 [node name="Logo" parent="." instance=ExtResource("3_47vyr")]
 layout_mode = 1
-
-[node name="HttpRequest" type="HTTPRequest" parent="."]
 
 [node name="SettingsPanel" parent="." instance=ExtResource("6_47vyr")]
 
@@ -262,6 +261,11 @@ texture_hover = SubResource("AtlasTexture_fqi20")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("11_tbijj")
+
+[node name="DatabaseManager" type="Node2D" parent="."]
+script = ExtResource("12_47vyr")
+
+[node name="HttpRequest" type="HTTPRequest" parent="DatabaseManager"]
 
 [connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/LoginButton" to="." method="_on_login_button_pressed"]
