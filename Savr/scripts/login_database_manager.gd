@@ -1,9 +1,9 @@
 extends Node2D
 
-var APPWRITE_URL = "https://cloud.appwrite.io/v1"
-var PROJECT_ID = "67d2e47c001f094e24cc"
-var DATABASE_ID = "67d2e502001d70e210d6"
-var COLLECTION_ID = "67d2e5070024e43a4bb8"
+const APPWRITE_URL = "https://cloud.appwrite.io/v1"
+const PROJECT_ID = "67d2e47c001f094e24cc"
+const DATABASE_ID = "67d2e502001d70e210d6"
+const COLLECTION_ID = "67d2e5070024e43a4bb8"
 
 var http_request
 var pending_action = ""  # to know what request is pending

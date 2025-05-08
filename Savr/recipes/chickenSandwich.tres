@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://rjfpe4buoi43"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_hefxw"]
+[ext_resource type="Resource" uid="uid://ckj7p2l271bq" path="res://foods/chicken.tres" id="2_dkvo6"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_pg6ds"]
+[ext_resource type="Resource" uid="uid://cw703nbuj02xk" path="res://foods/bread.tres" id="3_u1g08"]
+[ext_resource type="Resource" uid="uid://cficlq5or7vx5" path="res://foods/chickenSandwich.tres" id="4_odo8o"]
+
+[resource]
+script = ExtResource("2_pg6ds")
+recipe_name = "Chicken Sandwich"
+ingredients = Array[ExtResource("1_hefxw")]([ExtResource("2_dkvo6"), ExtResource("3_u1g08")])
+outputs = Array[ExtResource("1_hefxw")]([ExtResource("4_odo8o")])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

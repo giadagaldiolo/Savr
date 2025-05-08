@@ -14,7 +14,7 @@ class_name CookManager
 @onready var player_progress_manager = get_node(player_progress_manager_path) as PlayerProgressManager
 @onready var ui = get_node(ui_path) as UIManager
 
-var recipes      : Array[RecipeResource] = []
+var required_recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
 var points: int = 0.0
 var completed_recipes: Array = []
@@ -25,7 +25,7 @@ var level_index = 0
 func _ready() -> void:
 
 	# Pull in this level’s recipes
-	recipes = level_chars.recipes
+	required_recipes = level_chars.required_recipes
 	level_index = level_chars.level_index
 	_score_per_recipe = 12.0 / level_chars.required_recipes.size()
 
@@ -51,7 +51,7 @@ func _find_matching_recipe(foods: Array) -> RecipeResource:
 		names.append(f.food_data.food_name)
 	names.sort()
 
-	for recipe in recipes:
+	for recipe in required_recipes:
 		var req := []
 		for ing in recipe.ingredients:
 			req.append(ing.food_name)

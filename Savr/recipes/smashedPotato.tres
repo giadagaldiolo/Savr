@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://c3qfwlug327c8"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_dowmd"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_00vu1"]
+[ext_resource type="Resource" uid="uid://blpwk5h3h88j3" path="res://foods/potato.tres" id="2_3505d"]
+[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://foods/milk.tres" id="3_s2vpt"]
+[ext_resource type="Resource" path="res://experiments/foods/smashedPotato.tres" id="4_1l55k"]
+
+[resource]
+script = ExtResource("2_00vu1")
+recipe_name = "Smashed Potato"
+ingredients = Array[ExtResource("1_dowmd")]([ExtResource("2_3505d"), ExtResource("3_s2vpt")])
+outputs = Array[ExtResource("1_dowmd")]([ExtResource("4_1l55k")])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

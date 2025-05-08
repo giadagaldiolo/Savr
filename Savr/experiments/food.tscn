@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://dl3kd4wn3q7rb"]
 
-[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://experiments/exp_scripts/food.gd" id="1_wkikf"]
+[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scripts/food.gd" id="1_wkikf"]
 [ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/progress_bar.gd" id="2_q580d"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wkikf"]

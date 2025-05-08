@@ -1,0 +1,11 @@
+{
+  "initial_foods": [
+	"res://foods/egg.tres",
+	"res://foods/flour.tres",
+	"res://foods/milk.tres"
+  ],
+  "required_recipes": [
+	"res://recipes/pasta.tres",
+	"res://recipes/omelette.tres"
+  ]
+}

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://dyeecerv0leb7"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_wwh0h"]
+[ext_resource type="Texture2D" uid="uid://bkova1lx6y6e0" path="res://assets/yoghurt.png" id="2_uyl48"]
+
+[resource]
+script = ExtResource("1_wwh0h")
+food_name = "YOGHURT"
+texture = ExtResource("2_uyl48")
+spawn_location = 0
+metadata/_custom_type_script = "uid://dive2misk8ig2"

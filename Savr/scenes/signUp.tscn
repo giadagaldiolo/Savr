@@ -9,7 +9,7 @@
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_ei1cj"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="10_ei1cj"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://font/Segoe UI Emoji.TTF" id="10_ut605"]
-[ext_resource type="Script" uid="uid://lwta84m3sjdd" path="res://scenes/signup_database_manager.gd" id="12_5kvab"]
+[ext_resource type="Script" uid="uid://lwta84m3sjdd" path="res://scripts/signup_database_manager.gd" id="12_5kvab"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="12_np757"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="13_5kvab"]
 

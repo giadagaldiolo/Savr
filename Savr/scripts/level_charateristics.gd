@@ -2,11 +2,10 @@
 extends Node2D
 class_name LevelCharacteristics
 
-@export var food_scene              : PackedScene
 @export var initial_foods           : Array[FoodResource]  = []
-@export var recipes                 : Array[RecipeResource] = []
-@export var required_recipes        : Array[RecipeResource] = []  # only those needed to finish
+@export var required_recipes        : Array[RecipeResource] = [] 
 @export var level_index             : int = 0         # 0-> level 1
+@export var food_scene              : PackedScene
 
 @export var fridge_spawn_container  : NodePath = "Fridge/SpawnPoints"
 @export var pantry_spawn_container  : NodePath = "Pantry/SpawnPoints"
@@ -19,6 +18,7 @@ var _fridge_positions : Array[Vector2] = []
 var _pantry_positions : Array[Vector2] = []
 
 func _ready() -> void:
+	load_from_json(Global.level_index)
 	var ui_instance = get_node(ui_manager) as UIManager
 	var cook_instance = get_node(cook_manager) as CookManager
 	
@@ -31,9 +31,9 @@ func _ready() -> void:
 		inst.ui_manager = ui_instance
 		inst.cook_manager = cook_instance
 
-	# 2) immediately reset them into their correct spots
+
 	reset_food_positions()
-	recipes += required_recipes
+	ui_instance._initialize_required(required_recipes)
 
 # single function: rebuild spawn pools and reposition every "food"
 func reset_food_positions() -> void:
@@ -75,6 +75,36 @@ func reset_food_positions() -> void:
 		# crea e usa un Tween
 		var tween = create_tween()
 		tween.tween_property(f, "global_position", target_pos, 0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
+
+func load_from_json(level_idx: int):
+	var path = "res://levels_data_json/level_%d.json" % level_idx
+	if not FileAccess.file_exists(path):
+		push_error("Level JSON not found: " + path)
+		return
+
+	var file = FileAccess.open(path, FileAccess.READ)
+	if not file:
+		push_error("Could not open level file: " + path)
+		return
+
+	var json_data = JSON.parse_string(file.get_as_text())
+	if typeof(json_data) != TYPE_DICTIONARY:
+		push_error("Invalid JSON format in: " + path)
+		return
+
+	initial_foods.clear()
+	for food_path in json_data.get("initial_foods", []):
+		var food = load(food_path)
+		if food is FoodResource:
+			initial_foods.append(food)
+
+	required_recipes.clear()
+	for recipe_path in json_data.get("required_recipes", []):
+		var recipe = load(recipe_path)
+		if recipe is RecipeResource:
+			required_recipes.append(recipe)
+	level_index = level_idx
 
 
 func _on_reset_position_button_pressed() -> void:

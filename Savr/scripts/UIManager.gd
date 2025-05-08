@@ -32,7 +32,6 @@ func _ready() -> void:
 		lang_manager.connect("language_changed", Callable(self, "update_texts"))
 	update_texts()
 	
-	_initialize_required(lvl.required_recipes)
 	end_game_popup.hide()
 	show_record_score()
 	

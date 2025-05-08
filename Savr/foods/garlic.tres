@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3 uid="uid://cx1tpi4yj2ktc"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_yfj8y"]
+[ext_resource type="Texture2D" uid="uid://diw5iklsrlpu2" path="res://assets/garlic.png" id="2_ccm4e"]
+
+[resource]
+script = ExtResource("1_yfj8y")
+food_name = "GARLIC"
+texture = ExtResource("2_ccm4e")
+spawn_location = 1
+metadata/_custom_type_script = "uid://dive2misk8ig2"
