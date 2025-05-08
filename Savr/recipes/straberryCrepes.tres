@@ -5,7 +5,7 @@
 [ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://foods/egg.tres" id="2_xyhad"]
 [ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://foods/milk.tres" id="3_tf7us"]
 [ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://foods/flour.tres" id="4_8yds1"]
-[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberrie.tres" id="5_js4pn"]
+[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberries.tres" id="5_js4pn"]
 
 [resource]
 script = ExtResource("2_1tm2a")

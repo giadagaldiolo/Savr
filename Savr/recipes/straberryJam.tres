@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://fbmfg65t6enl"]
 
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_u67ip"]
-[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberrie.tres" id="2_3ye44"]
+[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberries.tres" id="2_3ye44"]
 [ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_42wec"]
 [ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://foods/sugar.tres" id="3_0qe2v"]
 [ext_resource type="Resource" uid="uid://cg4u0dx4jsutq" path="res://foods/lemon.tres" id="4_0d8lo"]

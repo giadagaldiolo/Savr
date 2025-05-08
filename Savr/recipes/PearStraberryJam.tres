@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_kixeh"]
 [ext_resource type="Resource" uid="uid://bqdvxx5kkidx8" path="res://foods/pear.tres" id="2_1fesa"]
 [ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_bo8wn"]
-[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberrie.tres" id="3_1gtwf"]
+[ext_resource type="Resource" uid="uid://6pm7161gnmyr" path="res://foods/strawberries.tres" id="3_1gtwf"]
 [ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://foods/sugar.tres" id="4_jem0t"]
 
 [resource]
