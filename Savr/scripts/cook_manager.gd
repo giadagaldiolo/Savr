@@ -141,7 +141,7 @@ func win():
 	#stop Timer
 	for bar in get_tree().get_nodes_in_group("food_timer"):
 		bar.set_process(false)
-	
+	ui.show_win_popup();
 	# update dictionary
 	for recipe_name in completed_recipes:
 		if not Global.discovered_recipes.has(recipe_name):

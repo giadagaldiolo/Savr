@@ -63,9 +63,6 @@ func mark_recipe_completed(nameStr: String) -> void:
 		_current_recipes[nameStr] = true
 		_update_recipe_list()
 
-		# Check for win condition
-		if are_all_recipes_completed():
-			show_win_popup()
 
 # Re‐draws the checklist based on _current_recipes
 func _update_recipe_list() -> void:
