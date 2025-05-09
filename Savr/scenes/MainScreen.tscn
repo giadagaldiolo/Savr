@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_d0kku"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="3_ju4p7"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="3_ju4p7"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_ms6rp"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="7_omtq4"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_50uwr"]

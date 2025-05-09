@@ -1,0 +1,17 @@
+{
+  "initial_foods": [
+	"res://resources/foods/eggs.tres",
+	"res://resources/foods/flour.tres",
+	"res://resources/foods/butter.tres",
+	"res://resources/foods/orange.tres",
+	"res://resources/foods/lemon.tres",
+	"res://resources/foods/sugar.tres",
+	"res://resources/foods/honey.tres",
+  ],
+  "required_recipes": [
+	"res://recipes/citrus_fruit_biscuits.tres",
+	"res://recipes/orange_infusion.tres",
+	"res://recipes/orange_juice.tres",
+	"res://recipes/lemon_infusion.tres"
+  ]
+}

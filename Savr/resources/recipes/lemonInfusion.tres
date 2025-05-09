@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3 uid="uid://bl7se2un5r0tj"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_hfrv2"]
+[ext_resource type="Resource" uid="uid://3utmkkktncwm" path="res://resources/foods/honey.tres" id="2_t0vxx"]
+[ext_resource type="Resource" uid="uid://cg4u0dx4jsutq" path="res://resources/foods/lemon.tres" id="3_247md"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="4_8r0b3"]
+
+[resource]
+script = ExtResource("4_8r0b3")
+recipe_name = "LEMON_INFUSION"
+ingredients = Array[ExtResource("1_hfrv2")]([ExtResource("2_t0vxx"), ExtResource("3_247md")])
+outputs = Array[ExtResource("1_hfrv2")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

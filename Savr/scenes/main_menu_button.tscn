@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://xyt7knpodw8o"]
 
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="1_ah3is"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="2_0v3bg"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="2_0v3bg"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_025c5"]
 atlas = ExtResource("1_ah3is")

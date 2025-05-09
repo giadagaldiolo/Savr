@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3 uid="uid://kqlyyud8n55"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_ebnob"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="2_jop5s"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_rnqen"]
+[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://resources/foods/sugar.tres" id="3_cmxbw"]
+[ext_resource type="Resource" uid="uid://b858dad8hjjo6" path="res://resources/foods/butter.tres" id="4_ocdn0"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://resources/foods/flour.tres" id="5_ndtgt"]
+
+[resource]
+script = ExtResource("2_rnqen")
+recipe_name = "COOKIES"
+ingredients = Array[ExtResource("1_ebnob")]([ExtResource("2_jop5s"), ExtResource("3_cmxbw"), ExtResource("4_ocdn0"), ExtResource("5_ndtgt")])
+outputs = Array[ExtResource("1_ebnob")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

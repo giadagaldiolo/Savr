@@ -1,0 +1,15 @@
+{
+  "initial_foods": [
+	"res://resources/foods/eggs.tres",
+	"res://resources/foods/banana.tres",
+	"res://resources/foods/milk.tres",
+	"res://resources/foods/flour.tres",
+	"res://resources/foods/sugar.tres",
+	"res://resources/foods/chocolate.tres"
+  ],
+  "required_recipes": [
+	"res://recipes/crepes.tres",
+	"res://recipes/bananaBread.tres",
+	"res://recipes/bananaSmoothie.tres",
+  ]
+}

@@ -7,8 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="5_gdnve"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_i6ut5"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="7_phwb3"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://font/MintDayz-z8600.ttf" id="8_731gv"]
-[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://font/ud-digi-kyokasho-n-b.ttf" id="9_gdnve"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="8_731gv"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="9_gdnve"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_waenk"]
 atlas = ExtResource("5_gdnve")

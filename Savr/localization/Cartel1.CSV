@@ -43,7 +43,7 @@ BANANA_CREPES,Banana Crepes,Pancake alla banana,
 STRAWBERRY_SMOOTHIE,Strawberry Smoothie,Frullato alla fragola,
 FRENCH_TOAST,French Toast,French Toast,
 BREAD_PIE,Bread pie,Torta di pane,
-TOMATO CROUTONS,Tomato croutons,Crostini al pomodoro,
+TOMATO_CROUTONS,Tomato croutons,Crostini al pomodoro,
 BREAD_SOUP,Bread soup,Zuppa di pane,
 BREAD_BALLS,Bread balls,Polpette di pane,
 APPLE_PIE,Apple pie,Torta di mele,
@@ -57,9 +57,12 @@ ORANGE_JUICE,Orange juice,Succo d'arancia,
 LEMON_INFUSION,Lemon infusion,Infusione al limone,
 PEAR_STRAWBERRY_JAM,Pear and Strawberry Jam,Marmellata pera e fragola,
 PEAR_STRAWBERRY_SMOOTHIE,Pear and Strawberry smoothie,Frullato alla pera e fragola,
-FROTEIN,SMOOTHIE,Protein smoothie,Frullato proteico,
-yOGHURT_BANANA_SMOOTHIE,Yoghurt and banana muffins,Muffin allo yoghurt e banana,
+FROTEIN_SMOOTHIE,Protein smoothie,Frullato proteico,
+YOGHURT_BANANA_SMOOTHIE,Yoghurt and banana muffins,Muffin allo yoghurt e banana,
 YOGHURT_CAKE,Yoghurt cake,Torta allo yoghurt,
+
+APPLE,Apple,Mela,
+CARROTS,Carrots,Carote,
 
 
 TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.

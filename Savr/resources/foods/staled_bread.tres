@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_kf71n"]
+[ext_resource type="Texture2D" path="res://assets/foods/breads.png" id="2_cna3k"]
+
+[resource]
+script = ExtResource("1_kf71n")
+food_name = "STALEd_BREAD"
+texture = ExtResource("2_cna3k")
+spawn_location = 1

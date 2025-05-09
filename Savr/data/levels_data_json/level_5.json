@@ -1,0 +1,15 @@
+{
+  "initial_foods": [
+	"res://resources/foods/eggs.tres",
+	"res://resources/foods/flour.tres",
+	"res://resources/foods/butter.tres",
+	"res://resources/foods/apple.tres",
+	"res://resources/foods/lemon.tres",
+	"res://resources/foods/sugar.tres",
+  ],
+  "required_recipes": [
+	"res://recipes/apple_pie.tres",
+	"res://recipes/caramelised_apples.tres",
+	"res://recipes/cookies.tres",
+  ]
+}

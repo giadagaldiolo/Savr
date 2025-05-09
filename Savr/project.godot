@@ -13,7 +13,6 @@ config_version=5
 config/name="Savr"
 run/main_scene="uid://bq3on8b3nisrk"
 config/features=PackedStringArray("4.4", "Mobile")
-boot_splash/image="uid://b288pr1b77kmj"
 config/icon="uid://ux1hive6806x"
 
 [autoload]

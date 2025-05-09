@@ -1,0 +1,14 @@
+{
+  "initial_foods": [
+	"res://resources/foods/strawberry.tres",
+	"res://resources/foods/flour.tres",
+	"res://resources/foods/honey.tres",
+	"res://resources/foods/sugar.tres",
+	"res://resources/foods/pear.tres",
+	"res://resources/foods/milk.tres",
+  ],
+  "required_recipes": [
+	"res://recipes/pear_and_strawberry_jam.tres",
+	"res://recipes/pear_and_strawberry_smoothie.tres"
+  ]
+}

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://2ic4wu0cbuip"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_xkvaa"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="2_dkngg"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_yvqwx"]
+[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://resources/foods/milk.tres" id="3_i3d0o"]
+[ext_resource type="Resource" uid="uid://cw703nbuj02xk" path="res://resources/foods/bread.tres" id="4_o40h3"]
+
+[resource]
+script = ExtResource("2_yvqwx")
+recipe_name = "FRENCH_TOAST"
+ingredients = Array[ExtResource("1_xkvaa")]([ExtResource("2_dkngg"), ExtResource("3_i3d0o"), ExtResource("4_o40h3")])
+outputs = Array[ExtResource("1_xkvaa")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

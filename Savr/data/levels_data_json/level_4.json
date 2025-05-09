@@ -1,0 +1,17 @@
+{
+  "initial_foods": [
+	"res://resources/foods/bacon.tres",
+	"res://resources/foods/tomato.tres",
+	"res://resources/foods/cheese.tres",
+	"res://resources/foods/carrots.tres",
+	"res://resources/foods/broccoli.tres",
+	"res://resources/foods/staled_bread.tres",
+	"res://resources/foods/garlic.tres",
+	"res://resources/foods/flour.tres"
+  ],
+  "required_recipes": [
+	"res://recipes/tomato_croutons.tres",
+	"res://recipes/bread_soup.tres",
+	"res://recipes/bread_balls.tres"
+  ]
+}

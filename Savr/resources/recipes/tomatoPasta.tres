@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://c7rkpqseihh3"]
+
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_00u5t"]
+[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="2_7ipmm"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_gbpjo"]
+[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://resources/foods/flour.tres" id="3_0ifx2"]
+[ext_resource type="Resource" uid="uid://tubplcyfmsd" path="res://resources/foods/tomato.tres" id="4_c7inw"]
+
+[resource]
+script = ExtResource("2_gbpjo")
+recipe_name = "TOMATO_PASTA"
+ingredients = Array[ExtResource("1_00u5t")]([ExtResource("2_7ipmm"), ExtResource("3_0ifx2"), ExtResource("4_c7inw")])
+outputs = Array[ExtResource("1_00u5t")]([])
+metadata/_custom_type_script = "uid://bt5glruuytk4l"

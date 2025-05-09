@@ -1,0 +1,15 @@
+{
+  "initial_foods": [
+	"res://resources/foods/eggs.tres",
+	"res://resources/foods/flour.tres",
+	"res://resources/foods/milk.tres",
+	"res://resources/foods/garlic.tres",
+	"res://resources/foods/sugar.tres",
+	"res://resources/foods/strawberry.tres",
+	"res://resources/foods/lemon.tres",
+  ],
+  "required_recipes": [
+	"res://recipes/strawberry_jam.tres",
+	"res://recipes/strawberry_crepes.tres"
+  ]
+}
