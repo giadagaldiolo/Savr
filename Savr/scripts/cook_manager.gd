@@ -2,10 +2,10 @@
 extends Node2D
 class_name CookManager
 
-@export var level_chars_path   : NodePath        # e.g. "GameManager/LevelCharacteristics"
-@export var pan_path           : NodePath        # e.g. "World/PanArea"
+@export var level_chars_path   : NodePath        
+@export var pan_path           : NodePath        
 @export var combining_distance : float    = 100.0 # radius to consider “in the pan”
-@export var food_scene         : PackedScene     # your Food.tscn
+@export var food_scene         : PackedScene    
 @export var ui_path            : NodePath
 @export var player_progress_manager_path : NodePath # Nodo PlayerProgressManager
 
@@ -23,7 +23,6 @@ var level_index = 0
 
 
 func _ready() -> void:
-
 	# Pull in this level’s recipes
 	required_recipes = level_chars.required_recipes
 	level_index = level_chars.level_index
@@ -92,71 +91,94 @@ func _remove_inputs(group: Array) -> void:
 func _on_cook_button_pressed() -> void:
 	var group  = _get_foods_in_pan()
 	var recipe = _find_matching_recipe(group)
-	print(recipe)
+	
 	if recipe == null:
+		# No valid recipe -> lose 1 point
 		points -= 1.0
-		points = max(points, 0.0)
+		points = max(points, 0.0) # points should not be <0
 		ui.update_score(points) 
 		ui.update_feedback_label(tr("NO_VALID_RECIPE"))
 		return
 
-	# Now you have the RecipeResource, so:
+
 	var recipe_name = recipe.recipe_name
 
-	# Mark it completed in the UI:
+	# Mark recipe completed in the UI:
 	ui.mark_recipe_completed(recipe_name)
-	points += _score_per_recipe
+	points += _score_per_recipe 
 	ui.update_feedback_label("%s %d %s" % [tr("VALID_RECIPE"), _score_per_recipe, tr("POINTS")])
 	
-	# controlla se ci sono ingredienti extra
+	# check for extra ingredients -> lose 1 point for each
 	var foods_in_pan = _get_foods_in_pan()
 	if foods_in_pan.size() > recipe.ingredients.size():
 		var extra = foods_in_pan.size() - recipe.ingredients.size()
 		points -= extra 
 		ui.update_feedback_label(tr("TOO_MANY_INGREDIENDS"))
 
-	points = max(points, 0.0)
+	points = max(points, 0.0) # points should not be <0
 	ui.update_score(points)
    
-	# aggiorna ricette completate
+	# update completed recipes
 	if not completed_recipes.has(recipe_name):
 		completed_recipes.append(recipe_name)
+		
+	#stop progress bar of saved ingredients
+	stop_progress_bar()
 
-	# vinci se tutte le required sono fatte
+	# win if every required recipe is completed
 	if completed_recipes.size() == level_chars.required_recipes.size():
 		win()
+		
+#stop progress bar of saved ingredients
+func stop_progress_bar() -> void:
+	var remaining_ingredients := []
+	for recipe in required_recipes:
+		if completed_recipes.has(recipe.recipe_name):
+			continue
+		for ing in recipe.ingredients:
+			if not remaining_ingredients.has(ing.food_name):
+				remaining_ingredients.append(ing.food_name)
 
-func lose():
+	for f in food_objects:
+		if f.food_data.spawn_location == FoodResource.SpawnLocation.FRIDGE:
+			if not remaining_ingredients.has(f.food_data.food_name):
+				var bar = f.get_node("ProgressBar")
+				bar.set_process(false)
+				ui.update_feedback_label(tr("YOU_SAVED") + " " + f.food_data.food_name.to_lower() + "!")
+				
+func lose() -> void:
+	# update dictionary
 	for recipe_name in completed_recipes:
 		if not Global.discovered_recipes.has(recipe_name):
 			Global.discovered_recipes.append(recipe_name) 
 			
-	# Controlla se hai fatto un nuovo record
+	# Check for a new record
 	if points >= Global.score[level_index]:
 		Global.score[level_index] = points
 		player_progress_manager.update_score_and_unlock_next_level()
 
-func win():
+func win() -> void:
 	#stop Timer
 	get_tree().call_group("ProgressBars", "set_process", false)
 	
 	ui.show_win_popup();
+	
 	# update dictionary
 	for recipe_name in completed_recipes:
 		if not Global.discovered_recipes.has(recipe_name):
 			Global.discovered_recipes.append(recipe_name) 
 	var updated = false
 
-	# Controlla se hai fatto un nuovo record
+	# Check for new record
 	if points >= Global.score[level_index]:
 		Global.score[level_index] = points
 		updated = true
 
-	# Controlla se c'è un livello successivo da sbloccare
+	# check if the next level is available then unlock it
 	if level_index + 1 < Global.level_locked.size() and not Global.level_locked[level_index + 1]:
 		Global.level_locked[level_index + 1] = true
 		updated = true
 
-	# Se c'è stato un miglioramento, aggiorna Appwrite
+	# update database if needed
 	if updated:
 		player_progress_manager.update_score_and_unlock_next_level()

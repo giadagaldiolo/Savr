@@ -9,3 +9,4 @@ food_name = "TOMATO"
 texture = ExtResource("2_6wn7g")
 spawn_location = 0
 output = "res://resources/foods/tomato.tres"
+expiration_time = 15.0

@@ -27,6 +27,7 @@ func create_food_resources():
 	for food_data in data:
 		var food_res = FoodResource.new()
 		food_res.food_name = food_data["food_name"]
+		food_res.expiration_time = food_data["expiration_time"]
 		food_res.texture = load(food_data["texture"])
 
 		match food_data["spawn_location"]:
@@ -36,7 +37,7 @@ func create_food_resources():
 				food_res.spawn_location = FoodResource.SpawnLocation.PANTRY
 			_:
 				food_res.spawn_location = FoodResource.SpawnLocation.PANTRY
-
+		
 		var out_path = food_data["output"]
 		food_res.output = out_path
 		if not FileAccess.file_exists(out_path):

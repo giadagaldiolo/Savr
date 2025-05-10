@@ -3,138 +3,161 @@
 		"food_name": "APPLE",
 		"texture": "res://assets/foods/apple.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/apple.tres"
+		"output" : "res://resources/foods/apple.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "BACON",
 		"texture": "res://assets/foods/bacon.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/bacon.tres"
+		"output" : "res://resources/foods/bacon.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "BANANA",
 		"texture": "res://assets/foods/banana.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/banana.tres"
+		"output" : "res://resources/foods/banana.tres",
+		"expiration_time" : 30.0
 	},
 	{
 		"food_name": "STALE_BREAD",
 		"texture": "res://assets/foods/breads.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/staleBread.tres"
+		"output" : "res://resources/foods/staleBread.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "BROCCOLI",
 		"texture": "res://assets/foods/broccoli.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/broccoli.tres"
+		"output" : "res://resources/foods/broccoli.tres",
+		"expiration_time" : 15.0
 	},
 	{
 		"food_name": "BUTTER",
 		"texture": "res://assets/foods/butter.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/butter.tres"
+		"output" : "res://resources/foods/butter.tres",
+		"expiration_time" : 25.0
 	},
 	{
 		"food_name": "CARROTS",
 		"texture": "res://assets/foods/carrots.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/carrots.tres"
+		"output" : "res://resources/foods/carrots.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "CHEESE",
 		"texture": "res://assets/foods/cheese.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/cheese.tres"
+		"output" : "res://resources/foods/cheese.tres",
+		"expiration_time" : 25.0
 	},
 	{
 		"food_name": "CHOCOLATE",
 		"texture": "res://assets/foods/chocolate-bar.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/chocolate.tres"
+		"output" : "res://resources/foods/chocolate.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "EGGS",
 		"texture": "res://assets/foods/egg.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/eggs.tres"
+		"output" : "res://resources/foods/eggs.tres",
+		"expiration_time" : 30.0
 	},
 	{
 		"food_name": "FLOUR",
 		"texture": "res://assets/foods/flour.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/flour.tres"
+		"output" : "res://resources/foods/flour.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "GARLIC",
 		"texture": "res://assets/foods/garlic.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/garlic.tres"
+		"output" : "res://resources/foods/garlic.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "HONEY",
 		"texture": "res://assets/foods/honey.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/honey.tres"
+		"output" : "res://resources/foods/honey.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "LEMON",
 		"texture": "res://assets/foods/lemon.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/lemon.tres"
+		"output" : "res://resources/foods/lemon.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "MILK",
 		"texture": "res://assets/foods/milk-carton.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/milk.tres"
+		"output" : "res://resources/foods/milk.tres",
+		"expiration_time" : 25.0
 	},
 	{
 		"food_name": "ORANGE",
 		"texture": "res://assets/foods/orange.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/orange.tres"
+		"output" : "res://resources/foods/orange.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "PEAR",
 		"texture": "res://assets/foods/pear.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/pear.tres"
+		"output" : "res://resources/foods/pear.tres",
+		"expiration_time" : 25.0
 	},
 	{
 		"food_name": "POTATO",
 		"texture": "res://assets/foods/potato.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/potato.tres"
+		"output" : "res://resources/foods/potato.tres",
+		"expiration_time" : 15.0
 	},
 	{
 		"food_name": "SPICES",
 		"texture": "res://assets/foods/spices.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/spices.tres"
+		"output" : "res://resources/foods/spices.tres",
+		"expiration_time" : 20.0
 	},
 	{
 		"food_name": "STRAWBERRY",
 		"texture": "res://assets/foods/strawberry.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/strawberry.tres"
+		"output" : "res://resources/foods/strawberry.tres",
+		"expiration_time" : 25.0
 	},
 	{
 		"food_name": "SUGAR",
 		"texture": "res://assets/foods/sugar.png",
 		"spawn_location": "PANTRY",
-		"output" : "res://resources/foods/sugar.tres"
+		"output" : "res://resources/foods/sugar.tres",
+		"expiration_time" : 0.0
 	},
 	{
 		"food_name": "TOMATO",
 		"texture": "res://assets/foods/cherry-tomato.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/tomato.tres"
+		"output" : "res://resources/foods/tomato.tres",
+		"expiration_time" : 15.0
 	},
 	{
 		"food_name": "YOGHURT",
 		"texture": "res://assets/foods/yoghurt.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/yoghurt.tres"
+		"output" : "res://resources/foods/yoghurt.tres",
+		"expiration_time" : 15.0
 	},
 ]

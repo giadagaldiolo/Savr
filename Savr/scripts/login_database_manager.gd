@@ -18,7 +18,6 @@ func _ready() -> void:
 		print("Errore: HttpRequest non trovato nella scena!")
 
 
-# Funzione di login
 func login_user(email, password):
 	var url = APPWRITE_URL + "/account/sessions/email"
 	var headers = [
@@ -31,23 +30,19 @@ func login_user(email, password):
 	})
 
 	pending_action = "login"
-
-	# Invia la richiesta
 	http_request.request(url, headers, HTTPClient.METHOD_POST, body)
 
-# Gestisce la risposta HTTP
+
 func _on_request_completed(_result, response_code, _headers, body):
-	var body_str = body.get_string_from_utf8()
-	var json = JSON.new()
+	var body_str = body.get_string_from_utf8() # Converte il PackedByteArray in una stringa
+	var json = JSON.new() # Crea un'istanza di JSON per il parsing
 	var parse_result = json.parse(body_str)
 	var response = json.get_data()
 
-	if parse_result == OK:
+	if parse_result == OK and typeof(response) == TYPE_DICTIONARY:
 		
 		if pending_action == "login" and (response_code == 201 or response_code == 200):
 			Global.player_id = response.get("userId", "")
-			print("Login riuscito. ID utente:", Global.player_id)
-			
 			pending_action = "load_user_data"
 			load_user_data();
 			return
@@ -56,24 +51,20 @@ func _on_request_completed(_result, response_code, _headers, body):
 			Global.score = response.get("score", [])
 			Global.level_locked = response.get("level_locked", [])
 			Global.discovered_recipes = response.get("discovered_recipes", [])
-			
-			print("Dati utente caricati:", Global.score, Global.level_locked, Global.discovered_recipes)
-			
 			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
 
-		else:  # Errore
+		else: 
 			var error_code = response.get("type", "")
-			print("Error HTTP:", response_code, "Details:", response)
-
-			# Trova il tipo di errore
 			var error_message = find_error_type(error_code, response)
 			login_script.show_error_message(error_message)
 
 	else:
-		var error_code = response.get("type", "")
-		# Trova il tipo di errore
-		var error_message = find_error_type(error_code, response)
+		var error_code = ""
+		if typeof(response) == TYPE_DICTIONARY:
+			error_code = response.get("type", "")
+		var error_message = find_error_type(error_code, response if typeof(response) == TYPE_DICTIONARY else {})
 		login_script.show_error_message(error_message)
+
 
 func load_user_data():
 	var url = APPWRITE_URL + "/databases/%s/collections/%s/documents/%s" % [DATABASE_ID, COLLECTION_ID, Global.player_id]
@@ -81,7 +72,7 @@ func load_user_data():
 		"X-Appwrite-Project: " + PROJECT_ID
 	]
 	
-	# Fai una richiesta GET per ottenere i dati dell'utente
+	# GET Request to load user data 
 	http_request.request(url, headers, HTTPClient.METHOD_GET)
 
 func find_error_type(error_code: String, response: Dictionary) -> String:

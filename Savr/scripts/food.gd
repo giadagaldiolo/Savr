@@ -5,7 +5,6 @@ class_name Food
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
-@export var expiration_time: float = 15.0
 @export var food_data: FoodResource
 @export var square_size: Vector2 = Vector2(64, 64)  # The fixed size for the square
 @export var border_color: Color = Color(1, 0, 0)     # Red border
@@ -40,7 +39,7 @@ func _ready() -> void:
 	# SOLO se è nel frigo, attiva la barra
 	if food_data.spawn_location == FoodResource.SpawnLocation.FRIDGE:
 		var bar = $ProgressBar
-		bar.expiration_time = expiration_time
+		bar.expiration_time = food_data.expiration_time
 		bar.visible = true
 		bar.connect("expired", Callable(self, "_on_food_expired"))
 		bar.add_to_group("food_timer")

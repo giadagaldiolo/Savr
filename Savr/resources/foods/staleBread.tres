@@ -9,3 +9,4 @@ food_name = "STALE_BREAD"
 texture = ExtResource("2_e5kdk")
 spawn_location = 1
 output = "res://resources/foods/staleBread.tres"
+expiration_time = 0.0
