@@ -43,6 +43,8 @@ func update_texts() -> void:
 	update_language_recipe_list_label()
 	
 
+func set_number_of_level() -> void:
+	$HBoxContainer/LevelNumber.text = str(Global.level_index + 1)
 
 func _initialize_required(required: Array) -> void:
 	_current_recipes.clear()

@@ -21,6 +21,7 @@ func _ready() -> void:
 	load_levels_from_json(Global.level_index)
 	var ui_instance = get_node(ui_manager) as UIManager
 	var cook_instance = get_node(cook_manager) as CookManager
+	ui_instance.set_number_of_level()
 	
 	# 1) spawn all foods at (0,0)
 	for res in initial_foods:
