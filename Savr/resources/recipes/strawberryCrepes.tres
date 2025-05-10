@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_w28dk"]
+[ext_resource type="Resource" path="res://resources/foods/eggs.tres" id="2_gq77o"]
+[ext_resource type="Resource" path="res://resources/foods/flour.tres" id="3_hkrd4"]
+[ext_resource type="Resource" path="res://resources/foods/strawberry.tres" id="4_ldh20"]
+[ext_resource type="Resource" path="res://resources/foods/milk.tres" id="5_v1ays"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="6_3cita"]
+
+[resource]
+script = ExtResource("6_3cita")
+recipe_name = "STRAWBERRY_CREPES"
+ingredients = Array[ExtResource("1_w28dk")]([ExtResource("2_gq77o"), ExtResource("3_hkrd4"), ExtResource("4_ldh20"), ExtResource("5_v1ays")])
+output = "res://resources/recipes/strawberryCrepes.tres"

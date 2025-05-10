@@ -10,8 +10,8 @@
 	"res://resources/foods/schocolate.tres"
   ],
   "required_recipes": [
-	"res://recipes/tomatoPasta.tres",
-	"res://recipes/bananaCrepes.tres",
-	"res://recipes/strawberrySmoothie.tres"
+	"res://resources/recipes/tomatoPasta.tres",
+	"res://resources/recipes/bananaCrepes.tres",
+	"res:/resources//recipes/strawberrySmoothie.tres"
   ]
 }

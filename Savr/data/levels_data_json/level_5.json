@@ -8,8 +8,8 @@
 	"res://resources/foods/sugar.tres",
   ],
   "required_recipes": [
-	"res://recipes/apple_pie.tres",
-	"res://recipes/caramelised_apples.tres",
-	"res://recipes/cookies.tres",
+	"res://resources/recipes/applePie.tres",
+	"res://resources/recipes/caramelisedApples.tres",
+	"res://resources/recipes/cookies.tres",
   ]
 }

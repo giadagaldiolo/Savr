@@ -1,14 +1,14 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://2ic4wu0cbuip"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_xkvaa"]
-[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="2_dkngg"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_yvqwx"]
-[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://resources/foods/milk.tres" id="3_i3d0o"]
-[ext_resource type="Resource" uid="uid://cw703nbuj02xk" path="res://resources/foods/bread.tres" id="4_o40h3"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_p7nwb"]
+[ext_resource type="Resource" path="res://resources/foods/eggs.tres" id="2_jkqhd"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_58qrr"]
+[ext_resource type="Resource" path="res://resources/foods/staleBread.tres" id="4_unqj5"]
+[ext_resource type="Resource" path="res://resources/foods/milk.tres" id="5_gpcxj"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="6_viel4"]
 
 [resource]
-script = ExtResource("2_yvqwx")
+script = ExtResource("6_viel4")
 recipe_name = "FRENCH_TOAST"
-ingredients = Array[ExtResource("1_xkvaa")]([ExtResource("2_dkngg"), ExtResource("3_i3d0o"), ExtResource("4_o40h3")])
-outputs = Array[ExtResource("1_xkvaa")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_p7nwb")]([ExtResource("2_jkqhd"), ExtResource("3_58qrr"), ExtResource("4_unqj5"), ExtResource("5_gpcxj")])
+output = "res://resources/recipes/frenchToast.tres"

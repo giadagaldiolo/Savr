@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_2tpuj"]
+[ext_resource type="Resource" path="res://resources/foods/apple.tres" id="2_h3ft6"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_tbsfi"]
+[ext_resource type="Resource" path="res://resources/foods/lemon.tres" id="4_q11oi"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_j351p"]
+
+[resource]
+script = ExtResource("5_j351p")
+recipe_name = "CARAMELISED_APPLES"
+ingredients = Array[ExtResource("1_2tpuj")]([ExtResource("2_h3ft6"), ExtResource("3_tbsfi"), ExtResource("4_q11oi")])
+output = "res://resources/recipes/caramelisedApples.tres"

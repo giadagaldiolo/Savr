@@ -9,9 +9,9 @@
 	"res://resources/foods/honey.tres",
   ],
   "required_recipes": [
-	"res://recipes/citrus_fruit_biscuits.tres",
-	"res://recipes/orange_infusion.tres",
-	"res://recipes/orange_juice.tres",
-	"res://recipes/lemon_infusion.tres"
+	"res://resources/recipes/citrusFruitBiscuits.tres",
+	"res://resources/recipes/orangeInfusion.tres",
+	"res://resources/recipes/orangeJuice.tres",
+	"res://resources/recipes/lemonInfusion.tres"
   ]
 }

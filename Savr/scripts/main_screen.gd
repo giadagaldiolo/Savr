@@ -2,55 +2,16 @@ extends Control
 
 @onready var grid_container = %Gridcontainer
 
-const JSON_PATH = "res://data/foods.json"
-const OUT_PATH = "res://resources/foods/"
-
 var num_grids = 1
 var current_grid = 1
 var grid_width = 762
 
 func _ready():
-	create_food_resources_from_json() #reads json and creates FoodResources.tres
 	num_grids = grid_container.get_child_count()
 	grid_width = grid_container.custom_minimum_size.x
 	setup_level_box()
 	connect_level_selected_to_level_box()
 	
-
-func create_food_resources_from_json():
-	var file = FileAccess.open(JSON_PATH, FileAccess.READ)
-	if file:
-		var json_text = file.get_as_text()
-		var food_data = JSON.parse_string(json_text) 
-		
-		if typeof(food_data) == TYPE_ARRAY:
-			for food in food_data:
-				create_food_resource(food)
-			print("Food resources created")
-		else:
-			print("Error parsing json")
-	else:
-		print("File json not found")
-
-
-func create_food_resource(food_data):
-	var food_res = FoodResource.new()
-	food_res.food_name = food_data["food_name"]
-	food_res.texture = load(food_data["texture"])
-
-	match food_data["spawn_location"]:
-		"FRIDGE":
-			food_res.spawn_location = FoodResource.SpawnLocation.FRIDGE
-		"PANTRY":
-			food_res.spawn_location = FoodResource.SpawnLocation.PANTRY
-		_:
-			food_res.spawn_location = FoodResource.SpawnLocation.PANTRY  
-
-
-	var resource_path = OUT_PATH + food_res.food_name.to_lower() + ".tres"
-	if not FileAccess.file_exists(resource_path):
-		ResourceSaver.save(food_res, resource_path)
-
 
 func setup_level_box():
 	for grid in grid_container.get_children():

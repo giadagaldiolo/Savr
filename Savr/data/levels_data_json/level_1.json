@@ -8,8 +8,8 @@
 	"res://resources/foods/chocolate.tres"
   ],
   "required_recipes": [
-	"res://recipes/crepes.tres",
-	"res://recipes/bananaBread.tres",
-	"res://recipes/bananaSmoothie.tres",
+	"res://resources/recipes/crepes.tres",
+	"res://resources/recipes/bananaBread.tres",
+	"res://resources/recipes/bananaSmoothie.tres",
   ]
 }

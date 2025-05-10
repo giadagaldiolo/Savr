@@ -115,7 +115,7 @@ func _on_cook_button_pressed() -> void:
 		points -= extra 
 		ui.update_feedback_label(tr("TOO_MANY_INGREDIENDS"))
 
-	points = max(points, 0)
+	points = max(points, 0.0)
 	ui.update_score(points)
    
 	# aggiorna ricette completate

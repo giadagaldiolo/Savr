@@ -1,14 +1,13 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3 uid="uid://g4wmckd6pmhr"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_x6ia7"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_pnpre"]
-[ext_resource type="Resource" uid="uid://d11ne4cf5vmd6" path="res://resources/foods/milk.tres" id="2_yb3jf"]
-[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://resources/foods/sugar.tres" id="3_1sfuq"]
-[ext_resource type="Resource" uid="uid://b4h4cqs65asaf" path="res://resources/foods/staleBread.tres" id="4_ln30e"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_6mkhf"]
+[ext_resource type="Resource" path="res://resources/foods/milk.tres" id="2_aj8gy"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_rxqgv"]
+[ext_resource type="Resource" path="res://resources/foods/staleBread.tres" id="4_vamiq"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_y0e14"]
 
 [resource]
-script = ExtResource("2_pnpre")
+script = ExtResource("5_y0e14")
 recipe_name = "BREAD_PIE"
-ingredients = Array[ExtResource("1_x6ia7")]([ExtResource("2_yb3jf"), ExtResource("3_1sfuq"), ExtResource("4_ln30e")])
-outputs = Array[ExtResource("1_x6ia7")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_6mkhf")]([ExtResource("2_aj8gy"), ExtResource("3_rxqgv"), ExtResource("4_vamiq")])
+output = "res://resources/recipes/breadPie.tres"

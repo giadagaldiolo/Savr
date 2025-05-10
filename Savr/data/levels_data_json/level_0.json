@@ -5,7 +5,7 @@
 	"res://resources/foods/milk.tres"
   ],
   "required_recipes": [
-	"res://recipes/pasta.tres",
-	"res://recipes/omelette.tres"
+	"res://resources/recipes/pasta.tres",
+	"res://resources/recipes/omelette.tres"
   ]
 }

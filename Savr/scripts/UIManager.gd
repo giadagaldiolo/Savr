@@ -43,7 +43,7 @@ func update_texts() -> void:
 	update_language_recipe_list_label()
 	
 
-# INTERNAL: Populate the dictionary from an Array of RecipeResource
+
 func _initialize_required(required: Array) -> void:
 	_current_recipes.clear()
 	for recipe in required:

@@ -8,3 +8,4 @@ script = ExtResource("1_t1cuk")
 food_name = "CHOCOLATE"
 texture = ExtResource("2_f7svd")
 spawn_location = 1
+output = "res://resources/foods/chocolate.tres"

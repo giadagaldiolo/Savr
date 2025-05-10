@@ -1,51 +1,15 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=13 format=3 uid="uid://0gtsu68h2hcw"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=8 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_bcym6"]
-[ext_resource type="Texture2D" uid="uid://bmvkuwjf1wo4j" path="res://assets/foods/egg.png" id="2_7tuoo"]
-[ext_resource type="Texture2D" uid="uid://dmvhrchihwuw3" path="res://assets/foods/sugar.png" id="3_p6no4"]
-[ext_resource type="Texture2D" uid="uid://bu716jqw3cjqh" path="res://assets/foods/butter.png" id="4_5k7eq"]
-[ext_resource type="Texture2D" uid="uid://t1afpmkq0c07" path="res://assets/foods/flour.png" id="5_4d7al"]
-[ext_resource type="Texture2D" uid="uid://bwpn2v6q6fcg" path="res://assets/foods/apple.png" id="6_p63fq"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="7_n4mg1"]
-
-[sub_resource type="Resource" id="Resource_0lhhb"]
-script = ExtResource("1_bcym6")
-food_name = "EGGS"
-texture = ExtResource("2_7tuoo")
-spawn_location = 0
-metadata/_custom_type_script = "uid://dive2misk8ig2"
-
-[sub_resource type="Resource" id="Resource_lhqen"]
-script = ExtResource("1_bcym6")
-food_name = "SUGAR"
-texture = ExtResource("3_p6no4")
-spawn_location = 1
-metadata/_custom_type_script = "uid://dive2misk8ig2"
-
-[sub_resource type="Resource" id="Resource_hq4hx"]
-script = ExtResource("1_bcym6")
-food_name = "BUTTER"
-texture = ExtResource("4_5k7eq")
-spawn_location = 0
-metadata/_custom_type_script = "uid://dive2misk8ig2"
-
-[sub_resource type="Resource" id="Resource_s5fav"]
-script = ExtResource("1_bcym6")
-food_name = "FLOUR"
-texture = ExtResource("5_4d7al")
-spawn_location = 1
-metadata/_custom_type_script = "uid://dive2misk8ig2"
-
-[sub_resource type="Resource" id="Resource_hgo5b"]
-script = ExtResource("1_bcym6")
-food_name = "APPLE"
-texture = ExtResource("6_p63fq")
-spawn_location = 1
-metadata/_custom_type_script = "uid://dive2misk8ig2"
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_bcym6"]
+[ext_resource type="Resource" path="res://resources/foods/eggs.tres" id="2_7tuoo"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_p6no4"]
+[ext_resource type="Resource" path="res://resources/foods/butter.tres" id="4_5k7eq"]
+[ext_resource type="Resource" path="res://resources/foods/flour.tres" id="5_4d7al"]
+[ext_resource type="Resource" path="res://resources/foods/apple.tres" id="6_p63fq"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="7_n4mg1"]
 
 [resource]
 script = ExtResource("7_n4mg1")
 recipe_name = "APPLE_PIE"
-ingredients = Array[ExtResource("1_bcym6")]([SubResource("Resource_0lhhb"), SubResource("Resource_lhqen"), SubResource("Resource_hq4hx"), SubResource("Resource_s5fav"), SubResource("Resource_hgo5b")])
-outputs = Array[ExtResource("1_bcym6")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_bcym6")]([ExtResource("2_7tuoo"), ExtResource("3_p6no4"), ExtResource("4_5k7eq"), ExtResource("5_4d7al"), ExtResource("6_p63fq")])
+output = "res://resources/recipes/applePie.tres"

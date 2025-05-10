@@ -1,15 +1,14 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3 uid="uid://bq5r8q36ejbpn"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_elgpa"]
-[ext_resource type="Resource" uid="uid://dpqemay44wdln" path="res://resources/foods/banana.tres" id="2_83cuc"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_memyl"]
-[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://resources/foods/flour.tres" id="3_ex0wv"]
-[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="4_grakj"]
-[ext_resource type="Resource" uid="uid://dqrtp62fci4r0" path="res://resources/foods/sugar.tres" id="5_a6wbn"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_lyspi"]
+[ext_resource type="Resource" path="res://resources/foods/eggs.tres" id="2_2qcjm"]
+[ext_resource type="Resource" path="res://resources/foods/banana.tres" id="3_hq1vf"]
+[ext_resource type="Resource" path="res://resources/foods/flour.tres" id="4_4x11h"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="5_rw15e"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="6_1fbqr"]
 
 [resource]
-script = ExtResource("2_memyl")
+script = ExtResource("6_1fbqr")
 recipe_name = "BANANA_BREAD"
-ingredients = Array[ExtResource("1_elgpa")]([ExtResource("2_83cuc"), ExtResource("3_ex0wv"), ExtResource("4_grakj"), ExtResource("5_a6wbn")])
-outputs = Array[ExtResource("1_elgpa")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_lyspi")]([ExtResource("2_2qcjm"), ExtResource("3_hq1vf"), ExtResource("4_4x11h"), ExtResource("5_rw15e")])
+output = "res://resources/recipes/bananaBread.tres"

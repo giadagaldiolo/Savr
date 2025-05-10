@@ -1,13 +1,12 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3 uid="uid://conlwr6vttsyc"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_5626n"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_jtfda"]
-[ext_resource type="Resource" uid="uid://3utmkkktncwm" path="res://resources/foods/honey.tres" id="2_t461s"]
-[ext_resource type="Resource" uid="uid://n3egw5af66c4" path="res://resources/foods/orange.tres" id="3_mibng"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_dvwec"]
+[ext_resource type="Resource" path="res://resources/foods/orange.tres" id="2_vy3lw"]
+[ext_resource type="Resource" path="res://resources/foods/honey.tres" id="3_32pt7"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="4_y0rmn"]
 
 [resource]
-script = ExtResource("2_jtfda")
+script = ExtResource("4_y0rmn")
 recipe_name = "ORANGE_INFUSION"
-ingredients = Array[ExtResource("1_5626n")]([ExtResource("2_t461s"), ExtResource("3_mibng")])
-outputs = Array[ExtResource("1_5626n")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_dvwec")]([ExtResource("2_vy3lw"), ExtResource("3_32pt7")])
+output = "res://resources/recipes/orangeInfusion.tres"

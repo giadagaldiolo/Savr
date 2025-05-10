@@ -2,116 +2,139 @@
 	{
 		"food_name": "APPLE",
 		"texture": "res://assets/foods/apple.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/apple.tres"
 	},
 	{
 		"food_name": "BACON",
 		"texture": "res://assets/foods/bacon.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/bacon.tres"
 	},
 	{
 		"food_name": "BANANA",
 		"texture": "res://assets/foods/banana.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/banana.tres"
 	},
 	{
-		"food_name": "STALEd_BREAD",
+		"food_name": "STALE_BREAD",
 		"texture": "res://assets/foods/breads.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/staleBread.tres"
 	},
 	{
 		"food_name": "BROCCOLI",
 		"texture": "res://assets/foods/broccoli.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/broccoli.tres"
 	},
 	{
 		"food_name": "BUTTER",
 		"texture": "res://assets/foods/butter.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/butter.tres"
 	},
 	{
 		"food_name": "CARROTS",
 		"texture": "res://assets/foods/carrots.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/carrots.tres"
 	},
 	{
 		"food_name": "CHEESE",
 		"texture": "res://assets/foods/cheese.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/cheese.tres"
 	},
 	{
 		"food_name": "CHOCOLATE",
 		"texture": "res://assets/foods/chocolate-bar.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/chocolate.tres"
 	},
 	{
 		"food_name": "EGGS",
 		"texture": "res://assets/foods/egg.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/eggs.tres"
 	},
 	{
 		"food_name": "FLOUR",
 		"texture": "res://assets/foods/flour.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/flour.tres"
 	},
 	{
 		"food_name": "GARLIC",
 		"texture": "res://assets/foods/garlic.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/garlic.tres"
 	},
 	{
 		"food_name": "HONEY",
 		"texture": "res://assets/foods/honey.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/honey.tres"
 	},
 	{
 		"food_name": "LEMON",
 		"texture": "res://assets/foods/lemon.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/lemon.tres"
 	},
 	{
 		"food_name": "MILK",
 		"texture": "res://assets/foods/milk-carton.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/milk.tres"
 	},
 	{
 		"food_name": "ORANGE",
 		"texture": "res://assets/foods/orange.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/orange.tres"
 	},
 	{
 		"food_name": "PEAR",
 		"texture": "res://assets/foods/pear.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/pear.tres"
 	},
 	{
 		"food_name": "POTATO",
 		"texture": "res://assets/foods/potato.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/potato.tres"
 	},
 	{
 		"food_name": "SPICES",
 		"texture": "res://assets/foods/spices.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/spices.tres"
 	},
 	{
 		"food_name": "STRAWBERRY",
 		"texture": "res://assets/foods/strawberry.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/strawberry.tres"
 	},
 	{
 		"food_name": "SUGAR",
 		"texture": "res://assets/foods/sugar.png",
-		"spawn_location": "PANTRY"
+		"spawn_location": "PANTRY",
+		"output" : "res://resources/foods/sugar.tres"
 	},
 	{
 		"food_name": "TOMATO",
 		"texture": "res://assets/foods/cherry-tomato.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/tomato.tres"
 	},
 	{
 		"food_name": "YOGHURT",
 		"texture": "res://assets/foods/yoghurt.png",
-		"spawn_location": "FRIDGE"
+		"spawn_location": "FRIDGE",
+		"output" : "res://resources/foods/yoghurt.tres"
 	},
 ]

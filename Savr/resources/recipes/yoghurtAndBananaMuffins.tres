@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_11kod"]
+[ext_resource type="Resource" path="res://resources/foods/yoghurt.tres" id="2_xk2la"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_xi380"]
+[ext_resource type="Resource" path="res://resources/foods/banana.tres" id="4_7wkv0"]
+[ext_resource type="Resource" path="res://resources/foods/flour.tres" id="5_nonw2"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="6_2468h"]
+
+[resource]
+script = ExtResource("6_2468h")
+recipe_name = "YOGHURT_BANANA_MUFFINS"
+ingredients = Array[ExtResource("1_11kod")]([ExtResource("2_xk2la"), ExtResource("3_xi380"), ExtResource("4_7wkv0"), ExtResource("5_nonw2")])
+output = "res://resources/recipes/yoghurtAndBananaMuffins.tres"

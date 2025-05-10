@@ -8,7 +8,7 @@
 	"res://resources/foods/milk.tres",
   ],
   "required_recipes": [
-	"res://recipes/pear_and_strawberry_jam.tres",
-	"res://recipes/pear_and_strawberry_smoothie.tres"
+	"res://resources/recipes/pearAndStrawberryJam.tres",
+	"res://resources/recipes/pearAndStrawberrySmoothie.tres"
   ]
 }

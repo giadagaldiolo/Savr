@@ -9,8 +9,8 @@
 	"res://resources/foods/spices.tres"
   ],
   "required_recipes": [
-	"res://recipes/protein_smoothie.tres",
-	"res://recipes/yoghurt_and_banana_muffins.tres",
-	"res://recipes/yoghurt_cake.tres"
+	"res://resources/recipes/proteinSmoothie.tres",
+	"res://resources/recipes/yoghurtAndBananaMuffins.tres",
+	"res://resources/recipes/yoghurtCake.tres"
   ]
 }

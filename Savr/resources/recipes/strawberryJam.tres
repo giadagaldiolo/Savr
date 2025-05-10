@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_wyf2p"]
+[ext_resource type="Resource" path="res://resources/foods/strawberry.tres" id="2_xla7q"]
+[ext_resource type="Resource" path="res://resources/foods/sugar.tres" id="3_xatb2"]
+[ext_resource type="Resource" path="res://resources/foods/lemon.tres" id="4_1mchp"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_4y63a"]
+
+[resource]
+script = ExtResource("5_4y63a")
+recipe_name = "STRAWBERRY_JAM"
+ingredients = Array[ExtResource("1_wyf2p")]([ExtResource("2_xla7q"), ExtResource("3_xatb2"), ExtResource("4_1mchp")])
+output = "res://resources/recipes/strawberryJam.tres"

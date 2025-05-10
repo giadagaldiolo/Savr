@@ -1,13 +1,12 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3 uid="uid://dfclacsn2welb"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_i7qlt"]
-[ext_resource type="Resource" uid="uid://cf043p1lde53f" path="res://resources/foods/flour.tres" id="2_owsqu"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_syec6"]
-[ext_resource type="Resource" uid="uid://fwonfgbst2la" path="res://resources/foods/egg.tres" id="3_27hbs"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_rkuyq"]
+[ext_resource type="Resource" path="res://resources/foods/eggs.tres" id="2_45vb3"]
+[ext_resource type="Resource" path="res://resources/foods/flour.tres" id="3_jx02s"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="4_33ssb"]
 
 [resource]
-script = ExtResource("2_syec6")
+script = ExtResource("4_33ssb")
 recipe_name = "PASTA"
-ingredients = Array[ExtResource("1_i7qlt")]([ExtResource("2_owsqu"), ExtResource("3_27hbs")])
-outputs = Array[ExtResource("1_i7qlt")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_rkuyq")]([ExtResource("2_45vb3"), ExtResource("3_jx02s")])
+output = "res://resources/recipes/pasta.tres"

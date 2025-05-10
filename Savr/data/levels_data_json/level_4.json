@@ -5,13 +5,13 @@
 	"res://resources/foods/cheese.tres",
 	"res://resources/foods/carrots.tres",
 	"res://resources/foods/broccoli.tres",
-	"res://resources/foods/staled_bread.tres",
+	"res://resources/foods/staleBread.tres",
 	"res://resources/foods/garlic.tres",
 	"res://resources/foods/flour.tres"
   ],
   "required_recipes": [
-	"res://recipes/tomato_croutons.tres",
-	"res://recipes/bread_soup.tres",
-	"res://recipes/bread_balls.tres"
+	"res://resources/recipes/tomatoCroutons.tres",
+	"res://resources/recipes/breadSoup.tres",
+	"res://resources/recipes/breadBalls.tres"
   ]
 }

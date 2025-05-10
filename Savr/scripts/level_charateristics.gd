@@ -97,7 +97,6 @@ func load_levels_from_json(level_idx: int):
 	for food_path in json_data.get("initial_foods", []):
 		var food = load(food_path)
 		if food is FoodResource:
-			print(true)
 			initial_foods.append(food)
 
 	required_recipes.clear()
@@ -105,6 +104,8 @@ func load_levels_from_json(level_idx: int):
 		var recipe = load(recipe_path)
 		if recipe is RecipeResource:
 			required_recipes.append(recipe)
+	print("required recipes: ")
+	print(required_recipes)
 	level_index = level_idx
 
 

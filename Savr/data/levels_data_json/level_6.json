@@ -9,7 +9,7 @@
 	"res://resources/foods/lemon.tres",
   ],
   "required_recipes": [
-	"res://recipes/strawberry_jam.tres",
-	"res://recipes/strawberry_crepes.tres"
+	"res://resources/recipes/strawberryJam.tres",
+	"res://resources/recipes/strawberryCrepes.tres"
   ]
 }

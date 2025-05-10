@@ -8,3 +8,4 @@ script = ExtResource("1_kfnbc")
 food_name = "CARROTS"
 texture = ExtResource("2_mghm4")
 spawn_location = 0
+output = "res://resources/foods/carrots.tres"

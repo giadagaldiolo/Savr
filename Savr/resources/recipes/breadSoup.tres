@@ -1,15 +1,13 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3 uid="uid://bcq6d6efn08p6"]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
 
-[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_v81fl"]
-[ext_resource type="Resource" uid="uid://b4h4cqs65asaf" path="res://resources/foods/staleBread.tres" id="2_8vnkb"]
-[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="2_vpwci"]
-[ext_resource type="Resource" uid="uid://tubplcyfmsd" path="res://resources/foods/tomato.tres" id="3_h5jqn"]
-[ext_resource type="Resource" uid="uid://dhirg7w04g8xu" path="res://resources/foods/broccoli.tres" id="4_annxy"]
-[ext_resource type="Resource" uid="uid://d30gq4m5ofos7" path="res://resources/foods/carrots.tres" id="5_k827q"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_p6k4q"]
+[ext_resource type="Resource" path="res://resources/foods/tomato.tres" id="2_s8jfi"]
+[ext_resource type="Resource" path="res://resources/foods/broccoli.tres" id="3_i6pik"]
+[ext_resource type="Resource" path="res://resources/foods/carrots.tres" id="4_01elr"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_6wf80"]
 
 [resource]
-script = ExtResource("2_vpwci")
+script = ExtResource("5_6wf80")
 recipe_name = "BREAD_SOUP"
-ingredients = Array[ExtResource("1_v81fl")]([ExtResource("2_8vnkb"), ExtResource("3_h5jqn"), ExtResource("4_annxy"), ExtResource("5_k827q")])
-outputs = Array[ExtResource("1_v81fl")]([])
-metadata/_custom_type_script = "uid://bt5glruuytk4l"
+ingredients = Array[ExtResource("1_p6k4q")]([ExtResource("2_s8jfi"), ExtResource("3_i6pik"), ExtResource("4_01elr")])
+output = "res://resources/recipes/breadSoup.tres"

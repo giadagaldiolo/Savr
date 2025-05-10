@@ -12,9 +12,6 @@ var session_cookie := ""  # Ricevuto dal login
 var pending_action := ""
 var pending_data := {}
 
-signal progress_loaded(data)
-signal progress_saved()
-signal progress_updated()
 
 func _ready():
 	await get_tree().process_frame

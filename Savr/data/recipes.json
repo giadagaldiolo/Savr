@@ -1,0 +1,137 @@
+[
+  {
+	"recipe_name": "APPLE_PIE",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/sugar.tres","res://resources/foods/butter.tres","res://resources/foods/flour.tres","res://resources/foods/apple.tres"],
+	"output": "res://resources/recipes/applePie.tres"
+  },
+  {
+	"recipe_name": "BANANA_BREAD",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/banana.tres","res://resources/foods/flour.tres","res://resources/foods/sugar.tres"],
+	"output": "res://resources/recipes/bananaBread.tres"
+  },
+  {
+	"recipe_name": "BANANA_CREPES",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/banana.tres","res://resources/foods/flour.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/bananaCrepes.tres"
+  },
+  {
+	"recipe_name": "BANANA_SMOOTHIE",
+	"ingredients": ["res://resources/foods/banana.tres", "res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/bananaSmoothie.tres"
+  },
+  {
+	"recipe_name": "BREAD_BALLS",
+	"ingredients": ["res://resources/foods/cheese.tres", "res://resources/foods/bacon.tres","res://resources/foods/staleBread.tres"],
+	"output": "res://resources/recipes/breadBalls.tres"
+  },
+  {
+	"recipe_name": "BREAD_PIE",
+	"ingredients": ["res://resources/foods/milk.tres", "res://resources/foods/sugar.tres","res://resources/foods/staleBread.tres"],
+	"output": "res://resources/recipes/breadPie.tres"
+  },
+  {
+	"recipe_name": "BREAD_SOUP",
+	"ingredients": ["res://resources/foods/stale_bread.tres", "res://resources/foods/tomato.tres","res://resources/foods/broccoli.tres","res://resources/foods/carrots.tres"],
+	"output": "res://resources/recipes/breadSoup.tres"
+  },
+  {
+	"recipe_name": "CARAMELISED_APPLES",
+	"ingredients": ["res://resources/foods/apple.tres", "res://resources/foods/sugar.tres","res://resources/foods/lemon.tres"],
+	"output": "res://resources/recipes/caramelisedApples.tres"
+  },
+  {
+	"recipe_name": "CITRUS_FRUIT_BISCUITS",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/lemon.tres","res://resources/foods/flour.tres","res://resources/foods/sugar.tres","res://resources/foods/orange.tres"],
+	"output": "res://resources/recipes/citrusFruitBiscuits.tres"
+  },
+  {
+	"recipe_name": "COOKIES",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/butter.tres","res://resources/foods/flour.tres","res://resources/foods/sugar.tres"],
+	"output": "res://resources/recipes/cookies.tres"
+  },
+  {
+	"recipe_name": "CREPES",
+	"ingredients": ["res://resources/foods/eggs.tres","res://resources/foods/flour.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/crepes.tres"
+  },
+  {
+	"recipe_name": "FRENCH_TOAST",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/sugar.tres","res://resources/foods/staleBread.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/frenchToast.tres"
+  },
+  {
+	"recipe_name": "LEMON_INFUSION",
+	"ingredients": ["res://resources/foods/honey.tres", "res://resources/foods/lemon.tres"],
+	"output": "res://resources/recipes/leomInfusion.tres"
+  },
+  {
+	"recipe_name": "OMELETTE",
+	"ingredients": ["res://resources/foods/eggs.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/omelette.tres"
+  },
+  {
+	"recipe_name": "ORANGE_INFUSION",
+	"ingredients": ["res://resources/foods/orange.tres", "res://resources/foods/honey.tres"],
+	"output": "res://resources/recipes/orangeInfusion.tres"
+  },
+  {
+	"recipe_name": "ORANGE_JUICE",
+	"ingredients": ["res://resources/foods/orange.tres"],
+	"output": "res://resources/recipes/orangeJuice.tres"
+  },
+  {
+	"recipe_name": "PASTA",
+	"ingredients": ["res://resources/foods/eggs.tres","res://resources/foods/flour.tres"],
+	"output": "res://resources/recipes/pasta.tres"
+  },
+  {
+	"recipe_name": "PEAR_STRAWBERRY_JAM",
+	"ingredients": ["res://resources/foods/pear.tres", "res://resources/foods/strawberry.tres","res://resources/foods/sugar.tres"],
+	"output": "res://resources/recipes/pearAndStrawberryJam.tres"
+  },
+  {
+	"recipe_name": "PEAR_STRAWBERRY_SMOOTHIE",
+	"ingredients": ["res://resources/foods/pear.tres", "res://resources/foods/strawberry.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/pearAndStrawberrySmoothie.tres"
+  },
+  {
+	"recipe_name": "PROTEIN_SMOOTHIE",
+	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/banana.tres"],
+	"output": "res://resources/recipes/proteinSmoothie.tres"
+  },
+  {
+	"recipe_name": "STRAWBERRY_CREPES",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/flour.tres","res://resources/foods/strawberry.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/strawberryCrepes.tres"
+  },
+  {
+	"recipe_name": "STRAWBERRY_JAM",
+	"ingredients": ["res://resources/foods/strawberry.tres", "res://resources/foods/sugar.tres","res://resources/foods/lemon.tres"],
+	"output": "res://resources/recipes/strawberryJam.tres"
+  },
+  {
+	"recipe_name": "STRAWBERRY_SMOOTHIE",
+	"ingredients": ["res://resources/foods/strawberry.tres","res://resources/foods/milk.tres"],
+	"output": "res://resources/recipes/strawberrySmoothie.tres"
+  },
+  {
+	"recipe_name": "TOMATO_CROUTONS",
+	"ingredients": ["res://resources/foods/tomato.tres", "res://resources/foods/garlic.tres","res://resources/foods/staleBread.tres"],
+	"output": "res://resources/recipes/tomatoCroutons.tres"
+  },
+  {
+	"recipe_name": "TOMATO_PASTA",
+	"ingredients": ["res://resources/foods/eggs.tres", "res://resources/foods/flour.tres","res://resources/foods/tomato.tres"],
+	"output": "res://resources/recipes/tomatoPasta.tres"
+  },
+  {
+	"recipe_name": "YOGHURT_BANANA_MUFFINS",
+	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/banana.tres","res://resources/foods/flour.tres"],
+	"output": "res://resources/recipes/yoghurtAndBananaMuffins.tres"
+  },
+  {
+	"recipe_name": "YOGHURT_CAKE",
+	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/flour.tres"],
+	"output": "res://resources/recipes/yoghurtCake.tres"
+  }
+]
