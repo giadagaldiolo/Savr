@@ -31,7 +31,7 @@
   },
   {
 	"recipe_name": "BREAD_SOUP",
-	"ingredients": ["res://resources/foods/stale_bread.tres", "res://resources/foods/tomato.tres","res://resources/foods/broccoli.tres","res://resources/foods/carrots.tres"],
+	"ingredients": ["res://resources/foods/staleBread.tres", "res://resources/foods/tomato.tres","res://resources/foods/broccoli.tres","res://resources/foods/carrots.tres"],
 	"output": "res://resources/recipes/breadSoup.tres"
   },
   {

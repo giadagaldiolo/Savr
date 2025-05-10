@@ -55,5 +55,8 @@ func _draw() -> void:
 	draw_rect(rect, border_color, false, border_thickness)
 
 func _on_food_expired():
+	# Blocca tutte le progress bar
+	get_tree().call_group("ProgressBars", "set_process", false)
+
 	ui_manager.show_lose_popup()
 	cook_manager.lose()

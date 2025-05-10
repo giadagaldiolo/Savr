@@ -17,7 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://ch8mjylyn6bdt" path="res://assets/pan (1).png" id="15_38mka"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="16_nijtg"]
 [ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="17_vprhr"]
-[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://experiments/food.tscn" id="18_n4hcw"]
+[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://scenes/food.tscn" id="18_n4hcw"]
 [ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="19_7ttr4"]
 [ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="20_475l0"]
 [ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/PlayerProgressManager.gd" id="21_xp3ar"]
@@ -308,7 +308,7 @@ theme_override_colors/font_color = Color(0.984375, 0.984375, 0.984375, 1)
 theme_override_colors/font_outline_color = Color(0.937255, 0.705882, 0.411765, 1)
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("7_gwbx5")
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 35
 horizontal_alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer_UI"]

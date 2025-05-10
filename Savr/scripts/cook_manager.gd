@@ -16,7 +16,7 @@ class_name CookManager
 
 var required_recipes      : Array[RecipeResource] = []
 var food_objects : Array = []
-var points: int = 0.0
+var points: float = 0.0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
 var level_index = 0
@@ -131,7 +131,6 @@ func lose():
 		if not Global.discovered_recipes.has(recipe_name):
 			Global.discovered_recipes.append(recipe_name) 
 			
-	var updated = false
 	# Controlla se hai fatto un nuovo record
 	if points >= Global.score[level_index]:
 		Global.score[level_index] = points
@@ -139,8 +138,8 @@ func lose():
 
 func win():
 	#stop Timer
-	for bar in get_tree().get_nodes_in_group("food_timer"):
-		bar.set_process(false)
+	get_tree().call_group("ProgressBars", "set_process", false)
+	
 	ui.show_win_popup();
 	# update dictionary
 	for recipe_name in completed_recipes:

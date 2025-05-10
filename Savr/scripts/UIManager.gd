@@ -78,7 +78,7 @@ func _update_recipe_list() -> void:
 func update_language_recipe_list_label() -> void:
 	recipe_list_label.text = labelTextRecipes
 	
-func update_score(points: int) -> void:
+func update_score(points: float) -> void:
 	levelPoints = points
 	score_label.text = tr("CURRENT_SCORE") + " %d" % points
 
