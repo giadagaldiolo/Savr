@@ -33,6 +33,7 @@ NO_VALID_RECIPE,No valid recipe: 1 point lost!,Ricetta sbagliata: perdi 1 punto!
 VALID_RECIPE,Valid recipe: you get,Ricetta corretta: ottieni,
 POINTS,Points,Punti,
 TOO_MANY_INGREDIENDS,Too many ingredients added: 1 point for each lost!,Hai usato troppi ingredienti: perdi 1 punto per ognuno,
+DISCOVERED_RECIPES,Discovered recipes,Ricette scoperte,
 
 APPLE_PIE,Apple pie,Torta di mele,
 BANANA_BREAD,Banana Bread,Banana Bread,

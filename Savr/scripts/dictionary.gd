@@ -34,7 +34,8 @@ func _ready() -> void:
 		
 		# Crea la Label da mettere sopra
 		var label := Label.new()
-		label.text = tr(recipe)
+		label.text = recipe.to_upper().replace(" ", "_")
+		print(label.text)
 		label.anchor_left = 0
 		label.anchor_right = 1
 		label.anchor_top = 0
@@ -63,7 +64,7 @@ func _ready() -> void:
 
 func _on_recipe_button_pressed(recipe_name: String):
 	var recipe_data = get_recipe_by_name(recipe_name)
-	var container = $IngredientDisplay/MarginContainer/IngredientsList
+	var container = $IngredientDisplay/MarginContainer/ScrollContainer/IngredientsList
 	if not container:
 		push_error("IngredientsList node not found!")
 		return
@@ -76,15 +77,16 @@ func _on_recipe_button_pressed(recipe_name: String):
 
 		var texture_image = TextureRect.new()
 		texture_image.texture = ingredient.texture
-		texture_image.custom_minimum_size = Vector2(100, 100)
-		texture_image.expand_mode = ExpandMode.EXPAND_IGNORE_SIZE
+		texture_image.custom_minimum_size = Vector2(80, 80)
+		texture_image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		texture_image.stretch_mode = TextureRect.STRETCH_SCALE
 		
 		var label = Label.new()
 		var font := FontVariation.new()
-		label.text = ingredient.food_name
+		label.text = ingredient.food_name.to_upper().replace(" ", "_")
 		font.base_font = load("res://assets/font/MintDayz-z8600.ttf")
 		label.add_theme_font_override("font", font)
-		label.add_theme_font_size_override("font_size", 60)
+		label.add_theme_font_size_override("font_size", 55)
 		label.add_theme_constant_override("outline_size", 10)
 		label.add_theme_constant_override("font_outline_color", 1)
 		label.add_theme_color_override("font_outline_color", Color(173/255.0, 109/255.0, 17/255.0, 1))
@@ -92,7 +94,7 @@ func _on_recipe_button_pressed(recipe_name: String):
 		hbox.add_child(texture_image)
 		hbox.add_child(label)
 
-		$IngredientDisplay/MarginContainer/IngredientsList.add_child(hbox)
+		$IngredientDisplay/MarginContainer/ScrollContainer/IngredientsList.add_child(hbox)
 
 
 func get_recipe_by_name(nameOfRecipe: String) -> RecipeResource:

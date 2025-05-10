@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://c3joayd0hgoyf"]
+[gd_scene load_steps=14 format=3 uid="uid://c3joayd0hgoyf"]
 
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_v3hk5"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_pf0d8"]
@@ -7,7 +7,6 @@
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_chnnl"]
 [ext_resource type="Script" uid="uid://b6r8xv4bhnbc0" path="res://scripts/dictionary.gd" id="7_805ry"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="7_uh5ey"]
-[ext_resource type="Texture2D" uid="uid://bmvkuwjf1wo4j" path="res://assets/foods/egg.png" id="8_8avur"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="9_jv700"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_waenk"]
@@ -61,6 +60,24 @@ texture_hover = SubResource("AtlasTexture_bw2jt")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("6_chnnl")
+
+[node name="LabelTitle" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.0375
+anchor_right = 0.761719
+anchor_bottom = 0.0791667
+offset_right = 306.0
+offset_bottom = 141.0
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_fonts/font = ExtResource("9_jv700")
+theme_override_font_sizes/font_size = 85
+text = "DISCOVERED_RECIPES"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="BackButton" type="TextureButton" parent="."]
 custom_minimum_size = Vector2(350, 350)
@@ -118,27 +135,11 @@ offset_bottom = 379.0
 theme_override_constants/margin_left = 15
 theme_override_constants/margin_right = 15
 
-[node name="IngredientsList" type="VBoxContainer" parent="RecipeDisplay/IngredientDisplay/MarginContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="RecipeDisplay/IngredientDisplay/MarginContainer"]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="RecipeDisplay/IngredientDisplay/MarginContainer/IngredientsList"]
+[node name="IngredientsList" type="VBoxContainer" parent="RecipeDisplay/IngredientDisplay/MarginContainer/ScrollContainer"]
 layout_mode = 2
-theme_override_constants/separation = 50
-
-[node name="TextureRect" type="TextureRect" parent="RecipeDisplay/IngredientDisplay/MarginContainer/IngredientsList/HBoxContainer"]
-custom_minimum_size = Vector2(100, 100)
-layout_mode = 2
-texture = ExtResource("8_8avur")
-expand_mode = 1
-
-[node name="Label" type="Label" parent="RecipeDisplay/IngredientDisplay/MarginContainer/IngredientsList/HBoxContainer"]
-layout_mode = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_outline_color = Color(0.679688, 0.425738, 0.0663757, 1)
-theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("9_jv700")
-theme_override_font_sizes/font_size = 60
-text = "Eggs"
 
 [connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
 [connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
