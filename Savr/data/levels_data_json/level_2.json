@@ -7,11 +7,11 @@
 	"res://resources/foods/tomato.tres",
 	"res://resources/foods/strawberry.tres",
 	"res://resources/foods/sugar.tres",
-	"res://resources/foods/schocolate.tres"
+	"res://resources/foods/chocolate.tres"
   ],
   "required_recipes": [
 	"res://resources/recipes/tomatoPasta.tres",
 	"res://resources/recipes/bananaCrepes.tres",
-	"res:/resources//recipes/strawberrySmoothie.tres"
+	"res://resources//recipes/strawberrySmoothie.tres"
   ]
 }

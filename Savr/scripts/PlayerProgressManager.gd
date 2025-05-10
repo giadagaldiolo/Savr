@@ -19,7 +19,7 @@ func _ready():
 	if http_request:
 		http_request.connect("request_completed", Callable(self, "_on_request_completed"))
 	else:
-		push_error("Errore: nodo HttpRequest mancante.")
+		print("Errore: nodo HttpRequest mancante.")
 
 
 func update_score_and_unlock_next_level():
@@ -42,5 +42,5 @@ func update_score_and_unlock_next_level():
 
 
 func _on_request_completed(_result, response_code, _headers, body):
-	print("Status code: ", response_code)
+	#print("Status code: ", response_code)
 	print("Response body: ", body.get_string_from_utf8())

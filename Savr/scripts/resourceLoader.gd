@@ -39,7 +39,6 @@ func create_food_resources():
 
 		var out_path = food_data["output"]
 		food_res.output = out_path
-		print(food_res.food_name, food_res.spawn_location, food_res.output)
 		if not FileAccess.file_exists(out_path):
 			ResourceSaver.save(food_res, out_path)
 
@@ -66,6 +65,5 @@ func create_recipe_resources():
 
 		var out_path = recipe_data["output"]
 		recipe_res.output = out_path
-		print(recipe_res.recipe_name,recipe_res.ingredients)
 		if not FileAccess.file_exists(out_path):
 			ResourceSaver.save(recipe_res, out_path)

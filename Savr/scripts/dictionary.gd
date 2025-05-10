@@ -1,8 +1,20 @@
 extends HBoxContainer
 
+var all_recipes: Array[RecipeResource] = []
 
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
+	# Carica tutte le ricette dalla cartella
+	var dir = DirAccess.open("res://resources/recipes")
+	if dir:
+		dir.list_dir_begin()
+		var file_name = dir.get_next()
+		while file_name != "":
+			if file_name.ends_with(".tres"):
+				var recipe: RecipeResource = load("res://resources/recipes/" + file_name)
+				all_recipes.append(recipe)
+			file_name = dir.get_next()
+			
 	for recipe in Global.discovered_recipes:
 		var atlas_texture_normal = AtlasTexture.new()
 		atlas_texture_normal.atlas = preload("res://assets/Button.png") 
@@ -36,11 +48,12 @@ func _ready() -> void:
 
 	
 		var font := FontVariation.new()
-		font.base_font = load("res://font/MintDayz-z8600.ttf")
+		font.base_font = load("res://assets/font/MintDayz-z8600.ttf")
 		label.add_theme_font_override("font", font)
 		label.add_theme_font_size_override("font_size", 40)
 		label.add_theme_constant_override("outline_size", 8)
 		label.add_theme_constant_override("font_outline_color", 1)
+		label.add_theme_color_override("font_outline_color", Color(3/255.0, 177/255.0, 221/255.0, 1))
 
 
 		texture_button.add_child(label)
@@ -50,27 +63,45 @@ func _ready() -> void:
 
 func _on_recipe_button_pressed(recipe_name: String):
 	var recipe_data = get_recipe_by_name(recipe_name)
-	$IngredientDisplay/MarginContainer/IngredientsList.clear()  # Cancella vecchi ingredienti
+	var container = $IngredientDisplay/MarginContainer/IngredientsList
+	if not container:
+		push_error("IngredientsList node not found!")
+		return
+	
+	clear_container(container)  # Delete previous ingredients
 
 	for ingredient in recipe_data.ingredients:
 		var hbox = HBoxContainer.new()
+		hbox.add_theme_constant_override("separation", 50)
 
-		var tex = TextureRect.new()
-		tex.texture = load(ingredient.image_path)  # o direttamente ingredient.image if è già una Texture2D
-		tex.custom_minimum_size = Vector2(64, 64)
-
+		var texture_image = TextureRect.new()
+		texture_image.texture = ingredient.texture
+		texture_image.custom_minimum_size = Vector2(100, 100)
+		texture_image.expand_mode = ExpandMode.EXPAND_IGNORE_SIZE
+		
 		var label = Label.new()
+		var font := FontVariation.new()
 		label.text = ingredient.food_name
+		font.base_font = load("res://assets/font/MintDayz-z8600.ttf")
+		label.add_theme_font_override("font", font)
+		label.add_theme_font_size_override("font_size", 60)
+		label.add_theme_constant_override("outline_size", 10)
+		label.add_theme_constant_override("font_outline_color", 1)
+		label.add_theme_color_override("font_outline_color", Color(173/255.0, 109/255.0, 17/255.0, 1))
 
-		hbox.add_child(tex)
+		hbox.add_child(texture_image)
 		hbox.add_child(label)
 
-		$IngredientDisplay/IngredientsList.add_child(hbox)
+		$IngredientDisplay/MarginContainer/IngredientsList.add_child(hbox)
 
-func get_recipe_by_name(name: String) -> RecipeResource:
-	# Find recipe list from CookManager
-	var cook_manager := get_tree().root.get_node("Game/GameManager/CookManager") as CookManager 
-	for recipe in cook_manager.recipes:
-		if recipe.recipe_name == name:
+
+func get_recipe_by_name(nameOfRecipe: String) -> RecipeResource:
+	for recipe in all_recipes:
+		if recipe.recipe_name == nameOfRecipe:
 			return recipe
 	return null
+
+func clear_container(container: Node):
+	for child in container.get_children():
+		container.remove_child(child)
+		child.queue_free()

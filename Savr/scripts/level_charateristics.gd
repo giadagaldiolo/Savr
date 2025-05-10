@@ -104,8 +104,6 @@ func load_levels_from_json(level_idx: int):
 		var recipe = load(recipe_path)
 		if recipe is RecipeResource:
 			required_recipes.append(recipe)
-	print("required recipes: ")
-	print(required_recipes)
 	level_index = level_idx
 
 
