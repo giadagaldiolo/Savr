@@ -1,13 +1,14 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=7 format=3]
 
-[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_p6k4q"]
-[ext_resource type="Resource" path="res://resources/foods/tomato.tres" id="2_s8jfi"]
-[ext_resource type="Resource" path="res://resources/foods/broccoli.tres" id="3_i6pik"]
-[ext_resource type="Resource" path="res://resources/foods/carrots.tres" id="4_01elr"]
-[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_6wf80"]
+[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_s8jfi"]
+[ext_resource type="Resource" path="res://resources/foods/staleBread.tres" id="2_i6pik"]
+[ext_resource type="Resource" path="res://resources/foods/tomato.tres" id="3_01elr"]
+[ext_resource type="Resource" path="res://resources/foods/broccoli.tres" id="4_6wf80"]
+[ext_resource type="Resource" path="res://resources/foods/carrots.tres" id="5_fkmu1"]
+[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="6_pllkb"]
 
 [resource]
-script = ExtResource("5_6wf80")
+script = ExtResource("6_pllkb")
 recipe_name = "BREAD_SOUP"
-ingredients = Array[ExtResource("1_p6k4q")]([ExtResource("2_s8jfi"), ExtResource("3_i6pik"), ExtResource("4_01elr")])
+ingredients = Array[ExtResource("1_s8jfi")]([ExtResource("2_i6pik"), ExtResource("3_01elr"), ExtResource("4_6wf80"), ExtResource("5_fkmu1")])
 output = "res://resources/recipes/breadSoup.tres"

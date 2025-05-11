@@ -60,7 +60,3 @@ func animateGridPosition(finalValue):
 
 func _on_book_recipe_button_pressed() -> void:
 	SceneTransition.change_scene("res://scenes/dictionary.tscn", "dissolve")
-
-
-func _on_info_button_pressed() -> void:
-	SceneTransition.change_scene("res://scenes/info_page.tscn", "dissolve")
