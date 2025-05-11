@@ -20,6 +20,7 @@ var points: float = 0.0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
 var level_index = 0
+var saved_ingredients: Array[String] = []
 
 
 func _ready() -> void:
@@ -97,23 +98,27 @@ func _on_cook_button_pressed() -> void:
 		points -= 1.0
 		points = max(points, 0.0) # points should not be <0
 		ui.update_score(points) 
-		ui.update_feedback_label(tr("NO_VALID_RECIPE"))
+		ui.update_feedback_label("NO_VALID_RECIPE")
 		return
 
 
 	var recipe_name = recipe.recipe_name
 
-	# Mark recipe completed in the UI:
-	ui.mark_recipe_completed(recipe_name)
-	points += _score_per_recipe 
-	ui.update_feedback_label("%s %d %s" % [tr("VALID_RECIPE"), _score_per_recipe, tr("POINTS")])
+	# Mark recipe completed in the UI if not already done:
+	if not completed_recipes.has(recipe_name):
+		ui.mark_recipe_completed(recipe_name)
+		points += _score_per_recipe 
+		ui.update_feedback_label("VALID_RECIPE_FORMATTED", [_score_per_recipe])
+		completed_recipes.append(recipe_name)
+	else:
+		ui.update_feedback_label("RECIPE_ALREADY_DONE")
 	
 	# check for extra ingredients -> lose 1 point for each
 	var foods_in_pan = _get_foods_in_pan()
 	if foods_in_pan.size() > recipe.ingredients.size():
 		var extra = foods_in_pan.size() - recipe.ingredients.size()
 		points -= extra 
-		ui.update_feedback_label(tr("TOO_MANY_INGREDIENDS"))
+		ui.update_feedback_label("TOO_MANY_INGREDIENDS")
 
 	points = max(points, 0.0) # points should not be <0
 	ui.update_score(points)
@@ -141,10 +146,12 @@ func stop_progress_bar() -> void:
 
 	for f in food_objects:
 		if f.food_data.spawn_location == FoodResource.SpawnLocation.FRIDGE:
-			if not remaining_ingredients.has(f.food_data.food_name):
+			var food_name = f.food_data.food_name
+			if not remaining_ingredients.has(food_name) and not saved_ingredients.has(food_name):
 				var bar = f.get_node("ProgressBar")
 				bar.set_process(false)
-				ui.update_feedback_label(tr("YOU_SAVED") + " " + f.food_data.food_name.to_lower() + "!")
+				saved_ingredients.append(food_name)
+				ui.update_feedback_label("YOU_SAVED", food_name)
 				
 func lose() -> void:
 	# update dictionary

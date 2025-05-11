@@ -9,6 +9,7 @@ class_name UIManager
 @export var end_game_popup_path    : NodePath
 @export var record_score_label_path : NodePath
 @export var feedback_label_path    : NodePath
+@export var feedback_scroll_container_path: NodePath
 
 @onready var recipe_list_label = get_node(recipe_list_label_path) as Label
 @onready var score_label = get_node(score_label_path) as Label
@@ -20,9 +21,11 @@ class_name UIManager
 @onready var points_label = end_game_popup.get_node("Control/LabelPointsOfLevel") as Label
 @onready var main_menu_button = end_game_popup.get_node("Control/HBoxContainer/MainMenuButton") as Button
 @onready var lvl = get_node(level_chars_path) as LevelCharacteristics
+@onready var feedback_scroll_container = get_node(feedback_scroll_container_path) as ScrollContainer
 
 var levelPoints = 0.0 # per la traduzione
 var labelTextRecipes = "" # per la traduzione
+var _feedback_messages: Array = [] #per la traduzione
 
 var _current_recipes: Dictionary = {}
 # Holds the current “discovered” state for each recipe.
@@ -41,6 +44,7 @@ func update_texts() -> void:
 	_update_recipe_list()
 	update_score(levelPoints)
 	update_language_recipe_list_label()
+	update_language_feedback_label()
 	
 
 func set_number_of_level() -> void:
@@ -55,10 +59,37 @@ func _initialize_required(required: Array) -> void:
 func show_record_score() -> void:
 	record_score_label.text = " %d" % Global.score[lvl.level_index] + "/ 12"
 	
-func update_feedback_label(message: String) -> void:
-	feedback_label.text += message + "\n"
+func update_feedback_label(key: String, param: Variant = null) -> void:
+	_feedback_messages.append([key, param])
+	_refresh_feedback_label()
 	
-# PUBLIC: call this when you successfully cook one
+func _refresh_feedback_label() -> void:
+	var final_text = ""
+	for entry in _feedback_messages:
+		var key = entry[0]
+		var param = entry[1]
+
+		var line = ""
+		if param == null:
+			line = tr(key)
+		elif param is Array:
+			# Formattazione con più parametri
+			line = tr(key) % param
+		else:
+			line = tr(key) + " " + tr(str(param).to_upper().replace(" ", "_")).to_lower() + "!"
+
+		final_text += line + "\n"
+
+	feedback_label.text = final_text
+
+	await get_tree().process_frame
+	if feedback_scroll_container:
+		var vbar = feedback_scroll_container.get_v_scroll_bar()
+		if vbar:
+			vbar.value = vbar.max_value
+
+	
+
 func mark_recipe_completed(nameStr: String) -> void:
 	if _current_recipes.has(nameStr):
 		_current_recipes[nameStr] = true
@@ -79,6 +110,9 @@ func _update_recipe_list() -> void:
 	
 func update_language_recipe_list_label() -> void:
 	recipe_list_label.text = labelTextRecipes
+	
+func update_language_feedback_label()-> void:
+	_refresh_feedback_label()
 	
 func update_score(points: float) -> void:
 	levelPoints = points

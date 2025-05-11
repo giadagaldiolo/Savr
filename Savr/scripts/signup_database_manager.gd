@@ -108,5 +108,7 @@ func find_error_type(error_code: String, response: Dictionary) -> String:
 			return ("ERROR_INVALID_CREDENTIALS")
 		"user_already_exists":
 			return ("ERROR_USER_EXISTS")
+		"general_rate_limit_exceeded":
+			return("ERROR_LIMIT_ENDOPOINT_REACHED")
 		_:
 			return ("ERROR_UNKNOWN")

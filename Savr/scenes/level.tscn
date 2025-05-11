@@ -90,6 +90,7 @@ score_label_path = NodePath("ScoreNumberLabel")
 end_game_popup_path = NodePath("EndGamePanel")
 record_score_label_path = NodePath("RecordScoreNumberLabel")
 feedback_label_path = NodePath("ScrollContainer/FeedbackLabel")
+feedback_scroll_container_path = NodePath("ScrollContainer")
 
 [node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("3_5k0ak")]
 
