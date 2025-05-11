@@ -1,62 +1,76 @@
-[gd_scene load_steps=30 format=3 uid="uid://cryogod68mtmc"]
+[gd_scene load_steps=34 format=3 uid="uid://cryogod68mtmc"]
 
-[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_4ab0e"]
-[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="2_p62il"]
-[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="3_c3o0d"]
-[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="4_c8ctg"]
-[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="5_xog87"]
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="6_fq0wv"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="7_gwbx5"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="8_kbcxf"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="9_roaf3"]
-[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="10_eu7jx"]
-[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_wuciw"]
-[ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/restart_button.tscn" id="12_3nw6c"]
-[ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/main_menu_button.tscn" id="13_2cqhq"]
-[ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="14_rel61"]
-[ext_resource type="Texture2D" uid="uid://ch8mjylyn6bdt" path="res://assets/pan (1).png" id="15_38mka"]
-[ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="16_nijtg"]
-[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="17_vprhr"]
-[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://scenes/food.tscn" id="18_n4hcw"]
-[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="19_7ttr4"]
-[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="20_475l0"]
-[ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/PlayerProgressManager.gd" id="21_xp3ar"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="1_h6wmr"]
+[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="2_pqd0y"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="3_5k0ak"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="4_wu01b"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="5_3ies3"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="6_xy2fk"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="7_cmcjb"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="8_556r4"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="9_7agi7"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="10_kih21"]
+[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_w3o6u"]
+[ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/restart_button.tscn" id="12_2e2fo"]
+[ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/main_menu_button.tscn" id="13_gur6y"]
+[ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/fridge.png" id="14_v3why"]
+[ext_resource type="Texture2D" uid="uid://ch8mjylyn6bdt" path="res://assets/pan (1).png" id="15_asl66"]
+[ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/shelf.png" id="16_2jdvr"]
+[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="17_q4oe8"]
+[ext_resource type="PackedScene" uid="uid://dl3kd4wn3q7rb" path="res://scenes/food.tscn" id="18_svjb4"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="19_c1pbi"]
+[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="20_535f6"]
+[ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/PlayerProgressManager.gd" id="21_50fbu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h6wmr"]
+bg_color = Color(1, 1, 1, 0.65098)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jqv5m"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(173, 433, 425, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_noix2"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6gwlt"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_c2nc4"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vhxpm"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(3093, 319, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_arkx4"]
-atlas = ExtResource("6_fq0wv")
+atlas = ExtResource("6_xy2fk")
 region = Rect2(3706, 319, 182, 189)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_pqd0y"]
+atlas = ExtResource("10_kih21")
+region = Rect2(3608, 4033, 320, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h6wmr"]
+atlas = ExtResource("10_kih21")
+region = Rect2(3608, 4033, 320, 109)
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_025c5"]
-texture = ExtResource("10_eu7jx")
+texture = ExtResource("10_kih21")
 region_rect = Rect2(1001, 2026, 769, 619)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_025c5"]
-atlas = ExtResource("10_eu7jx")
+atlas = ExtResource("10_kih21")
 region = Rect2(2872, 4238, 300, 108)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pqd0y"]
+bg_color = Color(1, 1, 1, 0.556863)
 
 [node name="Game" type="Node2D"]
 
-[node name="Background" parent="." instance=ExtResource("1_4ab0e")]
+[node name="Background" parent="." instance=ExtResource("1_h6wmr")]
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
@@ -68,35 +82,37 @@ grow_vertical = 1
 expand_mode = 1
 
 [node name="CanvasLayer_UI" type="CanvasLayer" parent="."]
-script = ExtResource("2_p62il")
+script = ExtResource("2_pqd0y")
 recipe_list_label_path = NodePath("RecipesListLabel")
+settings_panel_path = NodePath("SettingsPanel")
 level_chars_path = NodePath("../GameManager/LevelCharateristics")
-score_label_path = NodePath("ScoreLabel")
+score_label_path = NodePath("ScoreNumberLabel")
 end_game_popup_path = NodePath("EndGamePanel")
-record_score_label_path = NodePath("RecordScoreLabel")
+record_score_label_path = NodePath("RecordScoreNumberLabel")
 feedback_label_path = NodePath("ScrollContainer/FeedbackLabel")
 
-[node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("3_c3o0d")]
+[node name="SettingsPanel" parent="CanvasLayer_UI" instance=ExtResource("3_5k0ak")]
 
-[node name="Logo" parent="CanvasLayer_UI" instance=ExtResource("4_c8ctg")]
+[node name="Logo" parent="CanvasLayer_UI" instance=ExtResource("4_wu01b")]
+
+[node name="TextureRectRecipeList" type="Panel" parent="CanvasLayer_UI"]
+offset_left = 7.0
+offset_top = 339.0
+offset_right = 258.0
+offset_bottom = 646.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_h6wmr")
 
 [node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI"]
-anchors_preset = -1
-anchor_left = 0.01875
-anchor_top = -0.119444
-anchor_right = 0.0421875
-anchor_bottom = -0.0652778
-offset_left = 16.0
-offset_top = 472.0
-offset_right = 351.0
-offset_bottom = 912.0
-size_flags_horizontal = 3
-size_flags_vertical = 6
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_xog87")
+offset_left = 12.0
+offset_top = 350.0
+offset_right = 253.0
+offset_bottom = 638.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 30
 autowrap_mode = 3
-metadata/_edit_use_anchors_ = true
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]
 offset_left = 858.0
@@ -130,7 +146,7 @@ offset_right = 1429.0
 offset_bottom = 864.0
 theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("5_xog87")
+theme_override_fonts/font = ExtResource("5_3ies3")
 theme_override_font_sizes/font_size = 40
 text = "COOK"
 horizontal_alignment = 1
@@ -149,7 +165,7 @@ offset_right = 1638.0
 offset_bottom = 874.0
 theme_override_colors/font_outline_color = Color(0, 0.690196, 0.862745, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("5_xog87")
+theme_override_fonts/font = ExtResource("5_3ies3")
 theme_override_font_sizes/font_size = 25
 text = "RESET_POSITION"
 horizontal_alignment = 1
@@ -176,7 +192,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
-theme_override_fonts/font = ExtResource("7_gwbx5")
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 140
 text = "LEVEL"
 horizontal_alignment = 1
@@ -187,7 +203,7 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 70
-theme_override_fonts/font = ExtResource("7_gwbx5")
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 140
 text = "1"
 
@@ -202,7 +218,7 @@ texture_normal = SubResource("AtlasTexture_6gwlt")
 texture_hover = SubResource("AtlasTexture_c2nc4")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("8_kbcxf")
+script = ExtResource("8_556r4")
 
 [node name="SettingsButton" type="TextureButton" parent="CanvasLayer_UI"]
 offset_left = 1200.0
@@ -214,33 +230,82 @@ texture_normal = SubResource("AtlasTexture_vhxpm")
 texture_hover = SubResource("AtlasTexture_arkx4")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("9_roaf3")
+script = ExtResource("9_7agi7")
 
-[node name="ScoreLabel" type="Label" parent="CanvasLayer_UI"]
-offset_left = 217.0
-offset_top = 256.0
-offset_right = 466.0
-offset_bottom = 301.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_xog87")
-theme_override_font_sizes/font_size = 30
+[node name="TextureRectPoints" type="TextureRect" parent="CanvasLayer_UI"]
+offset_left = 338.0
+offset_top = 261.0
+offset_right = 523.0
+offset_bottom = 326.0
+texture = SubResource("AtlasTexture_pqd0y")
+expand_mode = 1
+
+[node name="TextureRectRecord" type="TextureRect" parent="CanvasLayer_UI"]
+offset_left = 338.0
+offset_top = 194.0
+offset_right = 523.0
+offset_bottom = 259.0
+texture = SubResource("AtlasTexture_h6wmr")
+expand_mode = 1
 
 [node name="RecordScoreLabel" type="Label" parent="CanvasLayer_UI"]
-offset_left = 217.0
+offset_left = 100.0
+offset_top = 199.0
+offset_right = 332.0
+offset_bottom = 256.0
+theme_override_colors/font_color = Color(0.992188, 0.992188, 0.992188, 1)
+theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("7_cmcjb")
+theme_override_font_sizes/font_size = 40
+text = "RECORD_POINTS"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 92.0
+offset_top = 263.0
+offset_right = 330.0
+offset_bottom = 317.0
+theme_override_colors/font_color = Color(0.992188, 0.992188, 0.992188, 1)
+theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("7_cmcjb")
+theme_override_font_sizes/font_size = 40
+text = "CURRENT_SCORE"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ScoreNumberLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 404.0
+offset_top = 270.0
+offset_right = 506.0
+offset_bottom = 308.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.992157, 0.694118, 0.501961, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("7_cmcjb")
+theme_override_font_sizes/font_size = 35
+horizontal_alignment = 1
+
+[node name="RecordScoreNumberLabel" type="Label" parent="CanvasLayer_UI"]
+offset_left = 403.0
 offset_top = 204.0
-offset_right = 466.0
-offset_bottom = 254.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_xog87")
-theme_override_font_sizes/font_size = 30
+offset_right = 510.0
+offset_bottom = 240.0
+theme_override_colors/font_color = Color(1, 0.992188, 0.992188, 1)
+theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("7_cmcjb")
+theme_override_font_sizes/font_size = 35
+horizontal_alignment = 1
 
 [node name="EndGamePanel" type="PopupPanel" parent="CanvasLayer_UI"]
 position = Vector2i(390, 200)
 size = Vector2i(500, 400)
-visible = true
 min_size = Vector2i(500, 300)
 theme_override_styles/panel = SubResource("StyleBoxTexture_025c5")
-script = ExtResource("11_wuciw")
+script = ExtResource("11_w3o6u")
 
 [node name="Control" type="Control" parent="CanvasLayer_UI/EndGamePanel"]
 layout_mode = 3
@@ -258,7 +323,7 @@ size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.64, 0.0768, 0.10496, 1)
 theme_override_constants/outline_size = 8
-theme_override_fonts/font = ExtResource("7_gwbx5")
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 70
 horizontal_alignment = 1
 
@@ -270,10 +335,10 @@ offset_bottom = 326.0
 theme_override_constants/separation = 15
 alignment = 1
 
-[node name="RestartButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_3nw6c")]
+[node name="RestartButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("12_2e2fo")]
 layout_mode = 2
 
-[node name="MainMenuButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("13_2cqhq")]
+[node name="MainMenuButton" parent="CanvasLayer_UI/EndGamePanel/Control/HBoxContainer" instance=ExtResource("13_gur6y")]
 layout_mode = 2
 
 [node name="star" type="TextureRect" parent="CanvasLayer_UI/EndGamePanel/Control"]
@@ -294,7 +359,7 @@ offset_bottom = 218.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.937255, 0.705882, 0.411765, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("7_gwbx5")
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 60
 text = "POINTS"
 
@@ -307,21 +372,32 @@ offset_bottom = 209.0
 theme_override_colors/font_color = Color(0.984375, 0.984375, 0.984375, 1)
 theme_override_colors/font_outline_color = Color(0.937255, 0.705882, 0.411765, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("7_gwbx5")
+theme_override_fonts/font = ExtResource("7_cmcjb")
 theme_override_font_sizes/font_size = 35
 horizontal_alignment = 1
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer_UI"]
-offset_left = 647.0
+[node name="TextureRectFeedback" type="Panel" parent="CanvasLayer_UI"]
+offset_left = 649.0
 offset_top = 198.0
-offset_right = 1067.0
+offset_right = 1056.0
 offset_bottom = 312.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pqd0y")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer_UI"]
+offset_left = 652.0
+offset_top = 198.0
+offset_right = 1051.0
+offset_bottom = 312.0
+follow_focus = true
+draw_focus_border = true
 
 [node name="FeedbackLabel" type="Label" parent="CanvasLayer_UI/ScrollContainer"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("5_xog87")
-theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("7_cmcjb")
+theme_override_font_sizes/font_size = 35
 
 [node name="worldSprites" type="Node2D" parent="."]
 
@@ -332,7 +408,7 @@ scale = Vector2(1.117, 1.023)
 [node name="fridge" type="Sprite2D" parent="worldSprites"]
 position = Vector2(695, 495)
 scale = Vector2(0.589844, 0.613281)
-texture = ExtResource("14_rel61")
+texture = ExtResource("14_v3why")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/fridge"]
 position = Vector2(252.427, 783.479)
@@ -358,7 +434,7 @@ position = Vector2(-205, -639)
 [node name="pan" type="Sprite2D" parent="worldSprites"]
 position = Vector2(1066, 470)
 scale = Vector2(0.792969, 0.699219)
-texture = ExtResource("15_38mka")
+texture = ExtResource("15_asl66")
 
 [node name="center" type="Marker2D" parent="worldSprites/pan"]
 position = Vector2(-80.7093, 75.7989)
@@ -366,7 +442,7 @@ position = Vector2(-80.7093, 75.7989)
 [node name="shelf" type="Sprite2D" parent="worldSprites"]
 position = Vector2(404.5, 495)
 scale = Vector2(0.494141, 0.601563)
-texture = ExtResource("16_nijtg")
+texture = ExtResource("16_2jdvr")
 
 [node name="spawnPoints" type="Node2D" parent="worldSprites/shelf"]
 
@@ -397,8 +473,8 @@ position = Vector2(-50, 83)
 [node name="GameManager" type="Node2D" parent="."]
 
 [node name="LevelCharateristics" type="Node2D" parent="GameManager"]
-script = ExtResource("17_vprhr")
-food_scene = ExtResource("18_n4hcw")
+script = ExtResource("17_q4oe8")
+food_scene = ExtResource("18_svjb4")
 fridge_spawn_container = NodePath("../../worldSprites/fridge/spawnPoints")
 pantry_spawn_container = NodePath("../../worldSprites/shelf/spawnPoints")
 ui_manager = NodePath("../../CanvasLayer_UI")
@@ -406,19 +482,19 @@ cook_manager = NodePath("../CookManager")
 
 [node name="DragManager" type="Node2D" parent="GameManager"]
 position = Vector2(345, 165)
-script = ExtResource("19_7ttr4")
+script = ExtResource("19_c1pbi")
 
 [node name="CookManager" type="Node2D" parent="GameManager"]
-script = ExtResource("20_475l0")
+script = ExtResource("20_535f6")
 level_chars_path = NodePath("../LevelCharateristics")
 pan_path = NodePath("../../worldSprites/pan/center")
 combining_distance = 200.0
-food_scene = ExtResource("18_n4hcw")
+food_scene = ExtResource("18_svjb4")
 ui_path = NodePath("../../CanvasLayer_UI")
 player_progress_manager_path = NodePath("../PlayerProgressManager")
 
 [node name="PlayerProgressManager" type="Node2D" parent="GameManager"]
-script = ExtResource("21_xp3ar")
+script = ExtResource("21_50fbu")
 
 [node name="HTTPRequest" type="HTTPRequest" parent="GameManager/PlayerProgressManager"]
 

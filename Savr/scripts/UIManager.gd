@@ -53,7 +53,7 @@ func _initialize_required(required: Array) -> void:
 	_update_recipe_list()
 
 func show_record_score() -> void:
-	record_score_label.text = tr("RECORD_POINTS") + " %d" % Global.score[lvl.level_index]
+	record_score_label.text = " %d" % Global.score[lvl.level_index] + "/ 12"
 	
 func update_feedback_label(message: String) -> void:
 	feedback_label.text += message + "\n"
@@ -82,7 +82,7 @@ func update_language_recipe_list_label() -> void:
 	
 func update_score(points: float) -> void:
 	levelPoints = points
-	score_label.text = tr("CURRENT_SCORE") + " %d" % points
+	score_label.text = " %d" % points + "/ 12"
 
 func are_all_recipes_completed() -> bool:
 	for status in _current_recipes.values():

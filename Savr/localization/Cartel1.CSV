@@ -25,9 +25,9 @@ YOU_WIN,You win!,Hai vinto!,
 YOU_LOST,You lost!,Hai perso!,
 MENU,MENU,MENU,
 RESTART,RESTART,RIPROVA,
-CURRENT_SCORE,Current score: ,Punteggio attuale: ,
-RECIPES_TO_MAKE,Recipes to make: ,Ricette: ,
-RECORD_POINTS,Record: ,Record: ,
+CURRENT_SCORE,CURRENT SCORE: ,PUNTEGGIO: ,
+RECIPES_TO_MAKE,RECIPES TO MAKE: ,RICETTE RICHIESTE: ,
+RECORD_POINTS,RECORD: ,RECORD: ,
 NO_VALID_RECIPE,No valid recipe: 1 point lost!,Ricetta sbagliata: perdi 1 punto!,
 VALID_RECIPE,Valid recipe: you get,Ricetta corretta: ottieni,
 POINTS,Points,Punti,
@@ -89,61 +89,65 @@ YOGHURT,Yoghurt,Yoghurt,
 
 
 
-TEXT1,"""Savr. Save Food. Make Meals."" is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire to create complete recipes.
-
-This game supports the United Nations Sustainable Development Goal 12 (SDG 12): ""Ensure sustainable consumption and production patterns.""
-
-SDG 12 promotes efficient resource use, waste reduction, and sustainable lifestyles. Food waste is one of the major challenges in achieving this goal, and our game addresses it directly by encouraging players to make mindful decisions.","""Savr. Save Food. Make Meals."" è un gioco educativo pensato per sensibilizzare sulla gestione del cibo in casa. Attraverso un gameplay interattivo e divertente, i giocatori imparano a evitare lo spreco alimentare usando gli ingredienti prima che scadano.
-
-Questo gioco supporta l’Obiettivo di Sviluppo Sostenibile 12 (SDG 12) delle Nazioni Unite: ""Garantire modelli sostenibili di consumo e produzione.""
-
-SDG 12 promuove l’uso efficiente delle risorse, la riduzione dei rifiuti e stili di vita sostenibili. Lo spreco alimentare è una delle principali sfide per raggiungere questo obiettivo, e il nostro gioco lo affronta direttamente incoraggiando i giocatori a prendere decisioni consapevoli.",
-
-TEXT3,"This project is part of the Cross-Cultural Collaboration Project, a course that brings together students from different countries to work on a common goal.
-
-Team Members:
-- Maddie Reardon, Penn State University (Project Manager)
-- Max Lancaster, Penn State University (User Experience Manager)
-- Colin Rooney, Penn State University (Content Developer)
-- Tanush Sanjay, Penn State University (Marketing Manager)
-- Alessandro Mastroianni, SUPSI (Technical Expert)
-- Giada Galdiolo, SUPSI (Technical Expert)","Questo progetto fa parte del Cross-Cultural Collaboration Project, un corso che unisce studenti di diversi Paesi per lavorare insieme verso un obiettivo comune.
-
-Membri del team:
-- Maddie Reardon, Penn State University (Project Manager)
-- Max Lancaster, Penn State University (User Experience Manager)
-- Colin Rooney, Penn State University (Content Developer)
-- Tanush Sanjay, Penn State University (Marketing Manager)
-- Alessandro Mastroianni, SUPSI (Esperto Tecnico)
-- Giada Galdiolo, SUPSI (Esperta Tecnica)",
-
-TEXT2,"Mouse:
-- Click and drag ingredients to the correct location.
-- Click ""Cook"" to prepare the recipe.
-- Click ""Reset positions"" to reset ingredient positions.","Mouse:
-- Clicca e trascina gli ingredienti nella posizione corretta.
-- Clicca su ""Cucina"" per preparare la ricetta.
-- Clicca su ""Posizioni iniziali"" per resettare la posizione degli ingredienti.",
-
-TEXT4,"Did you know that American and Swiss households generate a large share of food waste in their countries?
-
-This waste not only contributes unnecessarily to greenhouse gas emissions but also represents a financial loss.
-
-Our game encourages better food management habits to help reduce this impact.","Sapevi che le famiglie americane e svizzere producono gran parte dello spreco alimentare nei loro Paesi?
-
-Questo spreco non solo contribuisce inutilmente alle emissioni di gas serra, ma rappresenta anche una perdita economica.
-
-Il nostro gioco incoraggia abitudini più consapevoli nella gestione del cibo per ridurre questo impatto.",
-
-TEXT5,"Game Engine: Godot Engine
-Programming Language: GDScript
-Graphics: 2D, with stylized sprites of ingredients, pots, and kitchen environment.
-Platforms: Windows, macOS, Linux","Motore di gioco: Godot Engine
-Linguaggio di programmazione: GDScript
-Grafica: 2D, con sprite stilizzati di ingredienti, pentole e ambientazione da cucina.
-Piattaforme: Windows, macOS, Linux",
+TEXT1,"[b]""Savr. Save Food. Make Meals.""[/b] is an educational game designed to raise awareness about food management at home. Through interactive and fun gameplay, players learn how to avoid food waste by using ingredients before they expire.  
+  
+This game supports the United Nations Sustainable Development Goal 12 (SDG 12), specifically Target 12.3: [i]""Halve global per capita food waste at the retailer and consumer levels by 2030.""[/i]","[b]""Savr. Save Food. Make Meals.""[/b] è un gioco educativo pensato per sensibilizzare sulla gestione del cibo in casa. Attraverso un gioco interattivo, i giocatori imparano a evitare lo spreco alimentare usando gli ingredienti prima che scadano.  
+  
+Questo gioco supporta l’Obiettivo di Sviluppo Sostenibile 12 (SDG 12) delle Nazioni Unite, in particolare il Target 12.3: [i]""Ridurre a metà lo spreco alimentare pro capite globale a livello di rivenditori e consumatori entro il 2030.""[/i]",
 
 
+TEXT2,"🖱️ Mouse:  
+- Click and drag ingredients to the correct location.  
+- Click ""Cook"" to prepare the recipe.  
+- Click ""Reset positions"" to reset ingredient positions.  
+  
+✅❌ Points and penalties:  
+- To pass each level, you need 12 points, as per the SDG on which the game is based, evenly divided among the number of recipes.  
+- For each wrong recipe, you lose one point.  
+- For every extra ingredient placed in the pan that is not required for the recipe and is wasted, you lose one point.","🖱️ Mouse:  
+- Clicca e trascina gli ingredienti nella posizione corretta.  
+- Clicca su ""Cucina"" per preparare la ricetta.  
+- Clicca su ""Posizioni iniziali"" per resettare la posizione degli ingredienti.  
+  
+✅❌ Punteggio e penalità:  
+- Per passare ogni livello servono 12 punti, come l'SDG su cui si basa il gioco, equamente divisi in base al numero di ricette.  
+- Ad ogni ricetta sbagliata si perde un punto.  
+- Ad ogni ingrediente in più che viene messo nella padella ma non è necessario per la ricetta e quindi viene sprecato, viene tolto un punto.",
+
+
+TEXT3,"This project is part of the Cross-Cultural Collaboration Project, a course that brings together students from Penn State University and SUPSI to work on a common project.  
+  
+[b]Conscious Consumers Team Members:[/b]
+- Maddie Reardon, Penn State University (Project Manager)  
+- Max Lancaster, Penn State University (User Experience Manager)  
+- Colin Rooney, Penn State University (Content Developer)  
+- Tanush Sanjay, Penn State University (Marketing Manager)  
+- Alessandro Mastroianni, SUPSI (Technical Expert)  
+- Giada Galdiolo, SUPSI (Technical Expert)","Questo progetto fa parte del Cross-Cultural Collaboration Project, un corso che unisce studenti dalla Penn State University e dalla SUPSI per lavorare insieme su un progetto.  
+  
+[b]Membri del team Conscious Consumers:[/b]
+- Maddie Reardon, Penn State University (Project Manager)  
+- Max Lancaster, Penn State University (User Experience Manager)  
+- Colin Rooney, Penn State University (Content Developer)  
+- Tanush Sanjay, Penn State University (Marketing Manager)  
+- Alessandro Mastroianni, SUPSI (Esperto Tecnico)  
+- Giada Galdiolo, SUPSI (Esperto Tecnico)",
+
+
+TEXT4,"[b]Did you know that American and Swiss households generate a large share of food waste in their homes?[/b]
+This waste not only contributes unnecessarily to greenhouse gas emissions but also represents a financial loss. On average, households waste hundreds of dollars in food every year equivalent to giving every person in Penn State’s football stadium a Bugatti.  
+SDG 12.3 aims to reduce food waste, promoting efficient resource use, waste reduction, and sustainable lifestyles. Our game encourages better food management habits to help reduce this impact.","[b]Sapevi che le famiglie americane e svizzere producono gran parte dello spreco alimentare nelle loro case?[/b]  
+Questo spreco non solo contribuisce inutilmente alle emissioni di gas serra, ma rappresenta anche una perdita economica. In media, ogni anno nelle case viene buttato via cibo per un valore economico pari a come se ogni persona nello stadio di football della Penn State avesse una Bugatti.  
+SDG 12.3 si focalizza sulla riduzione dello spreco alimentare, promuovendo l’uso efficiente delle risorse, la riduzione dei rifiuti e stili di vita sostenibili. Il nostro gioco incoraggia abitudini più consapevoli nella gestione del cibo per ridurre questo impatto.",
+
+
+TEXT5,"[b]Game Engine:[/b] Godot Engine  
+[b]Programming Language:[/b] GDScript  
+[b]Graphics:[/b] 2D  
+[b]Platforms:[/b] Windows, macOS, Linux","[b]Game Engine:[/b] Godot Engine  
+[b]Linguaggio di programmazione:[/b] GDScript  
+[b]Grafica:[/b] 2D
+[b]Piattaforme:[/b] Windows, macOS, Linux",
 
 
 

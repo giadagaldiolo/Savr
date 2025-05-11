@@ -8,7 +8,7 @@
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_i6ut5"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="7_phwb3"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="8_731gv"]
-[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="9_gdnve"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="9_gdnve"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_waenk"]
 atlas = ExtResource("5_gdnve")
@@ -53,6 +53,24 @@ layout_mode = 1
 
 [node name="Logo" parent="." instance=ExtResource("3_731gv")]
 layout_mode = 1
+
+[node name="LabelTitle" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.0388889
+anchor_right = 0.759375
+anchor_bottom = 0.0847222
+offset_right = 306.0
+offset_bottom = 141.0
+theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 70
+theme_override_fonts/font = ExtResource("8_731gv")
+theme_override_font_sizes/font_size = 140
+text = "INFO"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="SettingsPanel" parent="." instance=ExtResource("4_731gv")]
 visible = false
@@ -232,8 +250,10 @@ theme_override_constants/margin_right = 15
 [node name="RichTextLabel" type="RichTextLabel" parent="HBoxContainer/MenuRight/MarginContainer"]
 layout_mode = 2
 theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_constants/line_separation = 10
 theme_override_fonts/normal_font = ExtResource("9_gdnve")
 theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
 fit_content = true
 vertical_alignment = 1
 

@@ -19,7 +19,6 @@ config/icon="uid://ux1hive6806x"
 
 LanguageManager="*res://scripts/LanguageManager.gd"
 GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
-Screen="*res://scripts/Screen.gd"
 SceneTransition="*res://scenes/scene_transition.tscn"
 Global="*res://scripts/global.gd"
 CustomResourceLoader="*res://scripts/resourceLoader.gd"
@@ -32,12 +31,6 @@ window/size/initial_screen=1
 window/stretch/mode="canvas_items"
 window/vsync/vsync_mode=2
 window/canvas_textures/default_texture_filter=0
-
-[file_customization]
-
-folder_colors={
-"res://experiments/": "teal"
-}
 
 [global_group]
 

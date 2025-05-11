@@ -12,6 +12,8 @@ func _ready() -> void:
 		while file_name != "":
 			if file_name.ends_with(".tres"):
 				var recipe: RecipeResource = load("res://resources/recipes/" + file_name)
+				if recipe:
+					print("Loaded recipe:", recipe.recipe_name)
 				all_recipes.append(recipe)
 			file_name = dir.get_next()
 			
@@ -35,7 +37,6 @@ func _ready() -> void:
 		# Crea la Label da mettere sopra
 		var label := Label.new()
 		label.text = recipe.to_upper().replace(" ", "_")
-		print(label.text)
 		label.anchor_left = 0
 		label.anchor_right = 1
 		label.anchor_top = 0

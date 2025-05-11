@@ -142,4 +142,4 @@ layout_mode = 2
 layout_mode = 2
 
 [connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
-[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
+[connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_level_pressed"]
