@@ -18,7 +18,7 @@ func _ready() -> void:
 		print("Errore: HttpRequest non trovato nella scena!")
 		
 		
-func register_user(email, password, level):
+func register_user(email, password):
 	var url = APPWRITE_URL + "/account"
 	var headers = [
 		"Content-Type: application/json",
@@ -68,7 +68,7 @@ func generate_unique_user_id() -> String:
 	
 
 
-func _on_request_completed(result, response_code, headers, body):
+func _on_request_completed(_result, response_code, _headers, body):
 	var body_str = body.get_string_from_utf8() # Converte il PackedByteArray in una stringa
 	var json = JSON.new() # Crea un'istanza di JSON per il parsing
 	var parse_result = json.parse(body_str)

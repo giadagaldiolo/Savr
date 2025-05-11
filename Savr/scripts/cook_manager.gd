@@ -99,6 +99,7 @@ func _on_cook_button_pressed() -> void:
 		points = max(points, 0.0) # points should not be <0
 		ui.update_score(points) 
 		ui.update_feedback_label("NO_VALID_RECIPE")
+		SoundEffects.play("point_lost")
 		return
 
 
@@ -110,8 +111,10 @@ func _on_cook_button_pressed() -> void:
 		points += _score_per_recipe 
 		ui.update_feedback_label("VALID_RECIPE_FORMATTED", [_score_per_recipe])
 		completed_recipes.append(recipe_name)
+		SoundEffects.play("recipe_found")
 	else:
 		ui.update_feedback_label("RECIPE_ALREADY_DONE")
+		SoundEffects.play("recipe_repeat")
 	
 	# check for extra ingredients -> lose 1 point for each
 	var foods_in_pan = _get_foods_in_pan()
@@ -119,6 +122,7 @@ func _on_cook_button_pressed() -> void:
 		var extra = foods_in_pan.size() - recipe.ingredients.size()
 		points -= extra 
 		ui.update_feedback_label("TOO_MANY_INGREDIENDS")
+		SoundEffects.play("point_lost")
 
 	points = max(points, 0.0) # points should not be <0
 	ui.update_score(points)
@@ -152,8 +156,10 @@ func stop_progress_bar() -> void:
 				bar.set_process(false)
 				saved_ingredients.append(food_name)
 				ui.update_feedback_label("YOU_SAVED", food_name)
+				SoundEffects.play("saved_ingredient")
 				
 func lose() -> void:
+	SoundEffects.play("lost")
 	# update dictionary
 	for recipe_name in completed_recipes:
 		if not Global.discovered_recipes.has(recipe_name):

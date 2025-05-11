@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://biwgobxxn7t3i"]
+[gd_scene load_steps=15 format=3 uid="uid://biwgobxxn7t3i"]
 
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="1_54ti7"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="2_8fxpn"]
@@ -26,6 +26,14 @@ region = Rect2(548, 668, 181, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_70r2r"]
 atlas = ExtResource("2_8fxpn")
 region = Rect2(1179, 668, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_is6do"]
+atlas = ExtResource("2_8fxpn")
+region = Rect2(2148, 2062, 181, 189)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77s4b"]
+atlas = ExtResource("2_8fxpn")
+region = Rect2(2761, 2062, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_54ti7"]
 atlas = ExtResource("2_8fxpn")
@@ -55,6 +63,8 @@ normal_texture = SubResource("AtlasTexture_v72k8")
 disabled_texture = SubResource("AtlasTexture_aoodk")
 normal_textureEnIt = SubResource("AtlasTexture_8fxpn")
 disabled_textureEnIt = SubResource("AtlasTexture_70r2r")
+normal_texture_sound = SubResource("AtlasTexture_is6do")
+disabled_texture_sound = SubResource("AtlasTexture_77s4b")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 texture_repeat = 2

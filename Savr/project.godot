@@ -22,6 +22,7 @@ GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
 SceneTransition="*res://scenes/scene_transition.tscn"
 Global="*res://scripts/global.gd"
 CustomResourceLoader="*res://scripts/resourceLoader.gd"
+SoundEffects="*res://scenes/sound_effects.tscn"
 
 [display]
 

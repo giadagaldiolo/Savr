@@ -3,6 +3,7 @@ extends AudioStreamPlayer
 var music_enabled : bool = true
 
 func _ready():
+	stream.loop = true
 	if music_enabled:
 		play()
 	else:

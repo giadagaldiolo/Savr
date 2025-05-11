@@ -21,12 +21,9 @@ func show_error_message(error_message: String):
 
 # Funzione chiamata quando il bottone di registrazione viene premuto
 func _on_sign_up_button_pressed():
-	print("Sign Up pressed")
 	var email = $SignupPanel/VBoxContainer/EmailInput.text
 	var password = $SignupPanel/VBoxContainer/PasswordInput.text
-	var level = 1  # Livello iniziale dell'utente
-	print("Email:", email, "Password:", password)
-	db_manager.register_user(email, password, level)
+	db_manager.register_user(email, password)
 	
 func _on_LoginPage_button_pressed():
 	get_tree().change_scene_to_file("res://scenes/login.tscn")
