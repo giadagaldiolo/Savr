@@ -16,32 +16,78 @@
 7. **Authentication:** Tracks player progress, scores, and unlocked levels across sessions.
 8. **Recipe Collection:** Discovered recipes are saved, allowing players to reuse them in later levels or try them at home.
 9. **Educational Purpose:** The game promotes awareness of food waste and encourages creativity in ingredient usage.
-   
 
-## Controls
-- Click and drag ingredients to the correct location.
-- Click "Cook" to prepare the recipe.
-- Clic "Reset position" to reset the ingredients' position.
+
+---
 
 ## Required software and tools
-- [Git](https://git-scm.com/) – Version control system for source code management.
-- [Godot Engine 4.4.1](https://godotengine.org/) – Game engine used for development.
-- [Appwrite](https://appwrite.io/) – Backend server for authentication, database, and cloud storage.
-- [Visual Studio Code](https://code.visualstudio.com/) or any other code editor for editing .json files.
-- [Postman](https://www.postman.com/) – Tool for testing and debugging Appwrite APIs.
+- **Git**: [Git](https://git-scm.com/) - Version control system for source code management.
+- **Godot Engine 4.4.1**: [Godot Engine 4.4.1](https://godotengine.org/) - Game engine used for development.
+- **Appwrite**: [Appwrite](https://appwrite.io/) – Backend server for authentication, database, and cloud storage.
+- **Visual Studio Code**: [Visual Studio Code](https://code.visualstudio.com/) - Code editor for editing .json files, scripts, and other text-based files.
+- **Node.js**: [Node.js](https://nodejs.org/) - For dependency management and running local servers.
+- **npm**: [npm](https://www.npmjs.com/) - Package manager for JavaScript libraries.
+- **Postman**: [Postman](https://www.postman.com/) - Ptional, tool for testing and debugging Appwrite APIs.
+
+---
 
 ## Third-Party Code and Resources
-- **Appwrite SDK for Godot**  
-  License: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)  
-  Source: [https://github.com/appwrite/sdk-for-godot](https://github.com/appwrite/sdk-for-godot)
+- **Sprites and Graphics**: Stylized sprites of ingredients, pots, and kitchen environments created by the authors using open-source tools.
+- **Font: Mint Dayz** Source: [DaFont](https://www.dafont.com/) This font license is FREE for PERSONAL USE
+- **Font: Segoe UI Emoji** Source: [FontYukle](https://www.fontyukle.net/) This font license is FREE for PERSONAL USE
+- **Font: UD Digi Kyokasho N-B Font** Source: [Free Font Download](https://www.freefontdownload.org/en) The typeface can only be downloaded for personal use at no cost, and commercial use is prohibited.
+- **Audio: Happy Day by Aylex** Source: [Free to Use](https://freetouse.com/music](https://freetouse.com/music/aylex/happy-day) Copyright Free Music for Video
+- **Audio: Player losing or failing, Completion of a level** Source: [Mixkit](https://mixkit.co/free-sound-effects/game/) Items under the Mixkit Sound Effects Free License can be used in commercial and non-commercial projects for free.
+- **Audio: different tones** Source: [Interface SFX Pack](https://obsydianx.itch.io/interface-sfx-pack-1) CC0 licensed
 
-- **Food Icons and Graphics** (if applicable)  
-  Source: [Kenney.nl](https://kenney.nl/)  
-  License: [Public Domain / CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+---
 
-- **Sound Effects** (if used)  
-  Source: [Freesound.org](https://freesound.org/)  
-  License: As specified per file (usually CC-BY or CC0)
+## Folder and File Structure
+```
+├───assets                     # Contains game media resources
+│   ├───font                   # Fonts used in the game's UI
+│   ├───foods                  # Sprites for ingredients (e.g., tomato, pasta, etc.)
+│   ├───otherAssets            # Other images or visual elements (e.g., background, buttons)
+│   └───sounds                 # Sound effects used in the game (e.g., confirmation sounds, error sounds)
+├───data                       # Game data files
+│   ├───levels_data_json       # JSON files containing level configurations (available ingredients, recipes)
+│   ├───foods.json             # JSON files containing ingredient details (spawn location, timer, etc.)
+│   └───recipes.json           # JSON files containing recipes information (recipe composition)
+├───export
+│   └───web                    # Exported build of the game for the web
+├───localization               # Translation files to support multiple languages
+│   ├───Cartel1.CSV            # CSV file that holds the key-value pairs for text strings. Each row maps a unique key to its translations in different languages.
+│   ├───Cartel1.en.translation # English translation file.
+│   └───Cartel1.it.translation # Italian translation file
+├───resources                  # Resources generated at runtime or precompiled
+│   ├───foods                  # .tres files for ingredients 
+│   └───recipes                # .tres files for recipes
+├───scenes                     # Godot scenes (e.g., levels, menus, popups, etc.)
+└───scripts                    # GDScript files handling the game's logic
+```
+
+Dependencies:
+- **Godot Engine**: Used for game development and scripting with GDScript.
+- **JavaScript**: Used for the web export of the game and for interacting with web APIs.
+- **HTML**: For the structure and layout of the web-based user interface (UI) and documentation.
+
+---
+
+## Setting up Cloud or Online Services
+
+---
+
+## Database Setup Guide
+
+---
+
+## Build, deploy, and run commands
+
+---
+
+## Brief user manual
+
+---
 
 ## Development
 Game Engine: Godot Engine
@@ -49,5 +95,12 @@ Programming Language: GDScript
 Graphics: 2D
 Platforms: Windows, macOS, Linux
 
+--- 
+
 ## Authors
-Maddie Reardon, Max Lancaster, Colin Rooney, Tanush Sanjay, Giada Galdiolo, Alessandro Mastroianni
+- Maddie Reardon
+- Max Lancaster
+- Colin Rooney
+- Tanush Sanjay
+- Giada Galdiolo
+- Alessandro Mastroianni
