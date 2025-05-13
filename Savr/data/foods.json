@@ -159,5 +159,5 @@
 		"spawn_location": "FRIDGE",
 		"output" : "res://resources/foods/yoghurt.tres",
 		"expiration_time" : 25.0
-	},
+	}
 ]

@@ -1,9 +1,9 @@
-[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3]
+[gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3 uid="uid://dnhdwgwkqj5lv"]
 
-[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_2ph3d"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/FoodResource.gd" id="1_2ph3d"]
 [ext_resource type="Resource" path="res://resources/foods/strawberry.tres" id="2_dhgqr"]
 [ext_resource type="Resource" path="res://resources/foods/milk.tres" id="3_ts0yv"]
-[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="4_86s4y"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/RecipeResource.gd" id="4_86s4y"]
 
 [resource]
 script = ExtResource("4_86s4y")

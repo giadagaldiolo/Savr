@@ -23,6 +23,7 @@ SceneTransition="*res://scenes/scene_transition.tscn"
 Global="*res://scripts/global.gd"
 CustomResourceLoader="*res://scripts/resourceLoader.gd"
 SoundEffects="*res://scenes/sound_effects.tscn"
+PreloadResources="*res://scripts/PreloadResources.gd"
 
 [display]
 
@@ -32,6 +33,10 @@ window/size/initial_screen=1
 window/stretch/mode="canvas_items"
 window/vsync/vsync_mode=2
 window/canvas_textures/default_texture_filter=0
+
+[editor]
+
+export/convert_text_resources_to_binary=false
 
 [global_group]
 

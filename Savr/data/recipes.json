@@ -62,7 +62,7 @@
   {
 	"recipe_name": "LEMON_INFUSION",
 	"ingredients": ["res://resources/foods/honey.tres", "res://resources/foods/lemon.tres"],
-	"output": "res://resources/recipes/leomInfusion.tres"
+	"output": "res://resources/recipes/leomonInfusion.tres"
   },
   {
 	"recipe_name": "OMELETTE",

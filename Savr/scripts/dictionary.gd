@@ -13,8 +13,7 @@ func _ready() -> void:
 			if file_name.ends_with(".tres"):
 				var recipe: RecipeResource = load("res://resources/recipes/" + file_name)
 				if recipe:
-					print("Loaded recipe:", recipe.recipe_name)
-				all_recipes.append(recipe)
+					all_recipes.append(recipe)
 			file_name = dir.get_next()
 			
 	for recipe in Global.discovered_recipes:

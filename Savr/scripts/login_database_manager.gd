@@ -38,7 +38,6 @@ func _on_request_completed(_result, response_code, _headers, body):
 	var json = JSON.new() # Crea un'istanza di JSON per il parsing
 	var parse_result = json.parse(body_str)
 	var response = json.get_data()
-	print(body_str)
 
 	if parse_result == OK and typeof(response) == TYPE_DICTIONARY:
 		
