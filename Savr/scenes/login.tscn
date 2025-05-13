@@ -150,26 +150,23 @@ texture_hover = SubResource("AtlasTexture_2itfv")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="ScrollContainer" type="ScrollContainer" parent="LoginPanel"]
+[node name="VBoxContainer" type="VBoxContainer" parent="LoginPanel"]
 layout_mode = 0
-offset_left = 81.0
-offset_top = 145.0
-offset_right = 296.0
-offset_bottom = 313.0
-
-[node name="VBoxContainer" type="VBoxContainer" parent="LoginPanel/ScrollContainer"]
-layout_mode = 2
+offset_left = 78.0
+offset_top = 141.0
+offset_right = 298.0
+offset_bottom = 291.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 50
 alignment = 1
 
-[node name="TouchScreenButton" type="TouchScreenButton" parent="LoginPanel/ScrollContainer/VBoxContainer"]
-position = Vector2(-0.999939, 7.99999)
-scale = Vector2(216, 50)
+[node name="TouchScreenButton" type="TouchScreenButton" parent="LoginPanel/VBoxContainer"]
+position = Vector2(-0.999939, 1.00001)
+scale = Vector2(219, 48)
 texture_normal = SubResource("AtlasTexture_ngwtj")
 
-[node name="EmailInput" type="LineEdit" parent="LoginPanel/ScrollContainer/VBoxContainer"]
+[node name="EmailInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_direction = 4
 layout_mode = 2
@@ -180,7 +177,7 @@ theme_override_fonts/font = ExtResource("8_wlyqo")
 theme_override_font_sizes/font_size = 20
 placeholder_text = "✉   Email"
 
-[node name="PasswordInput" type="LineEdit" parent="LoginPanel/ScrollContainer/VBoxContainer"]
+[node name="PasswordInput" type="LineEdit" parent="LoginPanel/VBoxContainer"]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_stretch_ratio = 15.29
@@ -189,9 +186,9 @@ theme_override_font_sizes/font_size = 20
 placeholder_text = "🔓︎   Password "
 secret = true
 
-[node name="TouchScreenButton2" type="TouchScreenButton" parent="LoginPanel/ScrollContainer/VBoxContainer"]
-position = Vector2(-2.00006, 110)
-scale = Vector2(216, 47)
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="LoginPanel/VBoxContainer"]
+position = Vector2(3, 104)
+scale = Vector2(217, 45)
 texture_normal = SubResource("AtlasTexture_gk31c")
 
 [node name="LabelLoginButton" type="Label" parent="LoginPanel"]
@@ -269,7 +266,7 @@ script = ExtResource("12_47vyr")
 
 [connection signal="pressed" from="LoginPanel/SignInPageButton" to="." method="_on_SignUpPage_button_pressed"]
 [connection signal="pressed" from="LoginPanel/LoginButton" to="." method="_on_login_button_pressed"]
-[connection signal="pressed" from="LoginPanel/ScrollContainer/VBoxContainer/TouchScreenButton" to="." method="_on_touch_screen_button_pressed"]
-[connection signal="pressed" from="LoginPanel/ScrollContainer/VBoxContainer/TouchScreenButton2" to="." method="_on_touch_screen_button_2_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton" to="." method="_on_touch_screen_button_pressed"]
+[connection signal="pressed" from="LoginPanel/VBoxContainer/TouchScreenButton2" to="." method="_on_touch_screen_button_2_pressed"]
 [connection signal="pressed" from="BackButton" to="BackButton" method="_on_Back_button_pressed"]
 [connection signal="pressed" from="SettingsButton" to="SettingsButton" method="_on_settings_button_pressed"]
