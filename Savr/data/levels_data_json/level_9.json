@@ -5,7 +5,6 @@
 	"res://resources/foods/honey.tres",
 	"res://resources/foods/sugar.tres",
 	"res://resources/foods/banana.tres",
-	"res://resources/foods/potato.tres",
 	"res://resources/foods/spices.tres"
   ],
   "required_recipes": [

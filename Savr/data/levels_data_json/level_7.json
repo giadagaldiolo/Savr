@@ -2,7 +2,6 @@
   "initial_foods": [
 	"res://resources/foods/eggs.tres",
 	"res://resources/foods/flour.tres",
-	"res://resources/foods/butter.tres",
 	"res://resources/foods/orange.tres",
 	"res://resources/foods/lemon.tres",
 	"res://resources/foods/sugar.tres",

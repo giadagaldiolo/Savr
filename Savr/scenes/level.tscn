@@ -9,7 +9,7 @@
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="7_cmcjb"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="8_556r4"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="9_7agi7"]
-[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="10_kih21"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/window.png" id="10_kih21"]
 [ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_w3o6u"]
 [ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/restart_button.tscn" id="12_2e2fo"]
 [ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/main_menu_button.tscn" id="13_gur6y"]
@@ -110,9 +110,9 @@ offset_right = 253.0
 offset_bottom = 638.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.945098, 0.764706, 0.513726, 1)
-theme_override_constants/outline_size = 8
-theme_override_fonts/font = ExtResource("7_cmcjb")
-theme_override_font_sizes/font_size = 30
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("5_3ies3")
+theme_override_font_sizes/font_size = 25
 autowrap_mode = 3
 
 [node name="CookButton" type="TextureButton" parent="CanvasLayer_UI"]

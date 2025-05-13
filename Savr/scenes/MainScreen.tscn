@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="7_omtq4"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_50uwr"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="10_omtq4"]
-[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/Window.png" id="12_3g2uh"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/window.png" id="12_3g2uh"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="13_wke1g"]
 [ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
 
