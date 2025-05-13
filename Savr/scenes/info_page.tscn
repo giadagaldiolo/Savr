@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_rl7aq"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_731gv"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="4_731gv"]
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="5_gdnve"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="5_gdnve"]
 [ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="6_i6ut5"]
 [ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="7_phwb3"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="8_731gv"]

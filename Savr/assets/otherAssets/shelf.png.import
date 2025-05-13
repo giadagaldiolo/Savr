@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dml7ggxic6fwa"
-path="res://.godot/imported/Button.png-f23882371519fec7c9257cf625f94c3d.ctex"
+uid="uid://clqej83dpohl5"
+path="res://.godot/imported/shelf.png-f47a4160c1699fdefd2aa82bb1cd4a3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Button.png"
-dest_files=["res://.godot/imported/Button.png-f23882371519fec7c9257cf625f94c3d.ctex"]
+source_file="res://assets/otherAssets/shelf.png"
+dest_files=["res://.godot/imported/shelf.png-f47a4160c1699fdefd2aa82bb1cd4a3d.ctex"]
 
 [params]
 

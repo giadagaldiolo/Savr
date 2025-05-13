@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://1p78d0oajay8"]
 
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="1_redmh"]
-[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/logo.jpg" id="2_574r7"]
+[ext_resource type="Texture2D" uid="uid://ux1hive6806x" path="res://assets/otherAssets/logo.jpg" id="2_574r7"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6tpak"]
 bg_color = Color(1, 1, 1, 1)

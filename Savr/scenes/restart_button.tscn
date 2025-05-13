@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://dkv4j88qwjled"]
 
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="1_wbttw"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="1_wbttw"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="2_ski18"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_025c5"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://bi33pkonsua5x"]
 
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/Button.png" id="1_hn2s4"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="1_hn2s4"]
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="2_5g44l"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qkuvr"]
