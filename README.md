@@ -109,7 +109,7 @@ Dependencies:
 ## Build, deploy, and run commands
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/your-project.git
+   git clone https://github.com/supsi-cs-student-projects/C4110Z.1-2025-Team-6.git
    cd your-project
 2. **Build and Run**: You can run the project directly from the Godot Editor or export it as a standalone application for web or desktop.
    - ### Running from the Godot Editor
