@@ -1,58 +1,58 @@
 [gd_scene load_steps=22 format=3 uid="uid://b1ba341rueyxt"]
 
-[ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_omtq4"]
-[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_d0kku"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="3_ju4p7"]
-[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_ms6rp"]
-[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="7_omtq4"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_50uwr"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="10_omtq4"]
-[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="12_3g2uh"]
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="13_wke1g"]
-[ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/grid_container.tscn" id="14_f8bd6"]
+[ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_3redp"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_p5b8k"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_rjxh8"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="4_a2isa"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="5_k2plc"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="6_5l4eq"]
+[ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/level_select/grid_container.tscn" id="7_nq8s5"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="8_x1wtu"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_6i87p"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="10_aydq7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ms6rp"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(197, 1844, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_daj3f"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(810, 1844, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wke1g"]
-atlas = ExtResource("12_3g2uh")
+atlas = ExtResource("6_5l4eq")
 region = Rect2(1057, 162, 926, 741)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q27m3"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(401, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f8bd6"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_axqfy"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(401, 2498, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cyats"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(810, 2498, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_omtq4"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d0kku"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nkv16"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(3093, 319, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3g2uh"]
-atlas = ExtResource("13_wke1g")
+atlas = ExtResource("4_a2isa")
 region = Rect2(3706, 319, 182, 189)
 
 [node name="MainScreen" type="Control"]
@@ -63,12 +63,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_omtq4")
+script = ExtResource("1_3redp")
 
-[node name="Background" parent="." instance=ExtResource("2_d0kku")]
+[node name="Background" parent="." instance=ExtResource("2_p5b8k")]
 layout_mode = 1
 
-[node name="Logo" parent="." instance=ExtResource("3_ms6rp")]
+[node name="Logo" parent="." instance=ExtResource("3_rjxh8")]
 layout_mode = 1
 
 [node name="BookRecipeButton" type="TextureButton" parent="."]
@@ -83,7 +83,7 @@ texture_hover = SubResource("AtlasTexture_daj3f")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="SettingsPanel" parent="." instance=ExtResource("7_omtq4")]
+[node name="SettingsPanel" parent="." instance=ExtResource("5_k2plc")]
 
 [node name="LevelMenu" type="TextureRect" parent="."]
 layout_mode = 1
@@ -158,13 +158,13 @@ layout_mode = 0
 offset_right = 1667.0
 offset_bottom = 301.0
 
-[node name="GridContainer" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+[node name="GridContainer" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("7_nq8s5")]
 layout_mode = 2
 
-[node name="GridContainer2" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+[node name="GridContainer2" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("7_nq8s5")]
 layout_mode = 2
 
-[node name="GridContainer3" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("14_f8bd6")]
+[node name="GridContainer3" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("7_nq8s5")]
 layout_mode = 2
 
 [node name="Label" type="Label" parent="LevelMenu"]
@@ -178,7 +178,7 @@ offset_bottom = 88.0
 grow_horizontal = 2
 theme_override_colors/font_outline_color = Color(0.72, 0.0864, 0.11808, 1)
 theme_override_constants/outline_size = 15
-theme_override_fonts/font = ExtResource("3_ju4p7")
+theme_override_fonts/font = ExtResource("8_x1wtu")
 theme_override_font_sizes/font_size = 45
 text = "LEVEL_SELECT"
 horizontal_alignment = 1
@@ -196,7 +196,7 @@ texture_normal = SubResource("AtlasTexture_omtq4")
 texture_hover = SubResource("AtlasTexture_d0kku")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("9_50uwr")
+script = ExtResource("9_6i87p")
 
 [node name="SettingsButton" type="TextureButton" parent="."]
 layout_mode = 0
@@ -209,7 +209,7 @@ texture_normal = SubResource("AtlasTexture_nkv16")
 texture_hover = SubResource("AtlasTexture_3g2uh")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("10_omtq4")
+script = ExtResource("10_aydq7")
 
 [connection signal="pressed" from="BookRecipeButton" to="." method="_on_book_recipe_button_pressed"]
 [connection signal="pressed" from="LevelMenu/BackButton" to="." method="_on_back_button_pressed"]

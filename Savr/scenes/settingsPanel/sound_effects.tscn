@@ -1,0 +1,30 @@
+[gd_scene load_steps=8 format=3 uid="uid://jkuyfmrm4uc"]
+
+[ext_resource type="Script" uid="uid://jcupr514jyno" path="res://scripts/soundEffects.gd" id="1_lqxjj"]
+[ext_resource type="AudioStream" uid="uid://c1kodttl6f516" path="res://assets/sounds/error_style_2_001.ogg" id="2_o7twh"]
+[ext_resource type="AudioStream" uid="uid://cysg2j8xeag4b" path="res://assets/sounds/confirm_style_1_003.ogg" id="3_1xcbs"]
+[ext_resource type="AudioStream" uid="uid://clnbtgcu133d4" path="res://assets/sounds/cursor_style_2.ogg" id="4_flbso"]
+[ext_resource type="AudioStream" uid="uid://cmvu1hun8jj7e" path="res://assets/sounds/mixkit-completion-of-a-level-2063.wav" id="5_bcubj"]
+[ext_resource type="AudioStream" uid="uid://du8qy0ejjlvxt" path="res://assets/sounds/mixkit-player-losing-or-failing-2042.wav" id="6_q8esb"]
+[ext_resource type="AudioStream" uid="uid://coxx2t00q2n6e" path="res://assets/sounds/confirm_style_1_006.ogg" id="7_af0su"]
+
+[node name="SoundEffects" type="Node"]
+script = ExtResource("1_lqxjj")
+
+[node name="PointLost" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_o7twh")
+
+[node name="RecipeFound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_1xcbs")
+
+[node name="RecipeRepeat" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_flbso")
+
+[node name="Win" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_bcubj")
+
+[node name="Lost" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_q8esb")
+
+[node name="SavedIngredient" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_af0su")

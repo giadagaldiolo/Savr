@@ -33,10 +33,10 @@ func connect_level_selected_to_level_box():
 			box.connect("level_selected", change_to_scene)
 	
 func change_to_scene(level_num: int):
-	var next_level: String = "res://scenes/level.tscn"
+	var next_level: String = "res://scenes/gamePlay/level.tscn"
 	if FileAccess.file_exists(next_level):
 		Global.level_index = level_num -1
-		get_tree().change_scene_to_file(next_level)
+		SceneTransition.change_scene(next_level, "dissolve")
 	else:
 		printerr("Level file not found: ", next_level)
 	
@@ -59,4 +59,4 @@ func animateGridPosition(finalValue):
 
 
 func _on_book_recipe_button_pressed() -> void:
-	SceneTransition.change_scene("res://scenes/dictionary.tscn", "dissolve")
+	SceneTransition.change_scene("res://scenes/dictionary/dictionary.tscn", "dissolve")

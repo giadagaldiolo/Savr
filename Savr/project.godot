@@ -17,14 +17,13 @@ config/icon="uid://ux1hive6806x"
 
 [autoload]
 
-LanguageManager="*res://scripts/LanguageManager.gd"
-GlobalAudioStreamPlayer="*res://scenes/audio_stream_player.tscn"
-SceneTransition="*res://scenes/scene_transition.tscn"
-Global="*res://scripts/global.gd"
-CustomResourceLoader="*res://scripts/resourceLoader.gd"
-SoundEffects="*res://scenes/sound_effects.tscn"
-PreloadResources="*res://scripts/PreloadResources.gd"
-AppwriteConst="*res://scripts/appwriteConst.gd"
+LanguageManager="*res://scripts/autoload/LanguageManager.gd"
+GlobalAudioStreamPlayer="*res://scenes/settingsPanel/audio_stream_player.tscn"
+SceneTransition="*res://scenes/commons/scene_transition.tscn"
+Global="*res://scripts/autoload/global.gd"
+CustomResourceLoader="*res://scripts/autoload/resourceLoader.gd"
+SoundEffects="*res://scenes/settingsPanel/sound_effects.tscn"
+AppwriteConst="*res://scripts/autoload/appwriteConst.gd"
 
 [display]
 

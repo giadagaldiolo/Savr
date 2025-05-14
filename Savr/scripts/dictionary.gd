@@ -18,11 +18,11 @@ func _ready() -> void:
 			
 	for recipe in Global.discovered_recipes:
 		var atlas_texture_normal = AtlasTexture.new()
-		atlas_texture_normal.atlas = preload("res://assets/Button.png") 
+		atlas_texture_normal.atlas = preload("res://assets/otherAssets/Button.png") 
 		atlas_texture_normal.region = Rect2(Vector2(173, 433), Vector2(425, 189)) 
 		
 		var atlas_texture_hover = AtlasTexture.new()
-		atlas_texture_hover.atlas = preload("res://assets/Button.png") 
+		atlas_texture_hover.atlas = preload("res://assets/otherAssets/Button.png") 
 		atlas_texture_hover.region = Rect2(Vector2(1541, 433), Vector2(426, 189)) 
 		
 		var texture_button = TextureButton.new()

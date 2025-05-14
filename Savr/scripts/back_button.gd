@@ -5,4 +5,4 @@ func _on_Back_button_pressed():
 
 
 func _on_Back_button_level_pressed() -> void:
-	SceneTransition.change_scene("res://scenes/MainScreen.tscn", "dissolve")
+	SceneTransition.change_scene("res://scenes/level_select/MainScreen.tscn", "dissolve")

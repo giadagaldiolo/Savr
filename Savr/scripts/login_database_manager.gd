@@ -47,7 +47,7 @@ func _on_request_completed(_result, response_code, _headers, body):
 			Global.score = response.get("score", [])
 			Global.level_locked = response.get("level_locked", [])
 			Global.discovered_recipes = response.get("discovered_recipes", [])
-			get_tree().change_scene_to_file("res://scenes/MainScreen.tscn")
+			SceneTransition.change_scene("res://scenes/level_select/MainScreen.tscn", "dissolve")
 
 		else: 
 			var error_code = response.get("type", "")

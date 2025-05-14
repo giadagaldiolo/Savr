@@ -1,36 +1,36 @@
 [gd_scene load_steps=24 format=3 uid="uid://drv4fyqjxito6"]
 
-[ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_41okf"]
-[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/background.tscn" id="2_47vyr"]
-[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/logo.tscn" id="3_47vyr"]
-[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="3_cs5o2"]
-[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="5_wlyqo"]
-[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settings_panel.tscn" id="6_47vyr"]
-[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="6_tbijj"]
-[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="8_wlyqo"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_tbijj"]
-[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="10_wlyqo"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_tbijj"]
-[ext_resource type="Script" uid="uid://deolx7k002m4v" path="res://scripts/login_database_manager.gd" id="12_47vyr"]
+[ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_3m456"]
+[ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_2c1nc"]
+[ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_2kko8"]
+[ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="4_vhlfg"]
+[ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="5_bpm5t"]
+[ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="6_1u1y3"]
+[ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="7_tbrqc"]
+[ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="8_su2ef"]
+[ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="9_lj6sr"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_nxmtn"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_iqrf7"]
+[ext_resource type="Script" uid="uid://deolx7k002m4v" path="res://scripts/login_database_manager.gd" id="12_25qm6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p2j7e"]
-atlas = ExtResource("5_wlyqo")
+atlas = ExtResource("5_bpm5t")
 region = Rect2(867, 2833, 607, 844)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ep5o7"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(1085, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2n3y3"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g30j5"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(1085, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2itfv"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(1541, 433, 426, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ngwtj"]
@@ -38,19 +38,19 @@ region = Rect2(1541, 433, 426, 189)
 [sub_resource type="AtlasTexture" id="AtlasTexture_gk31c"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_47vyr"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(197, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8mo1x"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(810, 2716, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jktlv"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(3093, 319, 181, 189)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fqi20"]
-atlas = ExtResource("10_wlyqo")
+atlas = ExtResource("8_su2ef")
 region = Rect2(3706, 319, 182, 189)
 
 [node name="Login" type="Control"]
@@ -61,15 +61,15 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_41okf")
+script = ExtResource("1_3m456")
 
-[node name="Background" parent="." instance=ExtResource("2_47vyr")]
+[node name="Background" parent="." instance=ExtResource("2_2c1nc")]
 layout_mode = 1
 
-[node name="Logo" parent="." instance=ExtResource("3_47vyr")]
+[node name="Logo" parent="." instance=ExtResource("3_2kko8")]
 layout_mode = 1
 
-[node name="SettingsPanel" parent="." instance=ExtResource("6_47vyr")]
+[node name="SettingsPanel" parent="." instance=ExtResource("4_vhlfg")]
 
 [node name="LoginPanel" type="TextureRect" parent="."]
 layout_mode = 1
@@ -102,7 +102,7 @@ size_flags_stretch_ratio = 18.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.492188, 0.142273, 0.160035, 1)
 theme_override_constants/outline_size = 20
-theme_override_fonts/font = ExtResource("3_cs5o2")
+theme_override_fonts/font = ExtResource("6_1u1y3")
 theme_override_font_sizes/font_size = 60
 text = "LOGIN
 "
@@ -117,7 +117,7 @@ offset_top = 474.0
 offset_right = 216.0
 offset_bottom = 500.0
 theme_override_colors/font_color = Color(0.269531, 0.269531, 0.269531, 1)
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("7_tbrqc")
 theme_override_font_sizes/font_size = 20
 text = "NOT_A_MEMBER?"
 horizontal_alignment = 1
@@ -173,7 +173,7 @@ layout_mode = 2
 size_flags_stretch_ratio = 13.62
 localize_numeral_system = false
 theme_override_constants/minimum_character_width = 10
-theme_override_fonts/font = ExtResource("8_wlyqo")
+theme_override_fonts/font = ExtResource("9_lj6sr")
 theme_override_font_sizes/font_size = 20
 placeholder_text = "✉   Email"
 
@@ -181,7 +181,7 @@ placeholder_text = "✉   Email"
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_stretch_ratio = 15.29
-theme_override_fonts/font = ExtResource("8_wlyqo")
+theme_override_fonts/font = ExtResource("9_lj6sr")
 theme_override_font_sizes/font_size = 20
 placeholder_text = "🔓︎   Password "
 secret = true
@@ -200,7 +200,7 @@ offset_bottom = 399.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.62, 0.3162, 0.33139, 1)
 theme_override_constants/outline_size = 10
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("7_tbrqc")
 theme_override_font_sizes/font_size = 40
 text = "LOGIN"
 horizontal_alignment = 1
@@ -213,7 +213,7 @@ offset_top = 465.0
 offset_right = 320.0
 offset_bottom = 502.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("7_tbrqc")
 theme_override_font_sizes/font_size = 15
 text = "SIGNUP"
 horizontal_alignment = 1
@@ -228,7 +228,7 @@ offset_bottom = 464.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 2
-theme_override_fonts/font = ExtResource("6_tbijj")
+theme_override_fonts/font = ExtResource("7_tbrqc")
 theme_override_font_sizes/font_size = 15
 autowrap_mode = 3
 
@@ -244,7 +244,7 @@ texture_normal = SubResource("AtlasTexture_47vyr")
 texture_hover = SubResource("AtlasTexture_8mo1x")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("10_tbijj")
+script = ExtResource("10_nxmtn")
 
 [node name="SettingsButton" type="TextureButton" parent="."]
 layout_mode = 0
@@ -257,10 +257,10 @@ texture_normal = SubResource("AtlasTexture_jktlv")
 texture_hover = SubResource("AtlasTexture_fqi20")
 ignore_texture_size = true
 stretch_mode = 5
-script = ExtResource("11_tbijj")
+script = ExtResource("11_iqrf7")
 
 [node name="DatabaseManager" type="Node2D" parent="."]
-script = ExtResource("12_47vyr")
+script = ExtResource("12_25qm6")
 
 [node name="HttpRequest" type="HTTPRequest" parent="DatabaseManager"]
 

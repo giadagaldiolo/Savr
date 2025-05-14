@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cld1aw5f7ls4g" path="res://scripts/popup_panel.gd" id="1_54ti7"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="2_8fxpn"]
-[ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/en_it_button.tscn" id="3_70r2r"]
+[ext_resource type="PackedScene" uid="uid://bi33pkonsua5x" path="res://scenes/settingsPanel/en_it_button.tscn" id="3_70r2r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31t4c"]
 bg_color = Color(0.63, 0.63, 0.63, 0)

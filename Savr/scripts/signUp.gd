@@ -26,10 +26,10 @@ func _on_sign_up_button_pressed():
 	db_manager.register_user(email, password)
 	
 func _on_LoginPage_button_pressed():
-	get_tree().change_scene_to_file("res://scenes/login.tscn")
+	SceneTransition.change_scene("res://scenes/authentication/login.tscn", "dissolve")
 	
 func _on_Back_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/startScreen.tscn")
+	SceneTransition.change_scene("res://scenes/startScreen.tscn", "dissolve")
 	
 	
 func _on_touch_screen_button_pressed() -> void:

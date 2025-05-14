@@ -79,7 +79,7 @@ func _on_request_completed(_result, response_code, _headers, body):
 				else:
 					signup_script.show_error_message("Error: unable to get user ID")
 			elif pending_action == "create_progress":
-				get_tree().change_scene_to_file("res://scenes/login.tscn")
+				SceneTransition.change_scene("res://scenes/authentication/login.tscn", "dissolve")
 			
 		else: 
 			var error_code = response.get("type", "")

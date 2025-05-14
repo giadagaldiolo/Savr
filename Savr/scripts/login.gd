@@ -28,7 +28,7 @@ func _on_login_button_pressed():
 	db_manager.login_user(email, password)
 	
 func _on_SignUpPage_button_pressed():
-	get_tree().change_scene_to_file("res://scenes/signUp.tscn")
+	SceneTransition.change_scene("res://scenes/authentication/signUp.tscn", "dissolve")
 	
 
 
