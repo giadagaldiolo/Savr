@@ -24,21 +24,23 @@
 - **Git**: [Git](https://git-scm.com/) - Version control system for source code management.
 - **Godot Engine 4.4.1**: [Godot Engine 4.4.1](https://godotengine.org/) - Game engine used for development.
 - **Appwrite**: [Appwrite](https://appwrite.io/) – Backend server for authentication, database, and cloud storage.
-- **Visual Studio Code**: [Visual Studio Code](https://code.visualstudio.com/) - Code editor for editing .json files, scripts, and other text-based files.
+- **Visual Studio Code**: [Visual Studio Code](https://code.visualstudio.com/) – Code editor for editing .json files, scripts, and other text-based files.
 - **Node.js**: [Node.js](https://nodejs.org/) - For dependency management and running local servers.
 - **npm**: [npm](https://www.npmjs.com/) - Package manager for JavaScript libraries.
-- **Postman**: [Postman](https://www.postman.com/) - Ptional, tool for testing and debugging Appwrite APIs.
+- **Postman**: [Postman](https://www.postman.com/) - Optional, tool for testing and debugging Appwrite APIs.
 
 ---
 
 ## Third-Party Code and Resources
 - **Sprites and Graphics**: Stylized sprites of ingredients, pots, and kitchen environments created by the authors using open-source tools.
-- **Font: Mint Dayz** Source: [DaFont](https://www.dafont.com/) This font license is FREE for PERSONAL USE
-- **Font: Segoe UI Emoji** Source: [FontYukle](https://www.fontyukle.net/) This font license is FREE for PERSONAL USE
-- **Font: UD Digi Kyokasho N-B Font** Source: [Free Font Download](https://www.freefontdownload.org/en) The typeface can only be downloaded for personal use at no cost, and commercial use is prohibited.
-- **Audio: Happy Day by Aylex** Source: [Free to Use](https://freetouse.com/music](https://freetouse.com/music/aylex/happy-day) Copyright Free Music for Video
-- **Audio: Player losing or failing, Completion of a level** Source: [Mixkit](https://mixkit.co/free-sound-effects/game/) Items under the Mixkit Sound Effects Free License can be used in commercial and non-commercial projects for free.
-- **Audio: different tones** Source: [Interface SFX Pack](https://obsydianx.itch.io/interface-sfx-pack-1) CC0 licensed
+- **Fonts**:
+   - **Mint Dayz** [DaFont](https://www.dafont.com/) - This font license is FREE for PERSONAL USE
+   - **Segoe UI Emoji** [FontYukle](https://www.fontyukle.net/) - This font license is FREE for PERSONAL USE
+   - **UD Digi Kyokasho N-B Font** [Free Font Download](https://www.freefontdownload.org/en) - The typeface can only be downloaded for personal use at no cost, and commercial use is prohibited.
+- **Audio**:
+   - **Happy Day by Aylex** [Free to Use](https://freetouse.com/music](https://freetouse.com/music/aylex/happy-day) - Copyright Free Music for Video
+   - **Player losing or failing, Completion of a level** [Mixkit](https://mixkit.co/free-sound-effects/game/) - Items under the Mixkit Sound Effects Free License can be used in commercial and non-commercial projects for free.
+   - **Different tones** [Interface SFX Pack](https://obsydianx.itch.io/interface-sfx-pack-1) - CC0 licensed
 
 ---
 
