@@ -74,26 +74,75 @@ Dependencies:
 ---
 
 ## Setting up Cloud or Online Services
+### Appwrite Configuration
+
+1. **Create an Appwrite account**: visit [Appwrite](https://appwrite.io/)'s website and sign up for an account if you don't already have one.
+2. **Create a new project**: after logging into your Appwrite dashboard, click on the "Create New Project" button. Give your project a name and note down the Project ID for later use.
+3. **Set up the Appwrite Database**:
+   - In the Appwrite dashboard, go to the "Database" section and create a new database.
+   - Create a collection in the database for storing your game data.
+   - Note down the Database ID and Collection ID.
+4. **Create an API Key**:
+   - In the project, navigate to the Settings section.
+   - Under API Keys, click Create API Key.
+   - Set permissions (Database Read/Write, File Read/Write)
+   - Copy the API key once it's created.
+4. **Configure your Godot project**: Set the Appwrite configuration (URL, Project ID, Database ID, Collection ID, API Key) in the `AppwriteConst.gd` file within the Godot project.
 
 ---
 
 ## Database Setup Guide
+### Appwrite Database Setup
 
+1. **Create Collections**:
+   - **Player Data**: Fields:
+     - `id` (String)
+     - `score` (Array of floats)
+     - `level_locked` (Array of booleans)
+     - `discovered_recipes` (Array of Strings)
+
+2. **Set Permissions**:
+   - Configure **read**, **write**, **create** and **update** permissions to ensure only authorized users can access or modify data.
+  
 ---
 
 ## Build, deploy, and run commands
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/your-username/your-project.git
+   cd your-project
+2. **Build and Run**: You can run the project directly from the Godot Editor or export it as a standalone application for web or desktop.
+   - ### Running from the Godot Editor
+      1. Open the project in **Godot 4.4.1** and set up the Appwrite configuration in the AppwriteConst.gd script.
+      2. Click the **Play** button to run the game.
+      3. **Important**: Run the game once from the editor before exporting. This is necessary because the game generates `.tres` files (resource files) at runtime, and these cannot be created directly in the `res://` folder during an export. Running it once ensures all required resources are generated and stored correctly.
+
+   - ### Exporting for Web
+      1. Go to **Project > Export**.
+      2. Add a new preset for **HTML5**.
+      3. In the export options make sure to **enable "experimental keyboard"** support to allow input from mobile devices.
+      4. Export the project to the `export/web` directory.
+      5. Upload the contents of the `export/web` folder to your chosen hosting platform (e.g., GitHub Pages).
+      6. After exporting, open the `index.html` file in your browser or navigate to the hosted URL to play the game online.
 
 ---
 
 ## Brief user manual
-
+1. **Launch the Game**: Open the game via Godot or the exported version for web/desktop/mobile.
+2. **Log in**: Log in using your credentials or sign up for a new account.
+3. **Gameplay**:
+   - Drag ingredients into the pot and press Cook to complete the recipe.
+   - Use the correct ingredients to avoid penalties. The game will track your score and progress.
+   - Complete recipes before ingredients expire to gain points.
+4. **Track Progress**: The game saves your score, unlocked levels, and recipe progress automatically.
+   
 ---
 
 ## Development
-Game Engine: Godot Engine
-Programming Language: GDScript 
-Graphics: 2D
-Platforms: Windows, macOS, Linux
+- Game Engine: Godot Engine
+- Programming Language: GDScript 
+- Graphics: 2D
+- Platforms: Windows, macOS, Linux
 
 --- 
 
