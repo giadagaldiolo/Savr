@@ -35,5 +35,5 @@ func update_score_and_unlock_next_level():
 	http_request.request(url, headers, HTTPClient.METHOD_PATCH, body)
 
 
-func _on_request_completed(_result, _response_code, _headers, body):
+func _on_request_completed(_result, _response_code, _headers, _body):
 	pass

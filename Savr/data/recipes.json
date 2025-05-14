@@ -96,7 +96,7 @@
   },
   {
 	"recipe_name": "PROTEIN_SMOOTHIE",
-	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/banana.tres"],
+	"ingredients": ["res://resources/foods/yogurt.tres", "res://resources/foods/banana.tres"],
 	"output": "res://resources/recipes/proteinSmoothie.tres"
   },
   {
@@ -125,13 +125,13 @@
 	"output": "res://resources/recipes/tomatoPasta.tres"
   },
   {
-	"recipe_name": "YOGHURT_BANANA_MUFFINS",
-	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/banana.tres","res://resources/foods/flour.tres"],
-	"output": "res://resources/recipes/yoghurtAndBananaMuffins.tres"
+	"recipe_name": "YOGURT_BANANA_MUFFINS",
+	"ingredients": ["res://resources/foods/yogurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/banana.tres","res://resources/foods/flour.tres"],
+	"output": "res://resources/recipes/yogurtAndBananaMuffins.tres"
   },
   {
-	"recipe_name": "YOGHURT_CAKE",
-	"ingredients": ["res://resources/foods/yoghurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/flour.tres"],
-	"output": "res://resources/recipes/yoghurtCake.tres"
+	"recipe_name": "YOGURT_CAKE",
+	"ingredients": ["res://resources/foods/yogurt.tres", "res://resources/foods/sugar.tres","res://resources/foods/flour.tres"],
+	"output": "res://resources/recipes/yogurtCake.tres"
   }
 ]

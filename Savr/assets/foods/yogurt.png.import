@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkova1lx6y6e0"
-path="res://.godot/imported/yoghurt.png-165c8609d7b18a39dc3693088562d8fa.ctex"
+path="res://.godot/imported/yogurt.png-7bf32a8c8d21dd184e45d050a670422b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/foods/yoghurt.png"
-dest_files=["res://.godot/imported/yoghurt.png-165c8609d7b18a39dc3693088562d8fa.ctex"]
+source_file="res://assets/foods/yogurt.png"
+dest_files=["res://.godot/imported/yogurt.png-7bf32a8c8d21dd184e45d050a670422b.ctex"]
 
 [params]
 

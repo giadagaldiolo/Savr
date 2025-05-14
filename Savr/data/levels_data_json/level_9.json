@@ -1,6 +1,6 @@
 {
   "initial_foods": [
-	"res://resources/foods/yoghurt.tres",
+	"res://resources/foods/yogurt.tres",
 	"res://resources/foods/flour.tres",
 	"res://resources/foods/honey.tres",
 	"res://resources/foods/sugar.tres",
@@ -9,7 +9,7 @@
   ],
   "required_recipes": [
 	"res://resources/recipes/proteinSmoothie.tres",
-	"res://resources/recipes/yoghurtAndBananaMuffins.tres",
-	"res://resources/recipes/yoghurtCake.tres"
+	"res://resources/recipes/yogurtAndBananaMuffins.tres",
+	"res://resources/recipes/yogurtCake.tres"
   ]
 }

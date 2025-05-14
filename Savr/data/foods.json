@@ -154,10 +154,10 @@
 		"expiration_time" : 25.0
 	},
 	{
-		"food_name": "YOGHURT",
-		"texture": "res://assets/foods/yoghurt.png",
+		"food_name": "YOGURT",
+		"texture": "res://assets/foods/yogurt.png",
 		"spawn_location": "FRIDGE",
-		"output" : "res://resources/foods/yoghurt.tres",
+		"output" : "res://resources/foods/yogurt.tres",
 		"expiration_time" : 25.0
 	}
 ]
