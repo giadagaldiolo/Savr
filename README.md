@@ -139,8 +139,10 @@ Dependencies:
    - Complete recipes before ingredients expire to gain points.
 4. **Track Progress**: The game saves your score, unlocked levels, and recipe progress automatically.
 
-### How to add new levels
-1. **Create a New Level JSON File**:
+---
+
+## How to add new levels
+### 1. **Create a New Level JSON File**:
 - Navigate to the `res://data/levels_data_json` folder and create a new file named `level_<level_number>.json`, where `<level_number>` is the number of the level you're adding (e.g., `level_1.json`).
 - The structure of the new level JSON file should be as follows:
 
@@ -159,8 +161,9 @@ Dependencies:
 ```
 - The initial_foods array defines the foods available in the fridge or shelf at the start of the level.
 - The required_recipes array lists the recipes the player needs to make to complete the level.
+
   
-2. **Add New Foods (if applicable)**:
+### 2. **Add New Foods (if applicable)**:
 - If you're using new foods in the level, add them to the res://data/foods file.
 - The structure for a new food item is:
 
@@ -178,7 +181,8 @@ Dependencies:
    - Add the image used in the texture field (e.g., yogurt.png) to the folder res://assets/foods/.
    - The image should have a transparent background and a resolution consistent with other food icons
 
-3. **Add New Recipes (if applicable)**:
+
+### 3. **Add New Recipes (if applicable)**:
 - If you're using new recipes in the level, add them to the res://data/recipes file.
 - The structure for a new recipe is:
  ```json
@@ -194,9 +198,11 @@ Dependencies:
 ```
 - Make sure to update the recipe_name, ingredients, and output accordingly.
 
-4. **Ensure File Name Consistency**: Ensure that the output of the food and recipe items (e.g., yoghurt.tres or pearAndStrawberryJam.tres) match the filenames used in the level JSON.
+
+### 4. **Ensure File Name Consistency**: Ensure that the output of the food and recipe items (e.g., yoghurt.tres or pearAndStrawberryJam.tres) match the filenames used in the level JSON.
+
    
-6. **Add Translations for Foods and Recipes**:
+### 5. **Add Translations for Foods and Recipes**:
 - To add translations for the foods and recipes, open the res://localization/Cartel1.CSV file.
 - Add the translations for both foods and recipes in the following format:
 
@@ -207,10 +213,10 @@ PEAR_STRAWBERRY_JAM,Pear and Strawberry Jam,Marmellata di Pera e Fragola
 ```
 - Ensure the first column matches the food_name and recipe_name in the game files.
 
-6. **Testing and Validation**:
+
+### 6. **Testing and Validation**:
 - Once all changes have been made, test the new level to ensure all food, recipes, and translations load correctly.
 - Make sure the player can interact with the ingredients, cook the recipes, and complete the level successfully.
-
 
 ---
 
