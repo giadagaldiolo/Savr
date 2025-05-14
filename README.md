@@ -129,18 +129,6 @@ Dependencies:
 
 ---
 
-## Brief user manual
-### First steps
-1. **Launch the Game**: Open the game via Godot or the exported version for web/desktop/mobile.
-2. **Log in**: Log in using your credentials or sign up for a new account.
-3. **Gameplay**:
-   - Drag ingredients into the pot and press Cook to complete the recipe.
-   - Use the correct ingredients to avoid penalties. The game will track your score and progress.
-   - Complete recipes before ingredients expire to gain points.
-4. **Track Progress**: The game saves your score, unlocked levels, and recipe progress automatically.
-
----
-
 ## How to add new levels
 ### 1. **Create a New Level JSON File**:
 - Navigate to the `res://data/levels_data_json` folder and create a new file named `level_<level_number>.json`, where `<level_number>` is the number of the level you're adding (e.g., `level_1.json`).
@@ -199,7 +187,8 @@ Dependencies:
 - Make sure to update the recipe_name, ingredients, and output accordingly.
 
 
-### 4. **Ensure File Name Consistency**: Ensure that the output of the food and recipe items (e.g., yoghurt.tres or pearAndStrawberryJam.tres) match the filenames used in the level JSON.
+### 4. **Ensure File Name Consistency**: 
+Ensure that the output of the food and recipe items (e.g., yoghurt.tres or pearAndStrawberryJam.tres) match the filenames used in the level JSON.
 
    
 ### 5. **Add Translations for Foods and Recipes**:
@@ -218,6 +207,18 @@ PEAR_STRAWBERRY_JAM,Pear and Strawberry Jam,Marmellata di Pera e Fragola
 - Once all changes have been made, test the new level to ensure all food, recipes, and translations load correctly.
 - Make sure the player can interact with the ingredients, cook the recipes, and complete the level successfully.
 
+---
+
+## Brief user manual
+### First steps
+1. **Launch the Game**: Open the game via Godot or the exported version for web/desktop/mobile.
+2. **Log in**: Log in using your credentials or sign up for a new account.
+3. **Gameplay**:
+   - Drag ingredients into the pot and press Cook to complete the recipe.
+   - Use the correct ingredients to avoid penalties. The game will track your score and progress.
+   - Complete recipes before ingredients expire to gain points.
+4. **Track Progress**: The game saves your score, unlocked levels, and recipe progress automatically.
+   
 ---
 
 ## Development
