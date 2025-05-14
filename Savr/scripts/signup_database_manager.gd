@@ -1,10 +1,5 @@
 extends Node2D
 
-const APPWRITE_URL = "https://cloud.appwrite.io/v1"
-const PROJECT_ID = "67d2e47c001f094e24cc"
-const DATABASE_ID = "67d2e502001d70e210d6"
-const COLLECTION_ID = "67d2e5070024e43a4bb8"
-const API_KEY = "standard_897a4162e0fa623566d23603c6e8b9401638a931db43841390f701b2c3bd3162d0fa9c9294e15b88ec802cfd3b6cff060d96c8ff437ae0d0b87734ff82749afebe96475f9b87a04da1e6d5162ad43c0fe9b6bad539879b22b0b779136559c6d490206f1517a4e10ae4f14fc1e853a35cc043af8f3619cfaf02b122a9481df40c"
 var http_request
 var pending_action = ""  # Per sapere quale richiesta è in attesa
 var signup_script : Node
@@ -19,10 +14,10 @@ func _ready() -> void:
 		
 		
 func register_user(email, password):
-	var url = APPWRITE_URL + "/account"
+	var url = AppwriteConst.APPWRITE_URL + "/account"
 	var headers = [
 		"Content-Type: application/json",
-		"X-Appwrite-Project: " + PROJECT_ID
+		"X-Appwrite-Project: " + AppwriteConst.PROJECT_ID
 	]
 	var user_id = generate_unique_user_id()  # Genera un ID unico per l'utente
 	var body = JSON.stringify({
@@ -35,11 +30,11 @@ func register_user(email, password):
 	pending_action = "register"
 
 func create_progress(id):
-	var url = "%s/databases/%s/collections/%s/documents" % [APPWRITE_URL, DATABASE_ID, COLLECTION_ID]
+	var url = "%s/databases/%s/collections/%s/documents" % [AppwriteConst.APPWRITE_URL, AppwriteConst.DATABASE_ID, AppwriteConst.COLLECTION_ID]
 	var headers = [
 		"Content-Type: application/json",
-		"X-Appwrite-Project: " + PROJECT_ID,
-		"X-Appwrite-Key: " + API_KEY
+		"X-Appwrite-Project: " + AppwriteConst.PROJECT_ID,
+		"X-Appwrite-Key: " + AppwriteConst.API_KEY
 	]
 	var body = {
 		"documentId": id,

@@ -1,9 +1,5 @@
 extends Node2D
 
-const APPWRITE_URL = "https://cloud.appwrite.io/v1"
-const PROJECT_ID = "67d2e47c001f094e24cc"
-const DATABASE_ID = "67d2e502001d70e210d6"
-const COLLECTION_ID = "67d2e5070024e43a4bb8"
 
 var http_request
 var pending_action = ""  # to know what request is pending
@@ -19,10 +15,10 @@ func _ready() -> void:
 
 
 func login_user(email, password):
-	var url = APPWRITE_URL + "/account/sessions/email"
+	var url =  AppwriteConst.APPWRITE_URL + "/account/sessions/email"
 	var headers = [
 		"Content-Type: application/json",
-		"X-Appwrite-Project: " + PROJECT_ID
+		"X-Appwrite-Project: " + AppwriteConst.PROJECT_ID
 	]
 	var body = JSON.stringify({
 		"email": email,
@@ -67,9 +63,9 @@ func _on_request_completed(_result, response_code, _headers, body):
 
 
 func load_user_data():
-	var url = APPWRITE_URL + "/databases/%s/collections/%s/documents/%s" % [DATABASE_ID, COLLECTION_ID, Global.player_id]
+	var url = AppwriteConst.APPWRITE_URL + "/databases/%s/collections/%s/documents/%s" % [AppwriteConst.DATABASE_ID, AppwriteConst.COLLECTION_ID, Global.player_id]
 	var headers = [
-		"X-Appwrite-Project: " + PROJECT_ID
+		"X-Appwrite-Project: " + AppwriteConst.PROJECT_ID
 	]
 	
 	# GET Request to load user data 

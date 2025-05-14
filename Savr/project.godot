@@ -24,6 +24,7 @@ Global="*res://scripts/global.gd"
 CustomResourceLoader="*res://scripts/resourceLoader.gd"
 SoundEffects="*res://scenes/sound_effects.tscn"
 PreloadResources="*res://scripts/PreloadResources.gd"
+AppwriteConst="*res://scripts/appwriteConst.gd"
 
 [display]
 
