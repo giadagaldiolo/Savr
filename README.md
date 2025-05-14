@@ -1,4 +1,4 @@
-# Game Title: Reduce Food Waste 🍴💡
+# Savr. Save food. Make Meals 🍴💡
 
 ## Game Description
 **"Reduce Food Waste"** is an educational game that raises awareness about food management at home. The goal of the game is to help the player avoid food waste by using ingredients that are about to expire to make delicious recipes before it's too late. Each level features a set of ingredients in the fridge with expiration dates and extra ingredients on the shelf that don't expire. The player must correctly combine the ingredients to complete the recipes while keeping track of expiration times.
