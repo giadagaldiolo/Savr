@@ -8,8 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="4_dclkl"]
 [ext_resource type="Script" uid="uid://bhk3h5x51tucs" path="res://scripts/login_button_startScreen.gd" id="4_m73xm"]
 [ext_resource type="Script" uid="uid://btp11ysivwwm1" path="res://scripts/sign_up_button_startScreem.gd" id="5_qnop8"]
-[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/our_goal.gd" id="9_3pu02"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_3pu02"]
+[ext_resource type="Script" uid="uid://colfhp5v5pgab" path="res://scripts/infoPage/our_goal.gd" id="9_3pu02"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="11_3pu02"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="11_dcuep"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dprdv"]
@@ -161,7 +161,7 @@ ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("9_3pu02")
 
-[node name="LoginLabel" type="Label" parent="Panel"]
+[node name="LoginLabel" type="Label" parent="Panel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 78.0
 offset_top = 90.0
@@ -176,7 +176,7 @@ text = "LOGIN"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="OurGoalLabel" type="Label" parent="Panel"]
+[node name="OurGoalLabel" type="Label" parent="Panel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 77.0
 offset_top = 364.0
@@ -191,7 +191,7 @@ text = "INFO"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="SignupLabel" type="Label" parent="Panel"]
+[node name="SignupLabel" type="Label" parent="Panel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 77.0
 offset_top = 227.0

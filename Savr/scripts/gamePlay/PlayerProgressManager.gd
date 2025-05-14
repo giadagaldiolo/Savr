@@ -36,5 +36,4 @@ func update_score_and_unlock_next_level():
 
 
 func _on_request_completed(_result, _response_code, _headers, body):
-	#print("Status code: ", response_code)
-	print("Response body: ", body.get_string_from_utf8())
+	pass

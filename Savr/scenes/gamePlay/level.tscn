@@ -1,27 +1,27 @@
 [gd_scene load_steps=37 format=3 uid="uid://cryogod68mtmc"]
 
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="1_4e0kq"]
-[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/UIManager.gd" id="2_6uxx7"]
+[ext_resource type="Script" uid="uid://c67waixttoa56" path="res://scripts/gamePlay/UIManager.gd" id="2_6uxx7"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="3_blqjr"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="4_fhfpp"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="5_er2vk"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="6_338pe"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="7_8qf8h"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="8_klwvr"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="9_33wcy"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/commons/back_button.gd" id="8_klwvr"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="9_33wcy"]
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="10_pw7xd"]
-[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/win_panel.gd" id="11_7dc2f"]
+[ext_resource type="Script" uid="uid://bds6y3oh8nqoa" path="res://scripts/gamePlay/win_panel.gd" id="11_7dc2f"]
 [ext_resource type="PackedScene" uid="uid://dkv4j88qwjled" path="res://scenes/gamePlay/restart_button.tscn" id="12_73a2b"]
 [ext_resource type="PackedScene" uid="uid://xyt7knpodw8o" path="res://scenes/gamePlay/main_menu_button.tscn" id="13_tnaye"]
 [ext_resource type="Texture2D" uid="uid://cevv7l8asrabv" path="res://assets/otherAssets/fridge.png" id="14_7wc7h"]
 [ext_resource type="Texture2D" uid="uid://ch8mjylyn6bdt" path="res://assets/otherAssets/pan (1).png" id="15_q21l5"]
 [ext_resource type="Texture2D" uid="uid://clqej83dpohl5" path="res://assets/otherAssets/shelf.png" id="16_ny0iu"]
-[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/level_charateristics.gd" id="17_6vkwm"]
-[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scripts/food.gd" id="18_2b1fv"]
-[ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/progress_bar.gd" id="19_nqilx"]
-[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/drag_manager.gd" id="20_iqk8o"]
-[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/cook_manager.gd" id="21_2t1wm"]
-[ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/PlayerProgressManager.gd" id="22_kq0tj"]
+[ext_resource type="Script" uid="uid://b6i0moagcpr6c" path="res://scripts/gamePlay/level_charateristics.gd" id="17_6vkwm"]
+[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scripts/gamePlay/food.gd" id="18_2b1fv"]
+[ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/gamePlay/progress_bar.gd" id="19_nqilx"]
+[ext_resource type="Script" uid="uid://du5k0uma7hg7x" path="res://scripts/gamePlay/drag_manager.gd" id="20_iqk8o"]
+[ext_resource type="Script" uid="uid://c0j55itpfum8w" path="res://scripts/gamePlay/cook_manager.gd" id="21_2t1wm"]
+[ext_resource type="Script" uid="uid://dttt5i6fanvqi" path="res://scripts/gamePlay/PlayerProgressManager.gd" id="22_kq0tj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h6wmr"]
 bg_color = Color(1, 1, 1, 0.65098)
@@ -120,7 +120,7 @@ offset_right = 258.0
 offset_bottom = 646.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_h6wmr")
 
-[node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI"]
+[node name="RecipesListLabel" type="Label" parent="CanvasLayer_UI" groups=["translatable_labels"]]
 offset_left = 12.0
 offset_top = 350.0
 offset_right = 253.0
@@ -152,7 +152,7 @@ texture_hover = SubResource("AtlasTexture_noix2")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="CookLabel" type="Label" parent="CanvasLayer_UI"]
+[node name="CookLabel" type="Label" parent="CanvasLayer_UI" groups=["translatable_labels"]]
 anchors_preset = -1
 anchor_left = -0.297656
 anchor_top = -0.2125
@@ -171,7 +171,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI"]
+[node name="ResetPositionLabel" type="Label" parent="CanvasLayer_UI" groups=["translatable_labels"]]
 anchors_preset = -1
 anchor_left = -0.307031
 anchor_top = -0.222222
@@ -205,7 +205,7 @@ size_flags_vertical = 3
 theme_override_constants/separation = 50
 alignment = 1
 
-[node name="LabelLevel" type="Label" parent="CanvasLayer_UI/HBoxContainer"]
+[node name="LabelLevel" type="Label" parent="CanvasLayer_UI/HBoxContainer" groups=["translatable_labels"]]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.890196, 0.576471, 0.376471, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)

@@ -1,13 +1,13 @@
 [gd_scene load_steps=17 format=3 uid="uid://bfi0jxeu8wiuf"]
 
-[ext_resource type="Script" uid="uid://bcpc2dqufpsii" path="res://scripts/info_page.gd" id="1_ayju5"]
+[ext_resource type="Script" uid="uid://bcpc2dqufpsii" path="res://scripts/infoPage/info_page.gd" id="1_ayju5"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_21ysl"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_l5ri4"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="4_ug7pw"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="5_1o3fy"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="6_pj1o6"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="7_frx5g"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="8_hf2fo"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="7_frx5g"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/commons/back_button.gd" id="8_hf2fo"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="9_8mfgl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_waenk"]
@@ -54,7 +54,7 @@ layout_mode = 1
 [node name="Logo" parent="." instance=ExtResource("3_l5ri4")]
 layout_mode = 1
 
-[node name="LabelTitle" type="Label" parent="."]
+[node name="LabelTitle" type="Label" parent="." groups=["translatable_labels"]]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.0388889
@@ -134,7 +134,7 @@ texture_hover = SubResource("AtlasTexture_8xhov")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/GameObjective"]
+[node name="Label" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/GameObjective" groups=["translatable_labels"]]
 layout_mode = 2
 offset_left = 6.0
 offset_top = 6.0
@@ -156,7 +156,7 @@ texture_hover = SubResource("AtlasTexture_8xhov")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label2" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/HowToPlay"]
+[node name="Label2" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/HowToPlay" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 6.0
@@ -178,7 +178,7 @@ texture_hover = SubResource("AtlasTexture_8xhov")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label3" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/SustainabilityImpact"]
+[node name="Label3" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/SustainabilityImpact" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = -26.0
 offset_top = 5.0
@@ -200,7 +200,7 @@ texture_hover = SubResource("AtlasTexture_8xhov")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label4" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Contributors"]
+[node name="Label4" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Contributors" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 6.0
@@ -222,7 +222,7 @@ texture_hover = SubResource("AtlasTexture_8xhov")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="Label5" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Tools"]
+[node name="Label5" type="Label" parent="HBoxContainer/MarginContainer/MenuLeft/Tools" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 6.0

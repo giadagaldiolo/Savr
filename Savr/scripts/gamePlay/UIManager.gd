@@ -23,30 +23,25 @@ class_name UIManager
 @onready var lvl = get_node(level_chars_path) as LevelCharacteristics
 @onready var feedback_scroll_container = get_node(feedback_scroll_container_path) as ScrollContainer
 
-var levelPoints = 0.0 # per la traduzione
+var levelPoints = 0.0 
 var labelTextRecipes = "" # per la traduzione
 var _feedback_messages: Array = [] #per la traduzione
 
 var _current_recipes: Dictionary = {}
-# Holds the current “discovered” state for each recipe.
-func _ready() -> void:
-	var lang_manager = get_node("/root/LanguageManager")  # percorso corretto
+
+func _ready() -> void:	
+	var lang_manager = get_node("/root/LanguageManager")
 	if lang_manager:
 		lang_manager.connect("language_changed", Callable(self, "update_texts"))
 	update_texts()
-	
 	end_game_popup.hide()
 	show_record_score()
-	
 
 func update_texts() -> void:
-	show_record_score()
+	_refresh_feedback_label()
 	_update_recipe_list()
-	update_score(levelPoints)
 	update_language_recipe_list_label()
-	update_language_feedback_label()
 	
-
 func set_number_of_level() -> void:
 	$HBoxContainer/LevelNumber.text = str(Global.level_index + 1)
 
@@ -73,7 +68,6 @@ func _refresh_feedback_label() -> void:
 		if param == null:
 			line = tr(key)
 		elif param is Array:
-			# Formattazione con più parametri
 			line = tr(key) % param
 		else:
 			line = tr(key) + " " + tr(str(param).to_upper().replace(" ", "_")).to_lower() + "!"

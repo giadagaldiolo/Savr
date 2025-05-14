@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="FoodResource" load_steps=3 format=3]
 
-[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_xqryw"]
-[ext_resource type="Texture2D" path="res://assets/foods/broccoli.png" id="2_x0565"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/gamePlay/FoodResource.gd" id="1_xqryw"]
+[ext_resource type="Texture2D" uid="uid://ckwbtv5uy80lu" path="res://assets/foods/broccoli.png" id="2_x0565"]
 
 [resource]
 script = ExtResource("1_xqryw")

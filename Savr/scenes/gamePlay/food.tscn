@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://dt5x01bt0hxy1"]
 
-[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scripts/food.gd" id="1_l888u"]
-[ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/progress_bar.gd" id="2_48kj5"]
+[ext_resource type="Script" uid="uid://ddgesm84hwseq" path="res://scripts/gamePlay/food.gd" id="1_l888u"]
+[ext_resource type="Script" uid="uid://b2lmqrss4bhaq" path="res://scripts/gamePlay/progress_bar.gd" id="2_48kj5"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wkikf"]
 size = Vector2(112, 102)

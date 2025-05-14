@@ -1,10 +1,10 @@
 [gd_resource type="Resource" script_class="RecipeResource" load_steps=6 format=3]
 
-[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_otlqu"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/gamePlay/FoodResource.gd" id="1_otlqu"]
 [ext_resource type="Resource" path="res://resources/foods/cheese.tres" id="2_lx0ww"]
 [ext_resource type="Resource" path="res://resources/foods/bacon.tres" id="3_xteth"]
 [ext_resource type="Resource" path="res://resources/foods/staleBread.tres" id="4_0eccf"]
-[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="5_p37gt"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/gamePlay/RecipeResource.gd" id="5_p37gt"]
 
 [resource]
 script = ExtResource("5_p37gt")

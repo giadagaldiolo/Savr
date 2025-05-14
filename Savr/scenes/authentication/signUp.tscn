@@ -1,6 +1,6 @@
 [gd_scene load_steps=24 format=3 uid="uid://bop533kplbrwd"]
 
-[ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/signUp.gd" id="1_7u7y5"]
+[ext_resource type="Script" uid="uid://bb1sekqmvngju" path="res://scripts/authentication/signUp.gd" id="1_7u7y5"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_syhvt"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_b3aj4"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="4_o6ure"]
@@ -9,9 +9,9 @@
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="7_1jyxq"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="8_cuqq7"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="9_hmpt8"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_6irm1"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_j3ynl"]
-[ext_resource type="Script" uid="uid://lwta84m3sjdd" path="res://scripts/signup_database_manager.gd" id="12_b2auw"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/commons/back_button.gd" id="10_6irm1"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="11_j3ynl"]
+[ext_resource type="Script" uid="uid://lwta84m3sjdd" path="res://scripts/authentication/signup_database_manager.gd" id="12_b2auw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4gng3"]
 atlas = ExtResource("5_lgu5x")
@@ -86,7 +86,7 @@ grow_vertical = 2
 texture = SubResource("AtlasTexture_4gng3")
 expand_mode = 1
 
-[node name="ErrorLabel" type="Label" parent="SignupPanel"]
+[node name="ErrorLabel" type="Label" parent="SignupPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 75.0
 offset_top = 415.0
@@ -99,7 +99,7 @@ theme_override_fonts/font = ExtResource("6_gi4g2")
 theme_override_font_sizes/font_size = 15
 autowrap_mode = 3
 
-[node name="SignupLabel" type="Label" parent="SignupPanel"]
+[node name="SignupLabel" type="Label" parent="SignupPanel" groups=["translatable_labels"]]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -121,7 +121,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="AlreadyAMemeberLabel" type="Label" parent="SignupPanel"]
+[node name="AlreadyAMemeberLabel" type="Label" parent="SignupPanel" groups=["translatable_labels"]]
 layout_mode = 2
 offset_left = 47.0
 offset_top = 474.0
@@ -160,7 +160,7 @@ texture_hover = SubResource("AtlasTexture_lb0ii")
 ignore_texture_size = true
 stretch_mode = 0
 
-[node name="LabelSignUpButton" type="Label" parent="SignupPanel"]
+[node name="LabelSignUpButton" type="Label" parent="SignupPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 79.0
 offset_top = 336.0
@@ -175,7 +175,7 @@ text = "SIGNUP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LabelLoginButton" type="Label" parent="SignupPanel"]
+[node name="LabelLoginButton" type="Label" parent="SignupPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 224.0
 offset_top = 464.0

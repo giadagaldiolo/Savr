@@ -1,6 +1,6 @@
 [gd_scene load_steps=24 format=3 uid="uid://drv4fyqjxito6"]
 
-[ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/login.gd" id="1_3m456"]
+[ext_resource type="Script" uid="uid://bh820q7y6quvc" path="res://scripts/authentication/login.gd" id="1_3m456"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_2c1nc"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_2kko8"]
 [ext_resource type="PackedScene" uid="uid://biwgobxxn7t3i" path="res://scenes/settingsPanel/settings_panel.tscn" id="4_vhlfg"]
@@ -9,9 +9,9 @@
 [ext_resource type="FontFile" uid="uid://botegx16tt5q8" path="res://assets/font/ud-digi-kyokasho-n-b.ttf" id="7_tbrqc"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="8_su2ef"]
 [ext_resource type="FontFile" uid="uid://cr8f0qmg5pure" path="res://assets/font/Segoe UI Emoji.TTF" id="9_lj6sr"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="10_nxmtn"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="11_iqrf7"]
-[ext_resource type="Script" uid="uid://deolx7k002m4v" path="res://scripts/login_database_manager.gd" id="12_25qm6"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/commons/back_button.gd" id="10_nxmtn"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="11_iqrf7"]
+[ext_resource type="Script" uid="uid://deolx7k002m4v" path="res://scripts/authentication/login_database_manager.gd" id="12_25qm6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p2j7e"]
 atlas = ExtResource("5_bpm5t")
@@ -87,7 +87,7 @@ grow_vertical = 2
 texture = SubResource("AtlasTexture_p2j7e")
 expand_mode = 1
 
-[node name="LoginLabel" type="Label" parent="LoginPanel"]
+[node name="LoginLabel" type="Label" parent="LoginPanel" groups=["translatable_labels"]]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -110,7 +110,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 
-[node name="NotAMemeberLabel" type="Label" parent="LoginPanel"]
+[node name="NotAMemeberLabel" type="Label" parent="LoginPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 81.0
 offset_top = 474.0
@@ -191,7 +191,7 @@ position = Vector2(3, 104)
 scale = Vector2(217, 45)
 texture_normal = SubResource("AtlasTexture_gk31c")
 
-[node name="LabelLoginButton" type="Label" parent="LoginPanel"]
+[node name="LabelLoginButton" type="Label" parent="LoginPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 71.0
 offset_top = 340.0
@@ -206,7 +206,7 @@ text = "LOGIN"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LabelSignUpButton" type="Label" parent="LoginPanel"]
+[node name="LabelSignUpButton" type="Label" parent="LoginPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 212.0
 offset_top = 465.0
@@ -219,7 +219,7 @@ text = "SIGNUP"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ErrorLabel" type="Label" parent="LoginPanel"]
+[node name="ErrorLabel" type="Label" parent="LoginPanel" groups=["translatable_labels"]]
 layout_mode = 0
 offset_left = 76.0
 offset_top = 416.0

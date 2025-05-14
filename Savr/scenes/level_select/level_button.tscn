@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://b6x08jjr7h8q2" path="res://assets/otherAssets/button_atlas_texture.tres" id="1_j60xq"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="2_vwyjb"]
-[ext_resource type="Script" uid="uid://1fk8hk5nyx4p" path="res://scripts/level_button.gd" id="3_5xjhg"]
+[ext_resource type="Script" uid="uid://1fk8hk5nyx4p" path="res://scripts/level_select/level_button.gd" id="3_5xjhg"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="4_5wyul"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6acxe"]

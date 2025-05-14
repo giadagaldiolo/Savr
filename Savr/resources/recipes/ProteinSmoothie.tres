@@ -1,9 +1,9 @@
 [gd_resource type="Resource" script_class="RecipeResource" load_steps=5 format=3]
 
-[ext_resource type="Script" path="res://scripts/FoodResource.gd" id="1_m2wxk"]
+[ext_resource type="Script" uid="uid://dive2misk8ig2" path="res://scripts/gamePlay/FoodResource.gd" id="1_m2wxk"]
 [ext_resource type="Resource" path="res://resources/foods/yoghurt.tres" id="2_iufhm"]
 [ext_resource type="Resource" path="res://resources/foods/banana.tres" id="3_gv0ns"]
-[ext_resource type="Script" path="res://scripts/RecipeResource.gd" id="4_mj7lp"]
+[ext_resource type="Script" uid="uid://bt5glruuytk4l" path="res://scripts/gamePlay/RecipeResource.gd" id="4_mj7lp"]
 
 [resource]
 script = ExtResource("4_mj7lp")

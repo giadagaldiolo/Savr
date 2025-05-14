@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://b48e8ckod6ocb"]
 
 [ext_resource type="AudioStream" uid="uid://b4s8clmdt5aak" path="res://assets/sounds/Aylex - Happy Day (freetouse.com).mp3" id="1_6eoa2"]
-[ext_resource type="Script" uid="uid://dwi82v2gncr2m" path="res://scripts/audio_stream_player.gd" id="2_6eoa2"]
+[ext_resource type="Script" uid="uid://dwi82v2gncr2m" path="res://scripts/settingsPanel/audio_stream_player.gd" id="2_6eoa2"]
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer"]
 stream = ExtResource("1_6eoa2")

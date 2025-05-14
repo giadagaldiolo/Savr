@@ -1,6 +1,6 @@
 [gd_scene load_steps=22 format=3 uid="uid://b1ba341rueyxt"]
 
-[ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/main_screen.gd" id="1_3redp"]
+[ext_resource type="Script" uid="uid://cmulaevex2uru" path="res://scripts/level_select/main_screen.gd" id="1_3redp"]
 [ext_resource type="PackedScene" uid="uid://wyl0n42gvvuq" path="res://scenes/commons/background.tscn" id="2_p5b8k"]
 [ext_resource type="PackedScene" uid="uid://1p78d0oajay8" path="res://scenes/commons/logo.tscn" id="3_rjxh8"]
 [ext_resource type="Texture2D" uid="uid://dml7ggxic6fwa" path="res://assets/otherAssets/Button.png" id="4_a2isa"]
@@ -8,8 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://bujvwodc2c4hv" path="res://assets/otherAssets/window.png" id="6_5l4eq"]
 [ext_resource type="PackedScene" uid="uid://cdcfqro30oo6f" path="res://scenes/level_select/grid_container.tscn" id="7_nq8s5"]
 [ext_resource type="FontFile" uid="uid://waxwccdgssk7" path="res://assets/font/MintDayz-z8600.ttf" id="8_x1wtu"]
-[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/back_button.gd" id="9_6i87p"]
-[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/settings_button.gd" id="10_aydq7"]
+[ext_resource type="Script" uid="uid://bpgdysji7qiq" path="res://scripts/commons/back_button.gd" id="9_6i87p"]
+[ext_resource type="Script" uid="uid://dunes5viuxwqr" path="res://scripts/commons/settings_button.gd" id="10_aydq7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ms6rp"]
 atlas = ExtResource("4_a2isa")
@@ -167,7 +167,7 @@ layout_mode = 2
 [node name="GridContainer3" parent="LevelMenu/ClipControl/Gridcontainer" instance=ExtResource("7_nq8s5")]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="LevelMenu"]
+[node name="Label" type="Label" parent="LevelMenu" groups=["translatable_labels"]]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
