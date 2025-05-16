@@ -4,7 +4,6 @@ class_name UIManager
 
 @export var recipe_list_label_path : NodePath
 @export var settings_panel_path    : NodePath
-@export var level_chars_path       : NodePath
 @export var score_label_path       : NodePath
 @export var end_game_popup_path    : NodePath
 @export var record_score_label_path : NodePath
@@ -20,7 +19,6 @@ class_name UIManager
 @onready var restart_button = end_game_popup.get_node("Control/HBoxContainer/RestartButton") as Button
 @onready var points_label = end_game_popup.get_node("Control/LabelPointsOfLevel") as Label
 @onready var main_menu_button = end_game_popup.get_node("Control/HBoxContainer/MainMenuButton") as Button
-@onready var lvl = get_node(level_chars_path) as LevelCharacteristics
 @onready var feedback_scroll_container = get_node(feedback_scroll_container_path) as ScrollContainer
 
 var levelPoints = 0.0 
@@ -52,7 +50,8 @@ func _initialize_required(required: Array) -> void:
 	_update_recipe_list()
 
 func show_record_score() -> void:
-	record_score_label.text = " %d" % Global.score[lvl.level_index] + "/ 12"
+	print(Global.level_index)
+	record_score_label.text = " %d" % Global.score[Global.level_index] + "/ 12"
 	
 func update_feedback_label(key: String, param: Variant = null) -> void:
 	_feedback_messages.append([key, param])

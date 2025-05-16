@@ -102,7 +102,6 @@ expand_mode = 1
 script = ExtResource("2_6uxx7")
 recipe_list_label_path = NodePath("RecipesListLabel")
 settings_panel_path = NodePath("SettingsPanel")
-level_chars_path = NodePath("../GameManager/LevelCharateristics")
 score_label_path = NodePath("ScoreNumberLabel")
 end_game_popup_path = NodePath("EndGamePanel")
 record_score_label_path = NodePath("RecordScoreNumberLabel")

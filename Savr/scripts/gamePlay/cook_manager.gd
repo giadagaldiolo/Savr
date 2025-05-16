@@ -19,14 +19,12 @@ var food_objects : Array = []
 var points: float = 0.0
 var completed_recipes: Array = []
 var _score_per_recipe: float = 0
-var level_index = 0
 var saved_ingredients: Array[String] = []
 
 
 func _ready() -> void:
 	# Pull in this level’s recipes
 	required_recipes = level_chars.required_recipes
-	level_index = level_chars.level_index
 	_score_per_recipe = 12.0 / level_chars.required_recipes.size()
 
 	# Gather all existing Food nodes
@@ -166,8 +164,8 @@ func lose() -> void:
 			Global.discovered_recipes.append(recipe_name) 
 			
 	# Check for a new record
-	if points >= Global.score[level_index]:
-		Global.score[level_index] = points
+	if points >= Global.score[Global.level_index]:
+		Global.score[Global.level_index] = points
 		player_progress_manager.update_score_and_unlock_next_level()
 
 func win() -> void:
@@ -183,13 +181,13 @@ func win() -> void:
 	var updated = false
 
 	# Check for new record
-	if points >= Global.score[level_index]:
-		Global.score[level_index] = points
+	if points >= Global.score[Global.level_index]:
+		Global.score[Global.level_index] = points
 		updated = true
 
 	# check if the next level is available then unlock it
-	if level_index + 1 < Global.level_locked.size() and not Global.level_locked[level_index + 1]:
-		Global.level_locked[level_index + 1] = true
+	if Global.level_index + 1 < Global.level_locked.size() and not Global.level_locked[Global.level_index + 1]:
+		Global.level_locked[Global.level_index + 1] = true
 		updated = true
 
 	# update database if needed
